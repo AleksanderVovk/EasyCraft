@@ -1,0 +1,2246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GameText_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 4e7ec1fcfc0c94542b9bfc65d5c9ecfd, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 799010816
+    m_Localized: "\n<color={0}>{1}</color> \xB7 {2:P0} \xB7 {3:0.##}\u2013{4:0.##}
+      s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342464
+    m_Localized: '
+
+      {0:0.#} / {1:0.#} s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342465
+    m_Localized: '
+
+      {0:0.#} s per fuel'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342466
+    m_Localized: "\nHave: {0} \xB7 Need: {1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342467
+    m_Localized: '
+
+      No input'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342468
+    m_Localized: '
+
+      Damage reduction: {0:0.#}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342469
+    m_Localized: "\nFuel: {0:0.#} s \xB7 {1:0.#} smelts of 10 s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342470
+    m_Localized: + Create world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342471
+    m_Localized: "2048 \xD7 2048 blocks"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342472
+    m_Localized: '30% on hit: sets the target on fire for 5 seconds'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342473
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342474
+    m_Localized: "T\xFCrk\xE7e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342475
+    m_Localized: '{0}
+
+      Required: {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342476
+    m_Localized: ADMIN PANEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342477
+    m_Localized: Auto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342478
+    m_Localized: Only the host can use the admin panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342479
+    m_Localized: Red flower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342480
+    m_Localized: Crimson guardian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342481
+    m_Localized: Crimson guardian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342482
+    m_Localized: Banana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342483
+    m_Localized: White glass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342484
+    m_Localized: White wool block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342485
+    m_Localized: White flower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342486
+    m_Localized: Birch log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342487
+    m_Localized: Birch leaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342488
+    m_Localized: Birch planks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342489
+    m_Localized: Blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342490
+    m_Localized: Boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342491
+    m_Localized: Armor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342492
+    m_Localized: Chieftain's mace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342493
+    m_Localized: Cobblestone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342494
+    m_Localized: Cloud in a bottle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342495
+    m_Localized: "Instant breaking \xB7 ON"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342496
+    m_Localized: "Instant breaking \xB7 OFF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342497
+    m_Localized: Not enough space in your backpack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342498
+    m_Localized: There is no crate here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342499
+    m_Localized: YOUR BACKPACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342500
+    m_Localized: YOU GIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342501
+    m_Localized: YOU RECEIVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342502
+    m_Localized: Your horse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342503
+    m_Localized: Water bucket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342504
+    m_Localized: Lava bucket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342505
+    m_Localized: Milk bucket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342506
+    m_Localized: "Back to game \xB7 P"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342507
+    m_Localized: Back to menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342508
+    m_Localized: Back to world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342509
+    m_Localized: Workbench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342510
+    m_Localized: Worn hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342511
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342512
+    m_Localized: Water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342513
+    m_Localized: Air
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342514
+    m_Localized: Join room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342515
+    m_Localized: Wolf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342516
+    m_Localized: Wolf-hide chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342517
+    m_Localized: Wolf-hide helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342518
+    m_Localized: Wolf-hide boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342519
+    m_Localized: Wolf-hide leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342520
+    m_Localized: Wolf hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342521
+    m_Localized: Crow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342522
+    m_Localized: Black horse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342523
+    m_Localized: Restores 1 heart every 4 seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342524
+    m_Localized: Restore health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342525
+    m_Localized: Time of day
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342526
+    m_Localized: All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342527
+    m_Localized: You respawned. Your items are safe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342528
+    m_Localized: You are at the abandoned house entrance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342529
+    m_Localized: You are at the orc camp entrance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342530
+    m_Localized: 'Dropped: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342531
+    m_Localized: Main menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342532
+    m_Localized: Deep stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342533
+    m_Localized: Bay horse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342534
+    m_Localized: Raw beef
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342535
+    m_Localized: Gravel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342536
+    m_Localized: Sound volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342537
+    m_Localized: Music volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342538
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342539
+    m_Localized: Allows one extra jump in midair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342540
+    m_Localized: 'Cannot close the door: the doorway is blocked'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342541
+    m_Localized: Girl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342542
+    m_Localized: Decor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342543
+    m_Localized: Wooden pickaxe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342544
+    m_Localized: Wooden shovel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342545
+    m_Localized: Wooden boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342546
+    m_Localized: Wooden leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342547
+    m_Localized: Wooden sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342548
+    m_Localized: Wooden chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342549
+    m_Localized: Wooden chair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342550
+    m_Localized: Wooden axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342551
+    m_Localized: Wooden helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342552
+    m_Localized: Wooden crate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342553
+    m_Localized: Jungle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342554
+    m_Localized: "Sofa \xB7 teal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342555
+    m_Localized: "Sofa \xB7 burgundy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342556
+    m_Localized: "Sofa \xB7 olive"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342557
+    m_Localized: Wild orchid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342558
+    m_Localized: Wild tomato plant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342559
+    m_Localized: Decor needs free space and a level surface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342560
+    m_Localized: Home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342561
+    m_Localized: Charcoal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342562
+    m_Localized: Oak door
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342563
+    m_Localized: Oak leaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342564
+    m_Localized: Oak leaves with apples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342565
+    m_Localized: Oak log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 849342566
+    m_Localized: Oak planks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536768
+    m_Localized: Grass block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536769
+    m_Localized: Food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536770
+    m_Localized: Spruce needles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536771
+    m_Localized: Spruce planks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536772
+    m_Localized: 'Burn time: {0:0.#} s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536773
+    m_Localized: Cooked beef
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536774
+    m_Localized: Cooked chicken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536775
+    m_Localized: Cooked bear meat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536776
+    m_Localized: Iron pickaxe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536777
+    m_Localized: Iron shovel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536778
+    m_Localized: Iron ore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536779
+    m_Localized: Iron bucket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536780
+    m_Localized: Iron boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536781
+    m_Localized: Iron leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536782
+    m_Localized: Iron chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536783
+    m_Localized: Iron ingot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536784
+    m_Localized: Iron axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536785
+    m_Localized: Iron helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536786
+    m_Localized: Yellow glass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536787
+    m_Localized: Yellow wool block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536788
+    m_Localized: Yellow flower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536789
+    m_Localized: Stake fence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536790
+    m_Localized: Abandoned house
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536791
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536792
+    m_Localized: "Close \xB7 F4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536793
+    m_Localized: Slow your fall while sliding along a wall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536794
+    m_Localized: Snowy grass block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536795
+    m_Localized: 'Protection  '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536796
+    m_Localized: Cannot pour water here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536797
+    m_Localized: Cannot pour lava here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536798
+    m_Localized: Health restored
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536799
+    m_Localized: Dirt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536800
+    m_Localized: Gold pickaxe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536801
+    m_Localized: Gold shovel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536802
+    m_Localized: Gold ore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536803
+    m_Localized: Gold sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536804
+    m_Localized: Gold ingot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536805
+    m_Localized: Gold axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536806
+    m_Localized: Golden throne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536807
+    m_Localized: Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536808
+    m_Localized: INVENTORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536809
+    m_Localized: Player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536810
+    m_Localized: Traveler name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536811
+    m_Localized: Tools
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536812
+    m_Localized: CRAFTING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536813
+    m_Localized: Cactus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536814
+    m_Localized: Stone pickaxe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536815
+    m_Localized: Stone shovel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536816
+    m_Localized: Stone furnace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536817
+    m_Localized: Stone sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536818
+    m_Localized: Stone axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536819
+    m_Localized: Stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536820
+    m_Localized: Bricks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536821
+    m_Localized: Strawberry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536822
+    m_Localized: "Strawberry \u2014 growth 1/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536823
+    m_Localized: "Strawberry \u2014 growth 2/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536824
+    m_Localized: "Strawberry \u2014 growth 3/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536825
+    m_Localized: "Strawberry \u2014 growth 4/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536826
+    m_Localized: "Strawberry \u2014 growth 5/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536827
+    m_Localized: "Strawberry \u2014 growth 6/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536828
+    m_Localized: "Strawberry \u2014 growth 7/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536829
+    m_Localized: Strawberry pie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536830
+    m_Localized: "1\xD71 mat \xB7 waves"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536831
+    m_Localized: "1\xD71 mat \xB7 stripes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536832
+    m_Localized: "1\xD71 mat \xB7 diamonds"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536833
+    m_Localized: "2\xD72 rug \xB7 waves"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536834
+    m_Localized: "2\xD72 rug \xB7 stripes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536835
+    m_Localized: "2\xD72 rug \xB7 diamonds"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536836
+    m_Localized: "4\xD74 rug \xB7 waves"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536837
+    m_Localized: "4\xD74 rug \xB7 stripes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536838
+    m_Localized: "4\xD74 rug \xB7 diamonds"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536839
+    m_Localized: "6\xD76 rug \xB7 waves"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536840
+    m_Localized: "6\xD76 rug \xB7 stripes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536841
+    m_Localized: "6\xD76 rug \xB7 diamonds"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536842
+    m_Localized: Cat claws
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536843
+    m_Localized: Orc leather
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536844
+    m_Localized: Fire ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536845
+    m_Localized: Regeneration ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536846
+    m_Localized: 'Room: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536847
+    m_Localized: Bedrock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536848
+    m_Localized: Cow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536849
+    m_Localized: Bone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536850
+    m_Localized: Bone spear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536851
+    m_Localized: Campfire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536852
+    m_Localized: Red glass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536853
+    m_Localized: Red wool block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536854
+    m_Localized: Your bed is unavailable. You respawned at a safe location.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536855
+    m_Localized: Traveler's bed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536856
+    m_Localized: Wool bed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536857
+    m_Localized: Crocodile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536858
+    m_Localized: Wings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536859
+    m_Localized: Grappling hook
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536860
+    m_Localized: Raw chicken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536861
+    m_Localized: Chicken egg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536862
+    m_Localized: Chicken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536863
+    m_Localized: Strawberry plant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536864
+    m_Localized: Tomato plant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536865
+    m_Localized: Lava
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536866
+    m_Localized: Orc camp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536867
+    m_Localized: Patched hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536868
+    m_Localized: Watering can
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536869
+    m_Localized: Filled watering can
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536870
+    m_Localized: Forest valley
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536871
+    m_Localized: Forest ranger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536872
+    m_Localized: Forest ranger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536873
+    m_Localized: Ladder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536874
+    m_Localized: A ladder needs a wall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536875
+    m_Localized: Meadow grass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536876
+    m_Localized: Bow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536877
+    m_Localized: WORLDS AND ADVENTURES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536878
+    m_Localized: Magnet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536879
+    m_Localized: Boy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536880
+    m_Localized: Materials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536881
+    m_Localized: Bear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536882
+    m_Localized: Bear-hide chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536883
+    m_Localized: Bear-hide helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536884
+    m_Localized: Raw bear meat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536885
+    m_Localized: Bear-hide boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536886
+    m_Localized: Bear-hide leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536887
+    m_Localized: Bear hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536888
+    m_Localized: World not found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536889
+    m_Localized: World saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536890
+    m_Localized: Craftable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536891
+    m_Localized: My worlds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536892
+    m_Localized: My world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536893
+    m_Localized: Coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536894
+    m_Localized: "Coins in backpack \xB7 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536895
+    m_Localized: Carrot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536896
+    m_Localized: "Carrot \u2014 growth 1/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536897
+    m_Localized: "Carrot \u2014 growth 2/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536898
+    m_Localized: "Carrot \u2014 growth 3/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536899
+    m_Localized: "Carrot \u2014 growth 4/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536900
+    m_Localized: "Carrot \u2014 growth 5/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536901
+    m_Localized: "Carrot \u2014 growth 6/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536902
+    m_Localized: "Carrot \u2014 growth 7/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536903
+    m_Localized: "Carrot \u2014 ready to harvest"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536904
+    m_Localized: Multiplayer is disabled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536905
+    m_Localized: Soft wool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536906
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536907
+    m_Localized: Chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536908
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536909
+    m_Localized: Room name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536910
+    m_Localized: Enter a room name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536911
+    m_Localized: World name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536912
+    m_Localized: World names must contain 1 to 24 characters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536913
+    m_Localized: "Settings \xB7 P"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536914
+    m_Localized: No safe entrance to a camp was found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536915
+    m_Localized: No safe entrance to a house was found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536916
+    m_Localized: Could not load the world. The save file was preserved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536917
+    m_Localized: 'Could not connect: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536918
+    m_Localized: 'Could not read worlds: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536919
+    m_Localized: 'Could not read the save. File preserved: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536920
+    m_Localized: Could not read the world list
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536921
+    m_Localized: Could not mount the horse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536922
+    m_Localized: The name contains an invalid character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536923
+    m_Localized: Unknown error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536924
+    m_Localized: The save contains an invalid dropped item
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536925
+    m_Localized: 'Invalid item in crate: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536926
+    m_Localized: 'Cannot close the door: the doorway is blocked'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536927
+    m_Localized: "No safe location in biome \u201C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536928
+    m_Localized: No space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536929
+    m_Localized: No items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536930
+    m_Localized: No free space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536931
+    m_Localized: Not connected to the room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536932
+    m_Localized: Short grass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536933
+    m_Localized: String
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536934
+    m_Localized: Nothing found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536935
+    m_Localized: New world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536936
+    m_Localized: "Noclip \xB7 ON"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536937
+    m_Localized: "Noclip \xB7 OFF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536938
+    m_Localized: A water or lava source is required
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536939
+    m_Localized: Materials needed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536940
+    m_Localized: Free space and support are required
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536941
+    m_Localized: Trade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536942
+    m_Localized: Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536943
+    m_Localized: Stun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536944
+    m_Localized: Single player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536945
+    m_Localized: Window frame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536946
+    m_Localized: Your payment will return when there is room in your backpack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536947
+    m_Localized: Orc chieftain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536948
+    m_Localized: Orc spearman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536949
+    m_Localized: Orc archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536950
+    m_Localized: Orc-leather chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536951
+    m_Localized: Horned orc helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536952
+    m_Localized: Orc-leather boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536953
+    m_Localized: Orc-leather leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536954
+    m_Localized: Weapons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536955
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536956
+    m_Localized: 'Connection error: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536957
+    m_Localized: 'Save error: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536958
+    m_Localized: 'Right-click: throw the hook and pull yourself to a block'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536959
+    m_Localized: OFFERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536960
+    m_Localized: Falling water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536961
+    m_Localized: Stick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536962
+    m_Localized: Fern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536963
+    m_Localized: Pinto horse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536964
+    m_Localized: Feather
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536965
+    m_Localized: Sand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536966
+    m_Localized: Crate data is corrupted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536967
+    m_Localized: The world list is corrupted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536968
+    m_Localized: "Weather \xB7 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536969
+    m_Localized: "Connecting\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536970
+    m_Localized: "Call horse \xB7 H"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536971
+    m_Localized: Summon merchant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536972
+    m_Localized: Search items by name or ID
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536973
+    m_Localized: Search recipes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536974
+    m_Localized: Leave room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536975
+    m_Localized: 'Received: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536976
+    m_Localized: "Received: {0} \xD7{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536977
+    m_Localized: Tomato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536978
+    m_Localized: "Tomato \u2014 growth 1/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536979
+    m_Localized: "Tomato \u2014 growth 2/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536980
+    m_Localized: "Tomato \u2014 growth 3/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536981
+    m_Localized: "Tomato \u2014 growth 4/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536982
+    m_Localized: "Tomato \u2014 growth 5/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536983
+    m_Localized: "Tomato \u2014 growth 6/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536984
+    m_Localized: "Tomato \u2014 growth 7/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536985
+    m_Localized: Leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536986
+    m_Localized: Attracts items within 8 blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536987
+    m_Localized: Desert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536988
+    m_Localized: Traveler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536989
+    m_Localized: Millet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536990
+    m_Localized: "Millet \u2014 growth 1/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536991
+    m_Localized: "Millet \u2014 growth 2/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536992
+    m_Localized: "Millet \u2014 growth 3/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536993
+    m_Localized: "Millet \u2014 growth 4/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536994
+    m_Localized: "Millet \u2014 growth 5/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536995
+    m_Localized: "Millet \u2014 growth 6/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536996
+    m_Localized: "Millet \u2014 growth 7/8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536997
+    m_Localized: "Millet \u2014 ready to harvest"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536998
+    m_Localized: Millet flour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853536999
+    m_Localized: OUTPUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537000
+    m_Localized: BACKPACK / 27 SLOTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537001
+    m_Localized: Plains
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537002
+    m_Localized: atlas_8x8.png does not match atlas.json. Rebuild the atlas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537003
+    m_Localized: Dawn seeker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537004
+    m_Localized: Dawn seeker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537005
+    m_Localized: 'Recipes: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537006
+    m_Localized: Pink glass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537007
+    m_Localized: Pink wool block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537008
+    m_Localized: Ruby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537009
+    m_Localized: Ruby pickaxe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537010
+    m_Localized: Ruby shovel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537011
+    m_Localized: Ruby ore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537012
+    m_Localized: Ruby sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537013
+    m_Localized: Ruby axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537014
+    m_Localized: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537015
+    m_Localized: Backpack is full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537016
+    m_Localized: No space for the horse nearby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537017
+    m_Localized: EQUIPMENT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537018
+    m_Localized: WANDERING MERCHANT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537019
+    m_Localized: INPUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537020
+    m_Localized: Raw pork
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537021
+    m_Localized: Pig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537022
+    m_Localized: Northern wanderer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537023
+    m_Localized: Northern wanderer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537024
+    m_Localized: Strawberry seeds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537025
+    m_Localized: Carrot seeds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537026
+    m_Localized: Plant seeds on dirt or grass blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537027
+    m_Localized: Tomato seeds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537028
+    m_Localized: Millet seeds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537029
+    m_Localized: Gray horse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537030
+    m_Localized: Blue glass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537031
+    m_Localized: Blue wool block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537032
+    m_Localized: Blue flower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537033
+    m_Localized: Skeleton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537034
+    m_Localized: Slime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537035
+    m_Localized: Talisman slot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537036
+    m_Localized: Mixed forest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537037
+    m_Localized: Snow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537038
+    m_Localized: Halves incoming damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537039
+    m_Localized: 'Connection closed: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537040
+    m_Localized: 'Connection lost: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537041
+    m_Localized: Connection interrupted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537042
+    m_Localized: Craft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537043
+    m_Localized: Create and play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537044
+    m_Localized: Create room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537045
+    m_Localized: Pine log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537046
+    m_Localized: Condition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537047
+    m_Localized: 'The save references a removed block: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537048
+    m_Localized: 'The save references a removed item: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537049
+    m_Localized: 'Saved crate data does not match its block or slot count: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537050
+    m_Localized: Save world
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537051
+    m_Localized: Steel plate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537052
+    m_Localized: Steel fists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537053
+    m_Localized: Glass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537054
+    m_Localized: Wandering merchant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537055
+    m_Localized: Arrow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537056
+    m_Localized: Dry grass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537057
+    m_Localized: TALISMANS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537058
+    m_Localized: FUEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537059
+    m_Localized: Taiga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537060
+    m_Localized: Flowing water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537061
+    m_Localized: Teleport to nearest structure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537062
+    m_Localized: Teleport to biome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537063
+    m_Localized: Shadow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537064
+    m_Localized: Dough
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537065
+    m_Localized: The merchant needs free space nearby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537066
+    m_Localized: Respawn point set to this bed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537067
+    m_Localized: Tropical leaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537068
+    m_Localized: Tropical leaves with bananas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537069
+    m_Localized: Tropical planks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537070
+    m_Localized: Tropical grass block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537071
+    m_Localized: Tropical log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537072
+    m_Localized: The cow has no milk yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537073
+    m_Localized: Coal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537074
+    m_Localized: Coal ore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537075
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537076
+    m_Localized: Delete world?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537077
+    m_Localized: 'The cursor holds a removed item: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537078
+    m_Localized: Double your damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537079
+    m_Localized: 'Hold Space in midair: fly for up to 10 seconds'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537080
+    m_Localized: Two worlds have already been created
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537081
+    m_Localized: Packed dirt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537082
+    m_Localized: Millet bread
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537083
+    m_Localized: Seagull
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537084
+    m_Localized: Orc chieftain's skull
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537085
+    m_Localized: Camera sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537086
+    m_Localized: Helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537087
+    m_Localized: "Curtains \xB7 teal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537088
+    m_Localized: "Curtains \xB7 burgundy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537089
+    m_Localized: "Curtains \xB7 cream"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537090
+    m_Localized: "Curtains \xB7 lilac"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537091
+    m_Localized: "Curtains \xB7 olive"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537092
+    m_Localized: "Curtains \xB7 blue"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537093
+    m_Localized: This slot will become available for a new world.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537094
+    m_Localized: Another player already has this crate open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537095
+    m_Localized: Apple
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537096
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537097
+    m_Localized: The egg needs a level surface and free space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 853537098
+    m_Localized: Clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194573066240
+    m_Localized: Dragon scale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620672
+    m_Localized: Dragon pickaxe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620673
+    m_Localized: Dragon sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620674
+    m_Localized: Dragon shovel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620675
+    m_Localized: Dragon axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620676
+    m_Localized: Dragon helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620677
+    m_Localized: Dragon chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620678
+    m_Localized: Dragon leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620679
+    m_Localized: Dragon boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620680
+    m_Localized: Dark basalt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620681
+    m_Localized: Cracked lair stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620682
+    m_Localized: Ancient masonry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620683
+    m_Localized: Scorched stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620684
+    m_Localized: Three-headed dragon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620685
+    m_Localized: Dragon lair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620686
+    m_Localized: Flame breath
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620687
+    m_Localized: Rockfall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620688
+    m_Localized: Tail sweep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 217194606620689
+    m_Localized: Bite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613105410048
+    m_Localized: Raw crab meat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547392
+    m_Localized: Cooked crab meat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547393
+    m_Localized: Crab shell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547394
+    m_Localized: Crab helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547395
+    m_Localized: Crab chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547396
+    m_Localized: Crab leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547397
+    m_Localized: Crab boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547398
+    m_Localized: Crab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 269613151547399
+    m_Localized: King Crab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573800312832
+    m_Localized: Mammoth tusk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061568
+    m_Localized: Mammoth hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061569
+    m_Localized: Eagle feather
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061570
+    m_Localized: Eagle talon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061571
+    m_Localized: Tusk blade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061572
+    m_Localized: Eagle dagger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061573
+    m_Localized: Mammoth hide helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061574
+    m_Localized: Mammoth hide chestplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061575
+    m_Localized: Mammoth hide leggings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061576
+    m_Localized: Mammoth hide boots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061577
+    m_Localized: Eagle wing cloak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061578
+    m_Localized: Fishing rod
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061579
+    m_Localized: Fishing net
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061580
+    m_Localized: Perch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061581
+    m_Localized: Carp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061582
+    m_Localized: Pike
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061583
+    m_Localized: Trout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061584
+    m_Localized: Salmon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061585
+    m_Localized: Catfish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061586
+    m_Localized: Sardine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061587
+    m_Localized: Mackerel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061588
+    m_Localized: Tuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061589
+    m_Localized: Golden carp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061590
+    m_Localized: Forest island
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061591
+    m_Localized: Fields
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061592
+    m_Localized: Stone depths
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061593
+    m_Localized: Cold lands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061594
+    m_Localized: Desert sands
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061595
+    m_Localized: Tropics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061596
+    m_Localized: Rare riches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061597
+    m_Localized: Wild boar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061598
+    m_Localized: Mammoth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061599
+    m_Localized: Lion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061600
+    m_Localized: Eagle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061601
+    m_Localized: Cave dwarf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061602
+    m_Localized: Skeleton miner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061603
+    m_Localized: Game mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061604
+    m_Localized: Survival
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061605
+    m_Localized: Fishing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061606
+    m_Localized: Reel in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352573838061607
+    m_Localized: "One block \u2014 a whole world"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557524422656
+    m_Localized: Phoenix eel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948608
+    m_Localized: Obsidian piranha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948609
+    m_Localized: Magma angler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948610
+    m_Localized: Ash ray
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948611
+    m_Localized: Weight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948612
+    m_Localized: '{0} g'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948613
+    m_Localized: '{0:0.###} kg'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948614
+    m_Localized: Catch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948615
+    m_Localized: Big catch!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948616
+    m_Localized: Trophy catch!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948617
+    m_Localized: New record!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948618
+    m_Localized: 'Record: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948619
+    m_Localized: Trophy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 358557578948620
+    m_Localized: Large fish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 383705438744576
+    m_Localized: Fish trap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 383705468104704
+    m_Localized: '{0} (Trophy)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388375578144768
+    m_Localized: Fanleaf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388375586533376
+    m_Localized: Azure rosette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388375590727680
+    m_Localized: Lilac antlerweed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401640939520
+    m_Localized: Ruby toolsmith
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271168
+    m_Localized: Iron warrior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271169
+    m_Localized: Bear power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271170
+    m_Localized: Orc chieftain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271171
+    m_Localized: Iron sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271172
+    m_Localized: "Connecting to the store\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271173
+    m_Localized: Test purchases are disabled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271174
+    m_Localized: Store setup is incomplete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271175
+    m_Localized: Purchases are unavailable on this platform
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271176
+    m_Localized: Store unavailable. Try again later
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271177
+    m_Localized: No connection to the store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271178
+    m_Localized: "Test store \u2014 no real money is charged"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271179
+    m_Localized: Could not load prices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271180
+    m_Localized: Could not check pending purchases
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271181
+    m_Localized: "Waiting for purchase confirmation\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271182
+    m_Localized: Purchase not completed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271183
+    m_Localized: Could not verify purchase. Reward awaits verification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271184
+    m_Localized: Pack added to inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271185
+    m_Localized: Could not save pack. Delivery will retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271186
+    m_Localized: Pack saved. Store confirmation will retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271187
+    m_Localized: Purchase cancelled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271188
+    m_Localized: Purchase awaiting approval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271189
+    m_Localized: Open the world where the purchase was started
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271190
+    m_Localized: "Free inventory space \u2014 your pack is waiting"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271191
+    m_Localized: View pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271192
+    m_Localized: Hide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271193
+    m_Localized: Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271194
+    m_Localized: Buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271195
+    m_Localized: Test purchase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649401691271196
+    m_Localized: Price appears once the store is connected
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

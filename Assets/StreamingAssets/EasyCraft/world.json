@@ -1,0 +1,126 @@
+{
+  "seed": 1729,
+  "chunkSize": 16,
+  "worldHeight": 64,
+  "expandedTerrain": {
+    "worldHeight": 160,
+    "seaLevel": 68,
+    "snowLine": 115,
+    "deepStoneY": 34,
+    "deepStone": "deep_stone",
+    "mountainScale": 0.0033,
+    "mountainRelief": 67,
+    "riverScale": 0.0052,
+    "riverWidth": 0.018,
+    "lakeThreshold": 0.285,
+    "caveRegionSize": 48,
+    "ores": [
+      {
+        "block": "ruby_ore",
+        "minY": 3,
+        "maxY": 16,
+        "chance": 0.36,
+        "caveVeinChance": 0.88,
+        "caveVeinMaxY": 28,
+        "veinMin": 2,
+        "veinMax": 6,
+        "veinCellSize": 12
+      },
+      {
+        "block": "iron_ore",
+        "minY": 7,
+        "maxY": 76,
+        "chance": 0.011
+      },
+      {
+        "block": "gold_ore",
+        "minY": 5,
+        "maxY": 42,
+        "chance": 0.006
+      },
+      {
+        "block": "coal_ore",
+        "minY": 26,
+        "maxY": 124,
+        "chance": 0.025
+      }
+    ],
+    "caveVariety": {
+      "canyons": true,
+      "canyonChance": 0.14,
+      "canyonMinWidth": 3,
+      "canyonMaxWidth": 6.5,
+      "canyonMinDepth": 24,
+      "canyonMaxDepth": 48
+    }
+  },
+  "viewDistance": 3,
+  "seaLevel": 21,
+  "maxMobs": 12,
+  "maxNightMobs": 5,
+  "terrainScale": 0.018,
+  "climateScale": 0.005,
+  "caveThreshold": 0.72,
+  "mouseSensitivity": 0.12,
+  "walkSpeed": 5,
+  "sprintSpeed": 8,
+  "jumpHeight": 1.25,
+  "gravity": 24,
+  "playerHealth": 20,
+  "reach": 5,
+  "autosaveSeconds": 90,
+  "dayCycleSeconds": 720,
+  "stone": "stone",
+  "bedrock": "bedrock",
+  "water": "water",
+  "ore": "coal_ore",
+  "ores": [
+    {
+      "block": "ruby_ore",
+      "minY": 2,
+      "maxY": 10,
+      "chance": 0.24,
+      "caveVeinChance": 0.78,
+      "caveVeinMaxY": 20,
+      "veinMin": 2,
+      "veinMax": 6,
+      "veinCellSize": 12
+    },
+    {
+      "block": "iron_ore",
+      "minY": 2,
+      "maxY": 22,
+      "chance": 0.018
+    },
+    {
+      "block": "gold_ore",
+      "minY": 4,
+      "maxY": 18,
+      "chance": 0.009
+    },
+    {
+      "block": "coal_ore",
+      "minY": 2,
+      "maxY": 48,
+      "chance": 0.04
+    }
+  ],
+  "starterItems": [
+    "wood_pickaxe",
+    "dirt",
+    "oak_log",
+    "apple"
+  ],
+  "starterCounts": [
+    1,
+    32,
+    8,
+    4
+  ],
+  "caveScale": 0.045,
+  "caveWidth": 0.052,
+  "cavernThreshold": 0.66,
+  "caveEntrances": true,
+  "safeFallHeight": 4,
+  "fallDamagePerBlock": 1
+}

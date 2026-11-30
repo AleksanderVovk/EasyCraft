@@ -1,0 +1,3322 @@
+{
+  "entries": [
+    {
+      "key": "s_10bf9f1d654961",
+      "ru": "\n<color={0}>{1}</color> · {2:P0} · {3:0.##}–{4:0.##} с",
+      "en": "\n<color={0}>{1}</color> · {2:P0} · {3:0.##}–{4:0.##} s",
+      "tr": "\n<color={0}>{1}</color> · {2:P0} · {3:0.##}–{4:0.##} sn"
+    },
+    {
+      "key": "s_9c176895d81298",
+      "ru": "\n{0:0.#} / {1:0.#} с",
+      "en": "\n{0:0.#} / {1:0.#} s",
+      "tr": "\n{0:0.#} / {1:0.#} sn"
+    },
+    {
+      "key": "s_46ac73ff383f27",
+      "ru": "\n{0:0.#} с на топливо",
+      "en": "\n{0:0.#} s per fuel",
+      "tr": "\nYakıt başına {0:0.#} sn"
+    },
+    {
+      "key": "s_a98216dd9cd524",
+      "ru": "\nЕсть: {0} · Нужно: {1}",
+      "en": "\nHave: {0} · Need: {1}",
+      "tr": "\nMevcut: {0} · Gerekli: {1}"
+    },
+    {
+      "key": "s_15bacb578fdcc3",
+      "ru": "\nНет сырья",
+      "en": "\nNo input",
+      "tr": "\nHammadde yok"
+    },
+    {
+      "key": "s_7a86b2781c1af4",
+      "ru": "\nСнижение урона: {0:0.#}%",
+      "en": "\nDamage reduction: {0:0.#}%",
+      "tr": "\nHasar azaltma: %{0:0.#}"
+    },
+    {
+      "key": "s_9c1920dd8db821",
+      "ru": "\nТопливо: {0:0.#} с · {1:0.#} плавок по 10 с",
+      "en": "\nFuel: {0:0.#} s · {1:0.#} smelts of 10 s",
+      "tr": "\nYakıt: {0:0.#} sn · 10 sn süren {1:0.#} eritme"
+    },
+    {
+      "key": "s_78cfd4ad315361",
+      "ru": "+ Создать мир",
+      "en": "+ Create world",
+      "tr": "+ Dünya oluştur"
+    },
+    {
+      "key": "s_5ed71fceda8086",
+      "ru": "2048 × 2048 блоков",
+      "en": "2048 × 2048 blocks",
+      "tr": "2048 × 2048 blok"
+    },
+    {
+      "key": "s_e73d606400fba0",
+      "ru": "30% при попадании: поджигает на 5 секунд",
+      "en": "30% on hit: sets the target on fire for 5 seconds",
+      "tr": "İsabet edince %30 olasılıkla hedefi 5 saniye yakar"
+    },
+    {
+      "key": "s_649df08a448ee3",
+      "ru": "English",
+      "en": "English",
+      "tr": "English"
+    },
+    {
+      "key": "s_efaad145ca7774",
+      "ru": "Türkçe",
+      "en": "Türkçe",
+      "tr": "Türkçe"
+    },
+    {
+      "key": "s_ecb0bb99186f02",
+      "ru": "{0}\nНужно: {1}",
+      "en": "{0}\nRequired: {1}",
+      "tr": "{0}\nGerekli: {1}"
+    },
+    {
+      "key": "s_97be695e0aadef",
+      "ru": "АДМИН-ПАНЕЛЬ",
+      "en": "ADMIN PANEL",
+      "tr": "YÖNETİCİ PANELİ"
+    },
+    {
+      "key": "s_5695330ffb54d4",
+      "ru": "Авто",
+      "en": "Auto",
+      "tr": "Otomatik"
+    },
+    {
+      "key": "s_ed3587442827a1",
+      "ru": "Админ-панель доступна ведущему комнаты",
+      "en": "Only the host can use the admin panel",
+      "tr": "Yönetici panelini yalnızca oda sahibi kullanabilir"
+    },
+    {
+      "key": "s_837289030b6662",
+      "ru": "Алый цветок",
+      "en": "Red flower",
+      "tr": "Kırmızı çiçek"
+    },
+    {
+      "key": "s_a67c8a4ecea524",
+      "ru": "Багровая стражница",
+      "en": "Crimson guardian",
+      "tr": "Kızıl muhafız"
+    },
+    {
+      "key": "s_580d7489b22f77",
+      "ru": "Багровый страж",
+      "en": "Crimson guardian",
+      "tr": "Kızıl muhafız"
+    },
+    {
+      "key": "s_e20a4090972aea",
+      "ru": "Банан",
+      "en": "Banana",
+      "tr": "Muz"
+    },
+    {
+      "key": "s_84fdfa013dce08",
+      "ru": "Белое стекло",
+      "en": "White glass",
+      "tr": "Beyaz cam"
+    },
+    {
+      "key": "s_aaa5e14915921b",
+      "ru": "Белый блок шерсти",
+      "en": "White wool block",
+      "tr": "Beyaz yün bloğu"
+    },
+    {
+      "key": "s_2b33fbda411e9d",
+      "ru": "Белый цветок",
+      "en": "White flower",
+      "tr": "Beyaz çiçek"
+    },
+    {
+      "key": "s_cba213c78cd0b1",
+      "ru": "Берёза",
+      "en": "Birch log",
+      "tr": "Huş kütüğü"
+    },
+    {
+      "key": "s_be009c92bc3b79",
+      "ru": "Берёзовая листва",
+      "en": "Birch leaves",
+      "tr": "Huş yaprakları"
+    },
+    {
+      "key": "s_03d43582806323",
+      "ru": "Берёзовые доски",
+      "en": "Birch planks",
+      "tr": "Huş tahtaları"
+    },
+    {
+      "key": "s_4f2dfacaa34bdc",
+      "ru": "Блоки",
+      "en": "Blocks",
+      "tr": "Bloklar"
+    },
+    {
+      "key": "s_ae1ee0e8828ca0",
+      "ru": "Ботинки",
+      "en": "Boots",
+      "tr": "Çizmeler"
+    },
+    {
+      "key": "s_7dc0ec5fc5c859",
+      "ru": "Броня",
+      "en": "Armor",
+      "tr": "Zırh"
+    },
+    {
+      "key": "s_7d35e3e1ae8285",
+      "ru": "Булава вождя",
+      "en": "Chieftain's mace",
+      "tr": "Şefin gürzü"
+    },
+    {
+      "key": "s_e5965ecfc80cdc",
+      "ru": "Булыжник",
+      "en": "Cobblestone",
+      "tr": "Kırık taş"
+    },
+    {
+      "key": "s_49dfe2262bb714",
+      "ru": "Бутылка с облаком",
+      "en": "Cloud in a bottle",
+      "tr": "Şişedeki bulut"
+    },
+    {
+      "key": "s_a5f829bf6fcc0c",
+      "ru": "Быстрое ломание  ·  ВКЛ",
+      "en": "Instant breaking · ON",
+      "tr": "Anında kırma · AÇIK"
+    },
+    {
+      "key": "s_9b945d704326ba",
+      "ru": "Быстрое ломание  ·  ВЫКЛ",
+      "en": "Instant breaking · OFF",
+      "tr": "Anında kırma · KAPALI"
+    },
+    {
+      "key": "s_d5683676133e16",
+      "ru": "В рюкзаке недостаточно места",
+      "en": "Not enough space in your backpack",
+      "tr": "Sırt çantanda yeterli yer yok"
+    },
+    {
+      "key": "s_94bb95b698b16e",
+      "ru": "В этой точке нет ящика",
+      "en": "There is no crate here",
+      "tr": "Burada sandık yok"
+    },
+    {
+      "key": "s_59d271bdafa2bb",
+      "ru": "ВАШ РЮКЗАК",
+      "en": "YOUR BACKPACK",
+      "tr": "SIRT ÇANTAN"
+    },
+    {
+      "key": "s_0cb3f49a2b6a9d",
+      "ru": "ВАША ОПЛАТА",
+      "en": "YOU GIVE",
+      "tr": "VERDİĞİN"
+    },
+    {
+      "key": "s_b114c8cfe0b4a4",
+      "ru": "ВЫ ПОЛУЧАЕТЕ",
+      "en": "YOU RECEIVE",
+      "tr": "ALDIĞIN"
+    },
+    {
+      "key": "s_9a38bd2868becb",
+      "ru": "Ваша Лошадь",
+      "en": "Your horse",
+      "tr": "Atın"
+    },
+    {
+      "key": "s_fadd33e0583a57",
+      "ru": "Ведро воды",
+      "en": "Water bucket",
+      "tr": "Su kovası"
+    },
+    {
+      "key": "s_17e76569ee74a8",
+      "ru": "Ведро лавы",
+      "en": "Lava bucket",
+      "tr": "Lav kovası"
+    },
+    {
+      "key": "s_735723d3e2a8eb",
+      "ru": "Ведро молока",
+      "en": "Milk bucket",
+      "tr": "Süt kovası"
+    },
+    {
+      "key": "s_b1be78829d5520",
+      "ru": "Вернуться в игру  ·  P",
+      "en": "Back to game · P",
+      "tr": "Oyuna dön · P"
+    },
+    {
+      "key": "s_5e5416ae9e3ab4",
+      "ru": "Вернуться в меню",
+      "en": "Back to menu",
+      "tr": "Menüye dön"
+    },
+    {
+      "key": "s_c12d0e9275d30b",
+      "ru": "Вернуться в мир",
+      "en": "Back to world",
+      "tr": "Dünyaya dön"
+    },
+    {
+      "key": "s_ea6c1162b7016e",
+      "ru": "Верстак",
+      "en": "Workbench",
+      "tr": "Çalışma tezgâhı"
+    },
+    {
+      "key": "s_55126e92c33c5d",
+      "ru": "Ветхая шкура",
+      "en": "Worn hide",
+      "tr": "Yıpranmış post"
+    },
+    {
+      "key": "s_79947b3a5736b0",
+      "ru": "Вкл.",
+      "en": "On",
+      "tr": "Açık"
+    },
+    {
+      "key": "s_5ecbec81464bdc",
+      "ru": "Вода",
+      "en": "Water",
+      "tr": "Su"
+    },
+    {
+      "key": "s_c8478a63228e1e",
+      "ru": "Воздух",
+      "en": "Air",
+      "tr": "Hava"
+    },
+    {
+      "key": "s_f310348ea42264",
+      "ru": "Войти в комнату",
+      "en": "Join room",
+      "tr": "Odaya katıl"
+    },
+    {
+      "key": "s_7a9cb91b8bc93c",
+      "ru": "Волк",
+      "en": "Wolf",
+      "tr": "Kurt"
+    },
+    {
+      "key": "s_56c2b8b9205ed0",
+      "ru": "Волчий нагрудник",
+      "en": "Wolf-hide chestplate",
+      "tr": "Kurt postu göğüslük"
+    },
+    {
+      "key": "s_14617ee240501c",
+      "ru": "Волчий шлем",
+      "en": "Wolf-hide helmet",
+      "tr": "Kurt postu miğfer"
+    },
+    {
+      "key": "s_e9b137cd1ea264",
+      "ru": "Волчьи ботинки",
+      "en": "Wolf-hide boots",
+      "tr": "Kurt postu çizme"
+    },
+    {
+      "key": "s_709b1ea36cb063",
+      "ru": "Волчьи поножи",
+      "en": "Wolf-hide leggings",
+      "tr": "Kurt postu bacak zırhı"
+    },
+    {
+      "key": "s_50e83a2808a9d2",
+      "ru": "Волчья шкура",
+      "en": "Wolf hide",
+      "tr": "Kurt postu"
+    },
+    {
+      "key": "s_3611b1d58d0e77",
+      "ru": "Ворона",
+      "en": "Crow",
+      "tr": "Karga"
+    },
+    {
+      "key": "s_20d7fafb5919e6",
+      "ru": "Вороная лошадь",
+      "en": "Black horse",
+      "tr": "Siyah at"
+    },
+    {
+      "key": "s_29565ec200fcab",
+      "ru": "Восстанавливает 1 сердце каждые 4 секунды",
+      "en": "Restores 1 heart every 4 seconds",
+      "tr": "Her 4 saniyede 1 kalp yeniler"
+    },
+    {
+      "key": "s_30e7f0aa9192d9",
+      "ru": "Восстановить здоровье",
+      "en": "Restore health",
+      "tr": "Canı yenile"
+    },
+    {
+      "key": "s_b0e520d6bc172d",
+      "ru": "Время суток",
+      "en": "Time of day",
+      "tr": "Günün saati"
+    },
+    {
+      "key": "s_fd08da7a630b6b",
+      "ru": "Все",
+      "en": "All",
+      "tr": "Tümü"
+    },
+    {
+      "key": "s_1bfff293582237",
+      "ru": "Вы возродились. Предметы сохранены.",
+      "en": "You respawned. Your items are safe.",
+      "tr": "Yeniden doğdun. Eşyaların korundu."
+    },
+    {
+      "key": "s_3e38b8bcf5be00",
+      "ru": "Вы у входа в заброшенный дом",
+      "en": "You are at the abandoned house entrance",
+      "tr": "Terk edilmiş evin girişindesin"
+    },
+    {
+      "key": "s_dec590e38534f9",
+      "ru": "Вы у входа в лагерь орков",
+      "en": "You are at the orc camp entrance",
+      "tr": "Ork kampının girişindesin"
+    },
+    {
+      "key": "s_063c96f50b7695",
+      "ru": "Выброшено: ",
+      "en": "Dropped: ",
+      "tr": "Yere atıldı: "
+    },
+    {
+      "key": "s_30ae6feac9b598",
+      "ru": "Главное меню",
+      "en": "Main menu",
+      "tr": "Ana menü"
+    },
+    {
+      "key": "s_4d0a49e8f52d6d",
+      "ru": "Глубинный камень",
+      "en": "Deep stone",
+      "tr": "Derinlik taşı"
+    },
+    {
+      "key": "s_7baa1c8e993630",
+      "ru": "Гнедая лошадь",
+      "en": "Bay horse",
+      "tr": "Doru at"
+    },
+    {
+      "key": "s_940be07fc26a87",
+      "ru": "Говядина",
+      "en": "Raw beef",
+      "tr": "Çiğ sığır eti"
+    },
+    {
+      "key": "s_467c6fa50397fe",
+      "ru": "Гравий",
+      "en": "Gravel",
+      "tr": "Çakıl"
+    },
+    {
+      "key": "s_4949ae939e3f55",
+      "ru": "Громкость звуков",
+      "en": "Sound volume",
+      "tr": "Ses düzeyi"
+    },
+    {
+      "key": "s_fef4e97f76f6e8",
+      "ru": "Громкость музыки",
+      "en": "Music volume",
+      "tr": "Müzik düzeyi"
+    },
+    {
+      "key": "s_e3b93313012936",
+      "ru": "Дальше",
+      "en": "Next",
+      "tr": "İleri"
+    },
+    {
+      "key": "s_77af75e60f8405",
+      "ru": "Даёт дополнительный прыжок в воздухе",
+      "en": "Allows one extra jump in midair",
+      "tr": "Havada bir kez daha zıplamanı sağlar"
+    },
+    {
+      "key": "s_40a24f6b083a6f",
+      "ru": "Дверь не может закрыться: проход занят",
+      "en": "Cannot close the door: the doorway is blocked",
+      "tr": "Kapı kapanamıyor: geçit dolu"
+    },
+    {
+      "key": "s_6e760578bda4e9",
+      "ru": "Девочка",
+      "en": "Girl",
+      "tr": "Kız"
+    },
+    {
+      "key": "s_beaf8326818c7f",
+      "ru": "Декор",
+      "en": "Decor",
+      "tr": "Dekorasyon"
+    },
+    {
+      "key": "s_3957a48a0e5e92",
+      "ru": "Деревянная кирка",
+      "en": "Wooden pickaxe",
+      "tr": "Ahşap kazma"
+    },
+    {
+      "key": "s_989127ab237bd0",
+      "ru": "Деревянная лопата",
+      "en": "Wooden shovel",
+      "tr": "Ahşap kürek"
+    },
+    {
+      "key": "s_23d8a56275549b",
+      "ru": "Деревянные ботинки",
+      "en": "Wooden boots",
+      "tr": "Ahşap çizme"
+    },
+    {
+      "key": "s_67aea38ecd32a1",
+      "ru": "Деревянные поножи",
+      "en": "Wooden leggings",
+      "tr": "Ahşap bacak zırhı"
+    },
+    {
+      "key": "s_5c7c623602faf1",
+      "ru": "Деревянный меч",
+      "en": "Wooden sword",
+      "tr": "Ahşap kılıç"
+    },
+    {
+      "key": "s_e89054fe03f376",
+      "ru": "Деревянный нагрудник",
+      "en": "Wooden chestplate",
+      "tr": "Ahşap göğüslük"
+    },
+    {
+      "key": "s_5ccb5ebd3e3ad1",
+      "ru": "Деревянный стул",
+      "en": "Wooden chair",
+      "tr": "Ahşap sandalye"
+    },
+    {
+      "key": "s_94344b7b9d58d2",
+      "ru": "Деревянный топор",
+      "en": "Wooden axe",
+      "tr": "Ahşap balta"
+    },
+    {
+      "key": "s_f1f25f3a5d541e",
+      "ru": "Деревянный шлем",
+      "en": "Wooden helmet",
+      "tr": "Ahşap miğfer"
+    },
+    {
+      "key": "s_1fba50b03837f2",
+      "ru": "Деревянный ящик",
+      "en": "Wooden crate",
+      "tr": "Ahşap sandık"
+    },
+    {
+      "key": "s_1b923147c73c8e",
+      "ru": "Джунгли",
+      "en": "Jungle",
+      "tr": "Tropik orman"
+    },
+    {
+      "key": "s_b08f9cf7bbccf4",
+      "ru": "Диван · бирюзовый",
+      "en": "Sofa · teal",
+      "tr": "Kanepe · turkuaz"
+    },
+    {
+      "key": "s_aa8a4c12770cce",
+      "ru": "Диван · бордовый",
+      "en": "Sofa · burgundy",
+      "tr": "Kanepe · bordo"
+    },
+    {
+      "key": "s_e2d8c890ff96bf",
+      "ru": "Диван · оливковый",
+      "en": "Sofa · olive",
+      "tr": "Kanepe · zeytin yeşili"
+    },
+    {
+      "key": "s_64967ed5c9fe5b",
+      "ru": "Дикая орхидея",
+      "en": "Wild orchid",
+      "tr": "Yabani orkide"
+    },
+    {
+      "key": "s_03dc399fa2bfe3",
+      "ru": "Дикий помидор",
+      "en": "Wild tomato plant",
+      "tr": "Yabani domates bitkisi"
+    },
+    {
+      "key": "s_b90d3b294a1fd0",
+      "ru": "Для декора нужны свободное место и ровная опора",
+      "en": "Decor needs free space and a level surface",
+      "tr": "Dekorasyon için boş alan ve düz bir zemin gerekli"
+    },
+    {
+      "key": "s_92f3f459ece3d2",
+      "ru": "Дом",
+      "en": "Home",
+      "tr": "Ev"
+    },
+    {
+      "key": "s_850ccd927c829b",
+      "ru": "Древесный уголь",
+      "en": "Charcoal",
+      "tr": "Odun kömürü"
+    },
+    {
+      "key": "s_3d5fcc42e932f6",
+      "ru": "Дубовая дверь",
+      "en": "Oak door",
+      "tr": "Meşe kapı"
+    },
+    {
+      "key": "s_f90f75f5a42e5a",
+      "ru": "Дубовая листва",
+      "en": "Oak leaves",
+      "tr": "Meşe yaprakları"
+    },
+    {
+      "key": "s_b2a7ef03c09d43",
+      "ru": "Дубовая листва с яблоками",
+      "en": "Oak leaves with apples",
+      "tr": "Elmalı meşe yaprakları"
+    },
+    {
+      "key": "s_8cdd21f88daee3",
+      "ru": "Дубовое бревно",
+      "en": "Oak log",
+      "tr": "Meşe kütüğü"
+    },
+    {
+      "key": "s_341fb98eea9f51",
+      "ru": "Дубовые доски",
+      "en": "Oak planks",
+      "tr": "Meşe tahtaları"
+    },
+    {
+      "key": "s_53313b92821ca3",
+      "ru": "Дёрн",
+      "en": "Grass block",
+      "tr": "Çimen bloğu"
+    },
+    {
+      "key": "s_2af9ea590327cd",
+      "ru": "Еда",
+      "en": "Food",
+      "tr": "Yiyecek"
+    },
+    {
+      "key": "s_320840714922c0",
+      "ru": "Еловая хвоя",
+      "en": "Spruce needles",
+      "tr": "Ladin iğne yaprakları"
+    },
+    {
+      "key": "s_52f47868e6af2b",
+      "ru": "Еловые доски",
+      "en": "Spruce planks",
+      "tr": "Ladin tahtaları"
+    },
+    {
+      "key": "s_cb42e8d363f3b8",
+      "ru": "Жар: {0:0.#} с",
+      "en": "Burn time: {0:0.#} s",
+      "tr": "Yanma süresi: {0:0.#} sn"
+    },
+    {
+      "key": "s_5e49af07939249",
+      "ru": "Жареная говядина",
+      "en": "Cooked beef",
+      "tr": "Pişmiş sığır eti"
+    },
+    {
+      "key": "s_aaa4ccd0c88054",
+      "ru": "Жареная курица",
+      "en": "Cooked chicken",
+      "tr": "Pişmiş tavuk"
+    },
+    {
+      "key": "s_41c6f9b95c485a",
+      "ru": "Жареное медвежье мясо",
+      "en": "Cooked bear meat",
+      "tr": "Pişmiş ayı eti"
+    },
+    {
+      "key": "s_5fc4c9e86df910",
+      "ru": "Железная кирка",
+      "en": "Iron pickaxe",
+      "tr": "Demir kazma"
+    },
+    {
+      "key": "s_73d374947403db",
+      "ru": "Железная лопата",
+      "en": "Iron shovel",
+      "tr": "Demir kürek"
+    },
+    {
+      "key": "s_b5f48dda596b81",
+      "ru": "Железная руда",
+      "en": "Iron ore",
+      "tr": "Demir cevheri"
+    },
+    {
+      "key": "s_8a0f5c62ba6c8c",
+      "ru": "Железное ведро",
+      "en": "Iron bucket",
+      "tr": "Demir kova"
+    },
+    {
+      "key": "s_202d6a6730bd1d",
+      "ru": "Железные ботинки",
+      "en": "Iron boots",
+      "tr": "Demir çizme"
+    },
+    {
+      "key": "s_f66fb3414d1e82",
+      "ru": "Железные поножи",
+      "en": "Iron leggings",
+      "tr": "Demir bacak zırhı"
+    },
+    {
+      "key": "s_218100295019d3",
+      "ru": "Железный нагрудник",
+      "en": "Iron chestplate",
+      "tr": "Demir göğüslük"
+    },
+    {
+      "key": "s_6dba3cfadd04bf",
+      "ru": "Железный слиток",
+      "en": "Iron ingot",
+      "tr": "Demir külçesi"
+    },
+    {
+      "key": "s_3e08661ccf6c8b",
+      "ru": "Железный топор",
+      "en": "Iron axe",
+      "tr": "Demir balta"
+    },
+    {
+      "key": "s_13cbe9bd7125be",
+      "ru": "Железный шлем",
+      "en": "Iron helmet",
+      "tr": "Demir miğfer"
+    },
+    {
+      "key": "s_bb4d0fc148ce06",
+      "ru": "Жёлтое стекло",
+      "en": "Yellow glass",
+      "tr": "Sarı cam"
+    },
+    {
+      "key": "s_35d65c00b0f254",
+      "ru": "Жёлтый блок шерсти",
+      "en": "Yellow wool block",
+      "tr": "Sarı yün bloğu"
+    },
+    {
+      "key": "s_11b400164469fe",
+      "ru": "Жёлтый цветок",
+      "en": "Yellow flower",
+      "tr": "Sarı çiçek"
+    },
+    {
+      "key": "s_757ee64ed16749",
+      "ru": "Забор из кольев",
+      "en": "Stake fence",
+      "tr": "Kazık çit"
+    },
+    {
+      "key": "s_8139290e2e2783",
+      "ru": "Заброшенный дом",
+      "en": "Abandoned house",
+      "tr": "Terk edilmiş ev"
+    },
+    {
+      "key": "s_4ae50d30739d58",
+      "ru": "Закрыть",
+      "en": "Close",
+      "tr": "Kapat"
+    },
+    {
+      "key": "s_728f78c24f672e",
+      "ru": "Закрыть  ·  F4",
+      "en": "Close · F4",
+      "tr": "Kapat · F4"
+    },
+    {
+      "key": "s_5a03cf9fd1d1f3",
+      "ru": "Замедляют падение при скольжении вдоль стены",
+      "en": "Slow your fall while sliding along a wall",
+      "tr": "Duvar boyunca kayarken düşüşünü yavaşlatır"
+    },
+    {
+      "key": "s_4fe05e4fb52f43",
+      "ru": "Заснеженная земля",
+      "en": "Snowy grass block",
+      "tr": "Karlı çimen bloğu"
+    },
+    {
+      "key": "s_deae223cb9915a",
+      "ru": "Защита  ",
+      "en": "Protection  ",
+      "tr": "Koruma  "
+    },
+    {
+      "key": "s_ceefb5e83c7a48",
+      "ru": "Здесь нельзя вылить воду",
+      "en": "Cannot pour water here",
+      "tr": "Buraya su dökülemez"
+    },
+    {
+      "key": "s_42c202f992af55",
+      "ru": "Здесь нельзя вылить лаву",
+      "en": "Cannot pour lava here",
+      "tr": "Buraya lav dökülemez"
+    },
+    {
+      "key": "s_32b291c95902c9",
+      "ru": "Здоровье восстановлено",
+      "en": "Health restored",
+      "tr": "Can yenilendi"
+    },
+    {
+      "key": "s_42ff10b731b329",
+      "ru": "Земля",
+      "en": "Dirt",
+      "tr": "Toprak"
+    },
+    {
+      "key": "s_eb1dd472c9fd2e",
+      "ru": "Золотая кирка",
+      "en": "Gold pickaxe",
+      "tr": "Altın kazma"
+    },
+    {
+      "key": "s_d59b7c355c13ec",
+      "ru": "Золотая лопата",
+      "en": "Gold shovel",
+      "tr": "Altın kürek"
+    },
+    {
+      "key": "s_b1392292cf895e",
+      "ru": "Золотая руда",
+      "en": "Gold ore",
+      "tr": "Altın cevheri"
+    },
+    {
+      "key": "s_d5e653ba2c04f3",
+      "ru": "Золотой меч",
+      "en": "Gold sword",
+      "tr": "Altın kılıç"
+    },
+    {
+      "key": "s_9488980c73a7d9",
+      "ru": "Золотой слиток",
+      "en": "Gold ingot",
+      "tr": "Altın külçesi"
+    },
+    {
+      "key": "s_222529c3b320d2",
+      "ru": "Золотой топор",
+      "en": "Gold axe",
+      "tr": "Altın balta"
+    },
+    {
+      "key": "s_b95c464de9e3fb",
+      "ru": "Золотой трон",
+      "en": "Golden throne",
+      "tr": "Altın taht"
+    },
+    {
+      "key": "s_737eeba1bd64f2",
+      "ru": "Зомби",
+      "en": "Zombie",
+      "tr": "Zombi"
+    },
+    {
+      "key": "s_8443afc46751f0",
+      "ru": "ИНВЕНТАРЬ",
+      "en": "INVENTORY",
+      "tr": "ENVANTER"
+    },
+    {
+      "key": "s_de666642d76571",
+      "ru": "Игрок",
+      "en": "Player",
+      "tr": "Oyuncu"
+    },
+    {
+      "key": "s_b4e7f0d00e6bdc",
+      "ru": "Имя путешественника",
+      "en": "Traveler name",
+      "tr": "Gezgin adı"
+    },
+    {
+      "key": "s_c0eca9e22988f4",
+      "ru": "Инструменты",
+      "en": "Tools",
+      "tr": "Aletler"
+    },
+    {
+      "key": "s_dd35860eaf42a3",
+      "ru": "КРАФТ",
+      "en": "CRAFTING",
+      "tr": "ÜRETİM"
+    },
+    {
+      "key": "s_c8a4695b0a0a5c",
+      "ru": "Кактус",
+      "en": "Cactus",
+      "tr": "Kaktüs"
+    },
+    {
+      "key": "s_863f3ec474c9ab",
+      "ru": "Каменная кирка",
+      "en": "Stone pickaxe",
+      "tr": "Taş kazma"
+    },
+    {
+      "key": "s_2000207fce7c6d",
+      "ru": "Каменная лопата",
+      "en": "Stone shovel",
+      "tr": "Taş kürek"
+    },
+    {
+      "key": "s_436b77ef4c74fa",
+      "ru": "Каменная печка",
+      "en": "Stone furnace",
+      "tr": "Taş fırın"
+    },
+    {
+      "key": "s_cf054c0983a751",
+      "ru": "Каменный меч",
+      "en": "Stone sword",
+      "tr": "Taş kılıç"
+    },
+    {
+      "key": "s_9289a9b7d31efe",
+      "ru": "Каменный топор",
+      "en": "Stone axe",
+      "tr": "Taş balta"
+    },
+    {
+      "key": "s_942d7551871598",
+      "ru": "Камень",
+      "en": "Stone",
+      "tr": "Taş"
+    },
+    {
+      "key": "s_2a66d059919dbe",
+      "ru": "Кирпичи",
+      "en": "Bricks",
+      "tr": "Tuğlalar"
+    },
+    {
+      "key": "s_f07b3b36b9dc09",
+      "ru": "Клубника",
+      "en": "Strawberry",
+      "tr": "Çilek"
+    },
+    {
+      "key": "s_538f3b14b2636c",
+      "ru": "Клубника — рост 1/8",
+      "en": "Strawberry — growth 1/8",
+      "tr": "Çilek — büyüme 1/8"
+    },
+    {
+      "key": "s_b83da13dd6866e",
+      "ru": "Клубника — рост 2/8",
+      "en": "Strawberry — growth 2/8",
+      "tr": "Çilek — büyüme 2/8"
+    },
+    {
+      "key": "s_1d984dbb3bf8cc",
+      "ru": "Клубника — рост 3/8",
+      "en": "Strawberry — growth 3/8",
+      "tr": "Çilek — büyüme 3/8"
+    },
+    {
+      "key": "s_5720eb198bad37",
+      "ru": "Клубника — рост 4/8",
+      "en": "Strawberry — growth 4/8",
+      "tr": "Çilek — büyüme 4/8"
+    },
+    {
+      "key": "s_4c78202bb7ce5d",
+      "ru": "Клубника — рост 5/8",
+      "en": "Strawberry — growth 5/8",
+      "tr": "Çilek — büyüme 5/8"
+    },
+    {
+      "key": "s_b647e67b54a7c4",
+      "ru": "Клубника — рост 6/8",
+      "en": "Strawberry — growth 6/8",
+      "tr": "Çilek — büyüme 6/8"
+    },
+    {
+      "key": "s_4a90acde131989",
+      "ru": "Клубника — рост 7/8",
+      "en": "Strawberry — growth 7/8",
+      "tr": "Çilek — büyüme 7/8"
+    },
+    {
+      "key": "s_e4a15b0449b19c",
+      "ru": "Клубничный пирог",
+      "en": "Strawberry pie",
+      "tr": "Çilekli turta"
+    },
+    {
+      "key": "s_2397f9cedd072c",
+      "ru": "Коврик 1×1 · волны",
+      "en": "1×1 mat · waves",
+      "tr": "1×1 paspas · dalga"
+    },
+    {
+      "key": "s_cac0b507ce388a",
+      "ru": "Коврик 1×1 · полосы",
+      "en": "1×1 mat · stripes",
+      "tr": "1×1 paspas · çizgili"
+    },
+    {
+      "key": "s_9ac028d96c6940",
+      "ru": "Коврик 1×1 · ромбы",
+      "en": "1×1 mat · diamonds",
+      "tr": "1×1 paspas · baklava"
+    },
+    {
+      "key": "s_59cd93772bcfdb",
+      "ru": "Ковёр 2×2 · волны",
+      "en": "2×2 rug · waves",
+      "tr": "2×2 halı · dalga"
+    },
+    {
+      "key": "s_19a81b222fca28",
+      "ru": "Ковёр 2×2 · полосы",
+      "en": "2×2 rug · stripes",
+      "tr": "2×2 halı · çizgili"
+    },
+    {
+      "key": "s_25f8ac577ddc99",
+      "ru": "Ковёр 2×2 · ромбы",
+      "en": "2×2 rug · diamonds",
+      "tr": "2×2 halı · baklava"
+    },
+    {
+      "key": "s_13045135cf82d9",
+      "ru": "Ковёр 4×4 · волны",
+      "en": "4×4 rug · waves",
+      "tr": "4×4 halı · dalga"
+    },
+    {
+      "key": "s_581d78baf13313",
+      "ru": "Ковёр 4×4 · полосы",
+      "en": "4×4 rug · stripes",
+      "tr": "4×4 halı · çizgili"
+    },
+    {
+      "key": "s_32f6290105b150",
+      "ru": "Ковёр 4×4 · ромбы",
+      "en": "4×4 rug · diamonds",
+      "tr": "4×4 halı · baklava"
+    },
+    {
+      "key": "s_7cb88e8347988e",
+      "ru": "Ковёр 6×6 · волны",
+      "en": "6×6 rug · waves",
+      "tr": "6×6 halı · dalga"
+    },
+    {
+      "key": "s_c6a44b405a0273",
+      "ru": "Ковёр 6×6 · полосы",
+      "en": "6×6 rug · stripes",
+      "tr": "6×6 halı · çizgili"
+    },
+    {
+      "key": "s_a420009135facd",
+      "ru": "Ковёр 6×6 · ромбы",
+      "en": "6×6 rug · diamonds",
+      "tr": "6×6 halı · baklava"
+    },
+    {
+      "key": "s_29aecc882e570b",
+      "ru": "Когти-кошки",
+      "en": "Cat claws",
+      "tr": "Kedi pençeleri"
+    },
+    {
+      "key": "s_4c5f67a919a318",
+      "ru": "Кожа орка",
+      "en": "Orc leather",
+      "tr": "Ork derisi"
+    },
+    {
+      "key": "s_e7c50f4c5cc8d1",
+      "ru": "Кольцо огня",
+      "en": "Fire ring",
+      "tr": "Ateş yüzüğü"
+    },
+    {
+      "key": "s_221f22f48eaa98",
+      "ru": "Кольцо регенерации",
+      "en": "Regeneration ring",
+      "tr": "Yenilenme yüzüğü"
+    },
+    {
+      "key": "s_af75da66f10eb9",
+      "ru": "Комната: ",
+      "en": "Room: ",
+      "tr": "Oda: "
+    },
+    {
+      "key": "s_c0f0842ba91e4d",
+      "ru": "Коренная порода",
+      "en": "Bedrock",
+      "tr": "Ana kaya"
+    },
+    {
+      "key": "s_3e491c9d6728cb",
+      "ru": "Корова",
+      "en": "Cow",
+      "tr": "İnek"
+    },
+    {
+      "key": "s_c87e9bcdb852e6",
+      "ru": "Кость",
+      "en": "Bone",
+      "tr": "Kemik"
+    },
+    {
+      "key": "s_ea04debe250c5c",
+      "ru": "Костяное копьё",
+      "en": "Bone spear",
+      "tr": "Kemik mızrak"
+    },
+    {
+      "key": "s_bfcfa9db0eda63",
+      "ru": "Костёр",
+      "en": "Campfire",
+      "tr": "Kamp ateşi"
+    },
+    {
+      "key": "s_dc9616e2c4037f",
+      "ru": "Красное стекло",
+      "en": "Red glass",
+      "tr": "Kırmızı cam"
+    },
+    {
+      "key": "s_98efac8082ec13",
+      "ru": "Красный блок шерсти",
+      "en": "Red wool block",
+      "tr": "Kırmızı yün bloğu"
+    },
+    {
+      "key": "s_7f22bfdd3bdf6b",
+      "ru": "Кровать недоступна. Вы возродились в безопасной точке.",
+      "en": "Your bed is unavailable. You respawned at a safe location.",
+      "tr": "Yatağın kullanılamıyor. Güvenli bir yerde yeniden doğdun."
+    },
+    {
+      "key": "s_138c951d78a877",
+      "ru": "Кровать путешественника",
+      "en": "Traveler's bed",
+      "tr": "Gezgin yatağı"
+    },
+    {
+      "key": "s_2f257a2a86f0a0",
+      "ru": "Кровать с шерстью",
+      "en": "Wool bed",
+      "tr": "Yün yatak"
+    },
+    {
+      "key": "s_63b47b47a39713",
+      "ru": "Крокодил",
+      "en": "Crocodile",
+      "tr": "Timsah"
+    },
+    {
+      "key": "s_c970fc097943c8",
+      "ru": "Крылья",
+      "en": "Wings",
+      "tr": "Kanatlar"
+    },
+    {
+      "key": "s_021955e23c3814",
+      "ru": "Крюк",
+      "en": "Grappling hook",
+      "tr": "Kanca"
+    },
+    {
+      "key": "s_3a4fa90d9e1297",
+      "ru": "Куриное мясо",
+      "en": "Raw chicken",
+      "tr": "Çiğ tavuk eti"
+    },
+    {
+      "key": "s_e7ea3406fba3c0",
+      "ru": "Куриное яйцо",
+      "en": "Chicken egg",
+      "tr": "Tavuk yumurtası"
+    },
+    {
+      "key": "s_8b2fbc7597c407",
+      "ru": "Курица",
+      "en": "Chicken",
+      "tr": "Tavuk"
+    },
+    {
+      "key": "s_16e96b28e7f98a",
+      "ru": "Куст клубники",
+      "en": "Strawberry plant",
+      "tr": "Çilek bitkisi"
+    },
+    {
+      "key": "s_8df9262fbd38a3",
+      "ru": "Куст помидоров",
+      "en": "Tomato plant",
+      "tr": "Domates bitkisi"
+    },
+    {
+      "key": "s_4cd29502effc50",
+      "ru": "Лава",
+      "en": "Lava",
+      "tr": "Lav"
+    },
+    {
+      "key": "s_b503bdb35ab1bf",
+      "ru": "Лагерь орков",
+      "en": "Orc camp",
+      "tr": "Ork kampı"
+    },
+    {
+      "key": "s_007e2b4f74406e",
+      "ru": "Латаная шкура",
+      "en": "Patched hide",
+      "tr": "Yamalı post"
+    },
+    {
+      "key": "s_61c80fa87ef11a",
+      "ru": "Лейка",
+      "en": "Watering can",
+      "tr": "Sulama kabı"
+    },
+    {
+      "key": "s_4ae0ac5e8e31ef",
+      "ru": "Лейка с водой",
+      "en": "Filled watering can",
+      "tr": "Dolu sulama kabı"
+    },
+    {
+      "key": "s_7886460d331404",
+      "ru": "Лесная долина",
+      "en": "Forest valley",
+      "tr": "Orman vadisi"
+    },
+    {
+      "key": "s_9ce56137bef7a1",
+      "ru": "Лесная следопытка",
+      "en": "Forest ranger",
+      "tr": "Orman izcisi"
+    },
+    {
+      "key": "s_644354ed7e19e4",
+      "ru": "Лесной следопыт",
+      "en": "Forest ranger",
+      "tr": "Orman izcisi"
+    },
+    {
+      "key": "s_3165d0583be7ca",
+      "ru": "Лестница",
+      "en": "Ladder",
+      "tr": "Merdiven"
+    },
+    {
+      "key": "s_388357a3a156a6",
+      "ru": "Лестнице нужна стена",
+      "en": "A ladder needs a wall",
+      "tr": "Merdiven için duvar gerekli"
+    },
+    {
+      "key": "s_4d79b55be082c6",
+      "ru": "Луговая трава",
+      "en": "Meadow grass",
+      "tr": "Çayır otu"
+    },
+    {
+      "key": "s_4c89c31fe0081e",
+      "ru": "Лук",
+      "en": "Bow",
+      "tr": "Yay"
+    },
+    {
+      "key": "s_62918322cfc126",
+      "ru": "МИРЫ И ПРИКЛЮЧЕНИЯ",
+      "en": "WORLDS AND ADVENTURES",
+      "tr": "DÜNYALAR VE MACERALAR"
+    },
+    {
+      "key": "s_1290cf861a9c94",
+      "ru": "Магнит",
+      "en": "Magnet",
+      "tr": "Mıknatıs"
+    },
+    {
+      "key": "s_58118ecb067569",
+      "ru": "Мальчик",
+      "en": "Boy",
+      "tr": "Erkek"
+    },
+    {
+      "key": "s_5e30f01694b5d3",
+      "ru": "Материалы",
+      "en": "Materials",
+      "tr": "Malzemeler"
+    },
+    {
+      "key": "s_641f93093ae575",
+      "ru": "Медведь",
+      "en": "Bear",
+      "tr": "Ayı"
+    },
+    {
+      "key": "s_f4fd99e5ec8ac0",
+      "ru": "Медвежий нагрудник",
+      "en": "Bear-hide chestplate",
+      "tr": "Ayı postu göğüslük"
+    },
+    {
+      "key": "s_7b7ce36a81a9fa",
+      "ru": "Медвежий шлем",
+      "en": "Bear-hide helmet",
+      "tr": "Ayı postu miğfer"
+    },
+    {
+      "key": "s_f9519e68cf088b",
+      "ru": "Медвежье мясо",
+      "en": "Raw bear meat",
+      "tr": "Çiğ ayı eti"
+    },
+    {
+      "key": "s_b0fe6ce0be44f5",
+      "ru": "Медвежьи ботинки",
+      "en": "Bear-hide boots",
+      "tr": "Ayı postu çizme"
+    },
+    {
+      "key": "s_7283eae393a298",
+      "ru": "Медвежьи поножи",
+      "en": "Bear-hide leggings",
+      "tr": "Ayı postu bacak zırhı"
+    },
+    {
+      "key": "s_0de5602aa4e11e",
+      "ru": "Медвежья шкура",
+      "en": "Bear hide",
+      "tr": "Ayı postu"
+    },
+    {
+      "key": "s_b8d581ab104c8d",
+      "ru": "Мир не найден",
+      "en": "World not found",
+      "tr": "Dünya bulunamadı"
+    },
+    {
+      "key": "s_3f57cd76e39fd1",
+      "ru": "Мир сохранён",
+      "en": "World saved",
+      "tr": "Dünya kaydedildi"
+    },
+    {
+      "key": "s_d7da48e4fddaf3",
+      "ru": "Можно создать",
+      "en": "Craftable",
+      "tr": "Üretilebilir"
+    },
+    {
+      "key": "s_eb2c1254e065f9",
+      "ru": "Мои миры",
+      "en": "My worlds",
+      "tr": "Dünyalarım"
+    },
+    {
+      "key": "s_e07d369db2f492",
+      "ru": "Мой мир",
+      "en": "My world",
+      "tr": "Dünyam"
+    },
+    {
+      "key": "s_f17ea46b9021d5",
+      "ru": "Монета",
+      "en": "Coin",
+      "tr": "Sikke"
+    },
+    {
+      "key": "s_0f1d67d16b0cf5",
+      "ru": "Монеты в рюкзаке  ·  ",
+      "en": "Coins in backpack · ",
+      "tr": "Çantadaki sikkeler · "
+    },
+    {
+      "key": "s_12eb77883d669a",
+      "ru": "Морковь",
+      "en": "Carrot",
+      "tr": "Havuç"
+    },
+    {
+      "key": "s_75b57aa7f2e77b",
+      "ru": "Морковь — рост 1/8",
+      "en": "Carrot — growth 1/8",
+      "tr": "Havuç — büyüme 1/8"
+    },
+    {
+      "key": "s_67b31b4d38d1aa",
+      "ru": "Морковь — рост 2/8",
+      "en": "Carrot — growth 2/8",
+      "tr": "Havuç — büyüme 2/8"
+    },
+    {
+      "key": "s_b2a55e1f93fea2",
+      "ru": "Морковь — рост 3/8",
+      "en": "Carrot — growth 3/8",
+      "tr": "Havuç — büyüme 3/8"
+    },
+    {
+      "key": "s_0d2e226532e30c",
+      "ru": "Морковь — рост 4/8",
+      "en": "Carrot — growth 4/8",
+      "tr": "Havuç — büyüme 4/8"
+    },
+    {
+      "key": "s_34e0e3db973803",
+      "ru": "Морковь — рост 5/8",
+      "en": "Carrot — growth 5/8",
+      "tr": "Havuç — büyüme 5/8"
+    },
+    {
+      "key": "s_c79a5c990007f5",
+      "ru": "Морковь — рост 6/8",
+      "en": "Carrot — growth 6/8",
+      "tr": "Havuç — büyüme 6/8"
+    },
+    {
+      "key": "s_61df6e0e433687",
+      "ru": "Морковь — рост 7/8",
+      "en": "Carrot — growth 7/8",
+      "tr": "Havuç — büyüme 7/8"
+    },
+    {
+      "key": "s_afedb7302f8285",
+      "ru": "Морковь — созрела",
+      "en": "Carrot — ready to harvest",
+      "tr": "Havuç — hasada hazır"
+    },
+    {
+      "key": "s_6df412b061f64c",
+      "ru": "Мультиплеер отключён",
+      "en": "Multiplayer is disabled",
+      "tr": "Çok oyunculu mod kapalı"
+    },
+    {
+      "key": "s_863d4d38aebbe9",
+      "ru": "Мягкая шерсть",
+      "en": "Soft wool",
+      "tr": "Yumuşak yün"
+    },
+    {
+      "key": "s_f2bd5ec51cb712",
+      "ru": "НАСТРОЙКИ",
+      "en": "SETTINGS",
+      "tr": "AYARLAR"
+    },
+    {
+      "key": "s_09ec8d32766d30",
+      "ru": "Нагрудник",
+      "en": "Chestplate",
+      "tr": "Göğüslük"
+    },
+    {
+      "key": "s_f6dab074d7bbc4",
+      "ru": "Назад",
+      "en": "Back",
+      "tr": "Geri"
+    },
+    {
+      "key": "s_55c12495ec191a",
+      "ru": "Название комнаты",
+      "en": "Room name",
+      "tr": "Oda adı"
+    },
+    {
+      "key": "s_66f56f3b507d76",
+      "ru": "Название комнаты не указано",
+      "en": "Enter a room name",
+      "tr": "Bir oda adı gir"
+    },
+    {
+      "key": "s_2cdcdcd4cd7def",
+      "ru": "Название мира",
+      "en": "World name",
+      "tr": "Dünya adı"
+    },
+    {
+      "key": "s_6336367d2a4627",
+      "ru": "Название мира должно содержать от 1 до 24 символов",
+      "en": "World names must contain 1 to 24 characters",
+      "tr": "Dünya adı 1 ile 24 karakter arasında olmalı"
+    },
+    {
+      "key": "s_c7a4d4d7c11d5a",
+      "ru": "Настройки · P",
+      "en": "Settings · P",
+      "tr": "Ayarlar · P"
+    },
+    {
+      "key": "s_13fb34dd9fab0f",
+      "ru": "Не найден безопасный вход в лагерь",
+      "en": "No safe entrance to a camp was found",
+      "tr": "Kampa güvenli bir giriş bulunamadı"
+    },
+    {
+      "key": "s_b80f15025de5aa",
+      "ru": "Не найден безопасный вход к дому",
+      "en": "No safe entrance to a house was found",
+      "tr": "Eve güvenli bir giriş bulunamadı"
+    },
+    {
+      "key": "s_5515db1d65ff22",
+      "ru": "Не удалось загрузить мир. Сохранение оставлено без изменений.",
+      "en": "Could not load the world. The save file was preserved.",
+      "tr": "Dünya yüklenemedi. Kayıt dosyası korundu."
+    },
+    {
+      "key": "s_8f2ce39b3a0aae",
+      "ru": "Не удалось подключиться: ",
+      "en": "Could not connect: ",
+      "tr": "Bağlanılamadı: "
+    },
+    {
+      "key": "s_f924b57474d2c5",
+      "ru": "Не удалось прочитать миры: ",
+      "en": "Could not read worlds: ",
+      "tr": "Dünyalar okunamadı: "
+    },
+    {
+      "key": "s_eb5ac088f75138",
+      "ru": "Не удалось прочитать сохранение. Файл сохранён: ",
+      "en": "Could not read the save. File preserved: ",
+      "tr": "Kayıt okunamadı. Dosya korundu: "
+    },
+    {
+      "key": "s_c7852b48f07920",
+      "ru": "Не удалось прочитать список миров",
+      "en": "Could not read the world list",
+      "tr": "Dünya listesi okunamadı"
+    },
+    {
+      "key": "s_7675c2510c4cef",
+      "ru": "Не удалось сесть на лошадь",
+      "en": "Could not mount the horse",
+      "tr": "Ata binilemedi"
+    },
+    {
+      "key": "s_e4b840ec7b3880",
+      "ru": "Недопустимый символ в названии",
+      "en": "The name contains an invalid character",
+      "tr": "Ad geçersiz bir karakter içeriyor"
+    },
+    {
+      "key": "s_1047bb7befc0e5",
+      "ru": "Неизвестная ошибка",
+      "en": "Unknown error",
+      "tr": "Bilinmeyen hata"
+    },
+    {
+      "key": "s_cf107b1127653a",
+      "ru": "Некорректный выброшенный предмет в сохранении",
+      "en": "The save contains an invalid dropped item",
+      "tr": "Kayıtta geçersiz bir yere atılmış eşya var"
+    },
+    {
+      "key": "s_b97adf99cc272c",
+      "ru": "Некорректный предмет в ящике: ",
+      "en": "Invalid item in crate: ",
+      "tr": "Sandıkta geçersiz eşya: "
+    },
+    {
+      "key": "s_2b3c5ce649cf3d",
+      "ru": "Нельзя закрыть дверь: проход занят",
+      "en": "Cannot close the door: the doorway is blocked",
+      "tr": "Kapı kapatılamıyor: geçit dolu"
+    },
+    {
+      "key": "s_352fb2debc8023",
+      "ru": "Нет безопасной точки в биоме «",
+      "en": "No safe location in biome “",
+      "tr": "Biyomda güvenli nokta yok: “"
+    },
+    {
+      "key": "s_5632b84762ef8a",
+      "ru": "Нет места",
+      "en": "No space",
+      "tr": "Yer yok"
+    },
+    {
+      "key": "s_7eafa51836c862",
+      "ru": "Нет предметов",
+      "en": "No items",
+      "tr": "Eşya yok"
+    },
+    {
+      "key": "s_0d06d86de677e2",
+      "ru": "Нет свободного места",
+      "en": "No free space",
+      "tr": "Boş yer yok"
+    },
+    {
+      "key": "s_46bfd3b93d5e3b",
+      "ru": "Нет соединения с комнатой",
+      "en": "Not connected to the room",
+      "tr": "Odaya bağlı değilsin"
+    },
+    {
+      "key": "s_56bcb275d22985",
+      "ru": "Низкая трава",
+      "en": "Short grass",
+      "tr": "Kısa ot"
+    },
+    {
+      "key": "s_c1b199f594db92",
+      "ru": "Нить",
+      "en": "String",
+      "tr": "İp"
+    },
+    {
+      "key": "s_1e1b70b17c4267",
+      "ru": "Ничего не найдено",
+      "en": "Nothing found",
+      "tr": "Sonuç bulunamadı"
+    },
+    {
+      "key": "s_83abd81c124a97",
+      "ru": "Новый мир",
+      "en": "New world",
+      "tr": "Yeni dünya"
+    },
+    {
+      "key": "s_b651d73e742315",
+      "ru": "Ноуклип  ·  ВКЛ",
+      "en": "Noclip · ON",
+      "tr": "Serbest geçiş · AÇIK"
+    },
+    {
+      "key": "s_bbb167eff1b744",
+      "ru": "Ноуклип  ·  ВЫКЛ",
+      "en": "Noclip · OFF",
+      "tr": "Serbest geçiş · KAPALI"
+    },
+    {
+      "key": "s_909c0787e3d49b",
+      "ru": "Нужен источник воды или лавы",
+      "en": "A water or lava source is required",
+      "tr": "Su veya lav kaynağı gerekli"
+    },
+    {
+      "key": "s_c1a9dc96c01c94",
+      "ru": "Нужны материалы",
+      "en": "Materials needed",
+      "tr": "Malzeme gerekli"
+    },
+    {
+      "key": "s_c1978399076f44",
+      "ru": "Нужны свободное место и опора",
+      "en": "Free space and support are required",
+      "tr": "Boş alan ve destek gerekli"
+    },
+    {
+      "key": "s_605d2fc9ec6953",
+      "ru": "Обмен",
+      "en": "Trade",
+      "tr": "Takas"
+    },
+    {
+      "key": "s_c772d8a272d9f6",
+      "ru": "Овечка",
+      "en": "Sheep",
+      "tr": "Koyun"
+    },
+    {
+      "key": "s_f613a40d8a7e0d",
+      "ru": "Оглушение",
+      "en": "Stun",
+      "tr": "Sersemletme"
+    },
+    {
+      "key": "s_5225912db42d85",
+      "ru": "Одиночная игра",
+      "en": "Single player",
+      "tr": "Tek oyunculu"
+    },
+    {
+      "key": "s_80cb933a4b98fa",
+      "ru": "Оконная рама",
+      "en": "Window frame",
+      "tr": "Pencere çerçevesi"
+    },
+    {
+      "key": "s_d312cd30ade7df",
+      "ru": "Оплата вернётся, когда в рюкзаке будет место",
+      "en": "Your payment will return when there is room in your backpack",
+      "tr": "Çantanda yer açıldığında ödemen geri verilecek"
+    },
+    {
+      "key": "s_b74ee5c1f175ae",
+      "ru": "Орк-вождь",
+      "en": "Orc chieftain",
+      "tr": "Ork şefi"
+    },
+    {
+      "key": "s_c305c70b591052",
+      "ru": "Орк-копейщик",
+      "en": "Orc spearman",
+      "tr": "Ork mızrakçısı"
+    },
+    {
+      "key": "s_dc6f1e27252f20",
+      "ru": "Орк-лучник",
+      "en": "Orc archer",
+      "tr": "Ork okçusu"
+    },
+    {
+      "key": "s_ba88ff961f7ab9",
+      "ru": "Орочий нагрудник",
+      "en": "Orc-leather chestplate",
+      "tr": "Ork derisi göğüslük"
+    },
+    {
+      "key": "s_9006df48d6ffa1",
+      "ru": "Орочий рогатый шлем",
+      "en": "Horned orc helmet",
+      "tr": "Boynuzlu ork miğferi"
+    },
+    {
+      "key": "s_03d3f7139bc6eb",
+      "ru": "Орочьи ботинки",
+      "en": "Orc-leather boots",
+      "tr": "Ork derisi çizme"
+    },
+    {
+      "key": "s_cd65749f5dd373",
+      "ru": "Орочьи поножи",
+      "en": "Orc-leather leggings",
+      "tr": "Ork derisi bacak zırhı"
+    },
+    {
+      "key": "s_b1408b63663948",
+      "ru": "Оружие",
+      "en": "Weapons",
+      "tr": "Silahlar"
+    },
+    {
+      "key": "s_0ec753be8df955",
+      "ru": "Отмена",
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    {
+      "key": "s_03c5e4882dbc80",
+      "ru": "Ошибка подключения: ",
+      "en": "Connection error: ",
+      "tr": "Bağlantı hatası: "
+    },
+    {
+      "key": "s_bbbabd164f82d5",
+      "ru": "Ошибка сохранения: ",
+      "en": "Save error: ",
+      "tr": "Kayıt hatası: "
+    },
+    {
+      "key": "s_60852517ea0ea8",
+      "ru": "ПКМ: бросить крюк и подтянуться к блоку",
+      "en": "Right-click: throw the hook and pull yourself to a block",
+      "tr": "Sağ tık: kancayı at ve kendini bloğa çek"
+    },
+    {
+      "key": "s_4b73f2770f6184",
+      "ru": "ПРЕДЛОЖЕНИЯ",
+      "en": "OFFERS",
+      "tr": "TEKLİFLER"
+    },
+    {
+      "key": "s_6f8046fa9bcb82",
+      "ru": "Падающая вода",
+      "en": "Falling water",
+      "tr": "Düşen su"
+    },
+    {
+      "key": "s_26d13c932cdef2",
+      "ru": "Палка",
+      "en": "Stick",
+      "tr": "Çubuk"
+    },
+    {
+      "key": "s_ae109b0a819704",
+      "ru": "Папоротник",
+      "en": "Fern",
+      "tr": "Eğrelti otu"
+    },
+    {
+      "key": "s_71f190d32b2155",
+      "ru": "Пегая лошадь",
+      "en": "Pinto horse",
+      "tr": "Alaca at"
+    },
+    {
+      "key": "s_785df91adec16f",
+      "ru": "Перо",
+      "en": "Feather",
+      "tr": "Tüy"
+    },
+    {
+      "key": "s_98bba5ede0ce48",
+      "ru": "Песок",
+      "en": "Sand",
+      "tr": "Kum"
+    },
+    {
+      "key": "s_fbcd3cbed5f195",
+      "ru": "Повреждены данные ящика",
+      "en": "Crate data is corrupted",
+      "tr": "Sandık verileri bozuk"
+    },
+    {
+      "key": "s_7e99a8b0db4ed2",
+      "ru": "Повреждён список миров",
+      "en": "The world list is corrupted",
+      "tr": "Dünya listesi bozuk"
+    },
+    {
+      "key": "s_2f8c0f22bc7cd9",
+      "ru": "Погода · ",
+      "en": "Weather · ",
+      "tr": "Hava · "
+    },
+    {
+      "key": "s_40b27edf9a21c4",
+      "ru": "Подключение…",
+      "en": "Connecting…",
+      "tr": "Bağlanılıyor…"
+    },
+    {
+      "key": "s_cd83778ea7891a",
+      "ru": "Позвать лошадь · H",
+      "en": "Call horse · H",
+      "tr": "Atı çağır · H"
+    },
+    {
+      "key": "s_35893943922763",
+      "ru": "Позвать торговца",
+      "en": "Summon merchant",
+      "tr": "Tüccarı çağır"
+    },
+    {
+      "key": "s_a11ae8991a6b2a",
+      "ru": "Поиск предмета по названию или ID",
+      "en": "Search items by name or ID",
+      "tr": "Ad veya kimliğe göre eşya ara"
+    },
+    {
+      "key": "s_abbf5d938c3ad8",
+      "ru": "Поиск рецептов",
+      "en": "Search recipes",
+      "tr": "Tarif ara"
+    },
+    {
+      "key": "s_3465800819db19",
+      "ru": "Покинуть комнату",
+      "en": "Leave room",
+      "tr": "Odadan ayrıl"
+    },
+    {
+      "key": "s_fe33f6e91951d4",
+      "ru": "Получено: ",
+      "en": "Received: ",
+      "tr": "Alındı: "
+    },
+    {
+      "key": "s_e97fac48c5b97a",
+      "ru": "Получено: {0} ×{1}",
+      "en": "Received: {0} ×{1}",
+      "tr": "Alındı: {0} ×{1}"
+    },
+    {
+      "key": "s_9c52610dd04d3d",
+      "ru": "Помидор",
+      "en": "Tomato",
+      "tr": "Domates"
+    },
+    {
+      "key": "s_1b9e53dabdfcf1",
+      "ru": "Помидор — рост 1/8",
+      "en": "Tomato — growth 1/8",
+      "tr": "Domates — büyüme 1/8"
+    },
+    {
+      "key": "s_67d733b74ae455",
+      "ru": "Помидор — рост 2/8",
+      "en": "Tomato — growth 2/8",
+      "tr": "Domates — büyüme 2/8"
+    },
+    {
+      "key": "s_7535a445d9dddc",
+      "ru": "Помидор — рост 3/8",
+      "en": "Tomato — growth 3/8",
+      "tr": "Domates — büyüme 3/8"
+    },
+    {
+      "key": "s_b288b836141a96",
+      "ru": "Помидор — рост 4/8",
+      "en": "Tomato — growth 4/8",
+      "tr": "Domates — büyüme 4/8"
+    },
+    {
+      "key": "s_e906412d9a0619",
+      "ru": "Помидор — рост 5/8",
+      "en": "Tomato — growth 5/8",
+      "tr": "Domates — büyüme 5/8"
+    },
+    {
+      "key": "s_e6b3339d802440",
+      "ru": "Помидор — рост 6/8",
+      "en": "Tomato — growth 6/8",
+      "tr": "Domates — büyüme 6/8"
+    },
+    {
+      "key": "s_c3d216a261f774",
+      "ru": "Помидор — рост 7/8",
+      "en": "Tomato — growth 7/8",
+      "tr": "Domates — büyüme 7/8"
+    },
+    {
+      "key": "s_bfef9c1a92f677",
+      "ru": "Поножи",
+      "en": "Leggings",
+      "tr": "Bacak zırhı"
+    },
+    {
+      "key": "s_0f731b56d6fb28",
+      "ru": "Притягивает предметы в радиусе 8 блоков",
+      "en": "Attracts items within 8 blocks",
+      "tr": "8 blok yarıçapındaki eşyaları çeker"
+    },
+    {
+      "key": "s_b559be34ae014a",
+      "ru": "Пустыня",
+      "en": "Desert",
+      "tr": "Çöl"
+    },
+    {
+      "key": "s_c3e40078faf8b8",
+      "ru": "Путешественник",
+      "en": "Traveler",
+      "tr": "Gezgin"
+    },
+    {
+      "key": "s_382e476c2944c1",
+      "ru": "Пшено",
+      "en": "Millet",
+      "tr": "Darı"
+    },
+    {
+      "key": "s_ce9d890d15a7c8",
+      "ru": "Пшено — рост 1/8",
+      "en": "Millet — growth 1/8",
+      "tr": "Darı — büyüme 1/8"
+    },
+    {
+      "key": "s_7dba898b793bc8",
+      "ru": "Пшено — рост 2/8",
+      "en": "Millet — growth 2/8",
+      "tr": "Darı — büyüme 2/8"
+    },
+    {
+      "key": "s_d00268ab30153b",
+      "ru": "Пшено — рост 3/8",
+      "en": "Millet — growth 3/8",
+      "tr": "Darı — büyüme 3/8"
+    },
+    {
+      "key": "s_63b4345becc409",
+      "ru": "Пшено — рост 4/8",
+      "en": "Millet — growth 4/8",
+      "tr": "Darı — büyüme 4/8"
+    },
+    {
+      "key": "s_99fa70df2eca09",
+      "ru": "Пшено — рост 5/8",
+      "en": "Millet — growth 5/8",
+      "tr": "Darı — büyüme 5/8"
+    },
+    {
+      "key": "s_90b88dd843e72f",
+      "ru": "Пшено — рост 6/8",
+      "en": "Millet — growth 6/8",
+      "tr": "Darı — büyüme 6/8"
+    },
+    {
+      "key": "s_0fa19774a3b608",
+      "ru": "Пшено — рост 7/8",
+      "en": "Millet — growth 7/8",
+      "tr": "Darı — büyüme 7/8"
+    },
+    {
+      "key": "s_1e5286f34f67bc",
+      "ru": "Пшено — созрело",
+      "en": "Millet — ready to harvest",
+      "tr": "Darı — hasada hazır"
+    },
+    {
+      "key": "s_c88372f877d20b",
+      "ru": "Пшённая мука",
+      "en": "Millet flour",
+      "tr": "Darı unu"
+    },
+    {
+      "key": "s_5d4431c5540685",
+      "ru": "РЕЗУЛЬТАТ",
+      "en": "OUTPUT",
+      "tr": "ÜRÜN"
+    },
+    {
+      "key": "s_dc49f1b7e0b1c7",
+      "ru": "РЮКЗАК  /  27 СЛОТОВ",
+      "en": "BACKPACK / 27 SLOTS",
+      "tr": "SIRT ÇANTASI / 27 YUVA"
+    },
+    {
+      "key": "s_6577f1db56df75",
+      "ru": "Равнина",
+      "en": "Plains",
+      "tr": "Ovalar"
+    },
+    {
+      "key": "s_49be07a381dcb0",
+      "ru": "Размер atlas_8x8.png не соответствует сетке atlas.json. Пересоберите атлас.",
+      "en": "atlas_8x8.png does not match atlas.json. Rebuild the atlas.",
+      "tr": "atlas_8x8.png, atlas.json ile eşleşmiyor. Atlası yeniden oluşturun."
+    },
+    {
+      "key": "s_dede982b6a933d",
+      "ru": "Рассветная искательница",
+      "en": "Dawn seeker",
+      "tr": "Şafak kâşifi"
+    },
+    {
+      "key": "s_2c90c1ec6decc7",
+      "ru": "Рассветный искатель",
+      "en": "Dawn seeker",
+      "tr": "Şafak kâşifi"
+    },
+    {
+      "key": "s_f18b06c43f0ff1",
+      "ru": "Рецептов: ",
+      "en": "Recipes: ",
+      "tr": "Tarifler: "
+    },
+    {
+      "key": "s_4ba0ba7a969e29",
+      "ru": "Розовое стекло",
+      "en": "Pink glass",
+      "tr": "Pembe cam"
+    },
+    {
+      "key": "s_a980fbaf227538",
+      "ru": "Розовый блок шерсти",
+      "en": "Pink wool block",
+      "tr": "Pembe yün bloğu"
+    },
+    {
+      "key": "s_588f3d97e5b896",
+      "ru": "Рубин",
+      "en": "Ruby",
+      "tr": "Yakut"
+    },
+    {
+      "key": "s_e79dcf091e0945",
+      "ru": "Рубиновая кирка",
+      "en": "Ruby pickaxe",
+      "tr": "Yakut kazma"
+    },
+    {
+      "key": "s_61e41f87b151e5",
+      "ru": "Рубиновая лопата",
+      "en": "Ruby shovel",
+      "tr": "Yakut kürek"
+    },
+    {
+      "key": "s_f58b9ad0ada062",
+      "ru": "Рубиновая руда",
+      "en": "Ruby ore",
+      "tr": "Yakut cevheri"
+    },
+    {
+      "key": "s_f4569909935880",
+      "ru": "Рубиновый меч",
+      "en": "Ruby sword",
+      "tr": "Yakut kılıç"
+    },
+    {
+      "key": "s_9142e38f869f23",
+      "ru": "Рубиновый топор",
+      "en": "Ruby axe",
+      "tr": "Yakut balta"
+    },
+    {
+      "key": "s_5537fc8e69d7e9",
+      "ru": "Русский",
+      "en": "Русский",
+      "tr": "Русский"
+    },
+    {
+      "key": "s_1e7b2c543d66f5",
+      "ru": "Рюкзак заполнен",
+      "en": "Backpack is full",
+      "tr": "Sırt çantası dolu"
+    },
+    {
+      "key": "s_46e5a220cf7a84",
+      "ru": "Рядом нет места для лошади",
+      "en": "No space for the horse nearby",
+      "tr": "Yakında at için yer yok"
+    },
+    {
+      "key": "s_245439e47671ba",
+      "ru": "СНАРЯЖЕНИЕ",
+      "en": "EQUIPMENT",
+      "tr": "EKİPMAN"
+    },
+    {
+      "key": "s_bae40ed978a806",
+      "ru": "СТРАНСТВУЮЩИЙ ТОРГОВЕЦ",
+      "en": "WANDERING MERCHANT",
+      "tr": "GEZGİN TÜCCAR"
+    },
+    {
+      "key": "s_11f04262952a36",
+      "ru": "СЫРЬЁ",
+      "en": "INPUT",
+      "tr": "HAMMADDE"
+    },
+    {
+      "key": "s_05db3176792fc7",
+      "ru": "Свинина",
+      "en": "Raw pork",
+      "tr": "Çiğ domuz eti"
+    },
+    {
+      "key": "s_8fce4529e6af8c",
+      "ru": "Свинка",
+      "en": "Pig",
+      "tr": "Domuz"
+    },
+    {
+      "key": "s_9dcabed91fdb84",
+      "ru": "Северная странница",
+      "en": "Northern wanderer",
+      "tr": "Kuzey gezgini"
+    },
+    {
+      "key": "s_8c65ad29cdb846",
+      "ru": "Северный странник",
+      "en": "Northern wanderer",
+      "tr": "Kuzey gezgini"
+    },
+    {
+      "key": "s_3b090fc23886e2",
+      "ru": "Семена клубники",
+      "en": "Strawberry seeds",
+      "tr": "Çilek tohumları"
+    },
+    {
+      "key": "s_a5a9b908051749",
+      "ru": "Семена моркови",
+      "en": "Carrot seeds",
+      "tr": "Havuç tohumları"
+    },
+    {
+      "key": "s_ac818ad720c2a6",
+      "ru": "Семена нужно сажать на землю или дёрн",
+      "en": "Plant seeds on dirt or grass blocks",
+      "tr": "Tohumları toprağa veya çimen bloklarına ek"
+    },
+    {
+      "key": "s_cb3ae23e343df6",
+      "ru": "Семена помидора",
+      "en": "Tomato seeds",
+      "tr": "Domates tohumları"
+    },
+    {
+      "key": "s_2037a4a20ab0ff",
+      "ru": "Семена пшена",
+      "en": "Millet seeds",
+      "tr": "Darı tohumları"
+    },
+    {
+      "key": "s_547faba48317fe",
+      "ru": "Серая лошадь",
+      "en": "Gray horse",
+      "tr": "Gri at"
+    },
+    {
+      "key": "s_0e76788048c439",
+      "ru": "Синее стекло",
+      "en": "Blue glass",
+      "tr": "Mavi cam"
+    },
+    {
+      "key": "s_15ea28130988dc",
+      "ru": "Синий блок шерсти",
+      "en": "Blue wool block",
+      "tr": "Mavi yün bloğu"
+    },
+    {
+      "key": "s_01c2859afa7bcb",
+      "ru": "Синий цветок",
+      "en": "Blue flower",
+      "tr": "Mavi çiçek"
+    },
+    {
+      "key": "s_8fa4bd70992825",
+      "ru": "Скелет",
+      "en": "Skeleton",
+      "tr": "İskelet"
+    },
+    {
+      "key": "s_ef24e4bcc48d7b",
+      "ru": "Слизь",
+      "en": "Slime",
+      "tr": "Balçık"
+    },
+    {
+      "key": "s_80fb48c62dae33",
+      "ru": "Слот талисмана",
+      "en": "Talisman slot",
+      "tr": "Tılsım yuvası"
+    },
+    {
+      "key": "s_df66c4b3b04bfe",
+      "ru": "Смешанный лес",
+      "en": "Mixed forest",
+      "tr": "Karışık orman"
+    },
+    {
+      "key": "s_4ff6829db6150a",
+      "ru": "Снег",
+      "en": "Snow",
+      "tr": "Kar"
+    },
+    {
+      "key": "s_bd8a47f6335188",
+      "ru": "Снижает получаемый урон вдвое",
+      "en": "Halves incoming damage",
+      "tr": "Alınan hasarı yarıya indirir"
+    },
+    {
+      "key": "s_28b5a5b79d3511",
+      "ru": "Соединение закрыто: ",
+      "en": "Connection closed: ",
+      "tr": "Bağlantı kapandı: "
+    },
+    {
+      "key": "s_0dab22f71896a7",
+      "ru": "Соединение потеряно: ",
+      "en": "Connection lost: ",
+      "tr": "Bağlantı kesildi: "
+    },
+    {
+      "key": "s_4784175fe4b257",
+      "ru": "Соединение прервано",
+      "en": "Connection interrupted",
+      "tr": "Bağlantı kesildi"
+    },
+    {
+      "key": "s_84370a2097272d",
+      "ru": "Создать",
+      "en": "Craft",
+      "tr": "Üret"
+    },
+    {
+      "key": "s_e24654cdb13c66",
+      "ru": "Создать и играть",
+      "en": "Create and play",
+      "tr": "Oluştur ve oyna"
+    },
+    {
+      "key": "s_3643850b0a0966",
+      "ru": "Создать комнату",
+      "en": "Create room",
+      "tr": "Oda oluştur"
+    },
+    {
+      "key": "s_f45ae6df7aa55b",
+      "ru": "Сосновое бревно",
+      "en": "Pine log",
+      "tr": "Çam kütüğü"
+    },
+    {
+      "key": "s_81e4bb361c4a6b",
+      "ru": "Состояние",
+      "en": "Condition",
+      "tr": "Durum"
+    },
+    {
+      "key": "s_6dfdfd497e979e",
+      "ru": "Сохранение ссылается на удалённый блок: ",
+      "en": "The save references a removed block: ",
+      "tr": "Kayıt kaldırılmış bir bloğa başvuruyor: "
+    },
+    {
+      "key": "s_52bec4da1fe694",
+      "ru": "Сохранение ссылается на удалённый предмет: ",
+      "en": "The save references a removed item: ",
+      "tr": "Kayıt kaldırılmış bir eşyaya başvuruyor: "
+    },
+    {
+      "key": "s_efcb917a814409",
+      "ru": "Сохранение ящика не соответствует блоку или числу слотов: ",
+      "en": "Saved crate data does not match its block or slot count: ",
+      "tr": "Sandık kaydı blok veya yuva sayısıyla eşleşmiyor: "
+    },
+    {
+      "key": "s_4bc8cca1ab2336",
+      "ru": "Сохранить мир",
+      "en": "Save world",
+      "tr": "Dünyayı kaydet"
+    },
+    {
+      "key": "s_425ee00d07da1f",
+      "ru": "Стальная плита",
+      "en": "Steel plate",
+      "tr": "Çelik levha"
+    },
+    {
+      "key": "s_89adbcaf3a91e2",
+      "ru": "Стальные кулаки",
+      "en": "Steel fists",
+      "tr": "Çelik yumruklar"
+    },
+    {
+      "key": "s_1fe21df1c5ee73",
+      "ru": "Стекло",
+      "en": "Glass",
+      "tr": "Cam"
+    },
+    {
+      "key": "s_cd07d9513fef6d",
+      "ru": "Странствующий торговец",
+      "en": "Wandering merchant",
+      "tr": "Gezgin tüccar"
+    },
+    {
+      "key": "s_5b78e82f963f91",
+      "ru": "Стрела",
+      "en": "Arrow",
+      "tr": "Ok"
+    },
+    {
+      "key": "s_d36899d32b3562",
+      "ru": "Сухая трава",
+      "en": "Dry grass",
+      "tr": "Kuru ot"
+    },
+    {
+      "key": "s_da849d89b302a5",
+      "ru": "ТАЛИСМАНЫ",
+      "en": "TALISMANS",
+      "tr": "TILSIMLAR"
+    },
+    {
+      "key": "s_3f1f06071dcf7a",
+      "ru": "ТОПЛИВО",
+      "en": "FUEL",
+      "tr": "YAKIT"
+    },
+    {
+      "key": "s_565f54ca1cd3e4",
+      "ru": "Тайга",
+      "en": "Taiga",
+      "tr": "Tayga"
+    },
+    {
+      "key": "s_e7cd46deb3aabe",
+      "ru": "Текущая вода",
+      "en": "Flowing water",
+      "tr": "Akan su"
+    },
+    {
+      "key": "s_9462cd6cc9639d",
+      "ru": "Телепорт к ближайшей структуре",
+      "en": "Teleport to nearest structure",
+      "tr": "En yakın yapıya ışınlan"
+    },
+    {
+      "key": "s_ab7074d4dca5aa",
+      "ru": "Телепорт по биомам",
+      "en": "Teleport to biome",
+      "tr": "Biyoma ışınlan"
+    },
+    {
+      "key": "s_652d6e93be5156",
+      "ru": "Тень",
+      "en": "Shadow",
+      "tr": "Gölge"
+    },
+    {
+      "key": "s_807206167645f3",
+      "ru": "Тесто",
+      "en": "Dough",
+      "tr": "Hamur"
+    },
+    {
+      "key": "s_03bcb32230c79e",
+      "ru": "Торговцу нужно свободное место поблизости",
+      "en": "The merchant needs free space nearby",
+      "tr": "Tüccarın yakında boş bir alana ihtiyacı var"
+    },
+    {
+      "key": "s_d06982cf6c57bb",
+      "ru": "Точка возрождения сохранена на кровати",
+      "en": "Respawn point set to this bed",
+      "tr": "Yeniden doğma noktası bu yatağa ayarlandı"
+    },
+    {
+      "key": "s_11df180a03c8d8",
+      "ru": "Тропическая листва",
+      "en": "Tropical leaves",
+      "tr": "Tropik yapraklar"
+    },
+    {
+      "key": "s_8047854394cc30",
+      "ru": "Тропическая листва с бананами",
+      "en": "Tropical leaves with bananas",
+      "tr": "Muzlu tropik yapraklar"
+    },
+    {
+      "key": "s_4f38e455caab5c",
+      "ru": "Тропические доски",
+      "en": "Tropical planks",
+      "tr": "Tropik tahtalar"
+    },
+    {
+      "key": "s_08272dea7dcc4a",
+      "ru": "Тропический дёрн",
+      "en": "Tropical grass block",
+      "tr": "Tropik çimen bloğu"
+    },
+    {
+      "key": "s_ab1841b6376bfa",
+      "ru": "Тропическое бревно",
+      "en": "Tropical log",
+      "tr": "Tropik kütük"
+    },
+    {
+      "key": "s_6221c8102838b9",
+      "ru": "У коровы пока нет молока",
+      "en": "The cow has no milk yet",
+      "tr": "İnekte henüz süt yok"
+    },
+    {
+      "key": "s_b60edfe9cd92fd",
+      "ru": "Уголь",
+      "en": "Coal",
+      "tr": "Kömür"
+    },
+    {
+      "key": "s_a1c548e8395163",
+      "ru": "Угольная руда",
+      "en": "Coal ore",
+      "tr": "Kömür cevheri"
+    },
+    {
+      "key": "s_86ea33aef5e95d",
+      "ru": "Удалить",
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    {
+      "key": "s_3d7d725caca30a",
+      "ru": "Удалить мир?",
+      "en": "Delete world?",
+      "tr": "Dünya silinsin mi?"
+    },
+    {
+      "key": "s_479dd655217e98",
+      "ru": "Удалён предмет на курсоре: ",
+      "en": "The cursor holds a removed item: ",
+      "tr": "İmleçte kaldırılmış bir eşya var: "
+    },
+    {
+      "key": "s_515a7a480ebb1d",
+      "ru": "Удваивают наносимый урон",
+      "en": "Double your damage",
+      "tr": "Verdiğin hasarı iki katına çıkarır"
+    },
+    {
+      "key": "s_8ef22692cba910",
+      "ru": "Удерживайте пробел в воздухе: до 10 секунд полёта",
+      "en": "Hold Space in midair: fly for up to 10 seconds",
+      "tr": "Havadayken boşluk tuşunu basılı tut: 10 saniyeye kadar uç"
+    },
+    {
+      "key": "s_a5f27af53c6101",
+      "ru": "Уже создано два мира",
+      "en": "Two worlds have already been created",
+      "tr": "Zaten iki dünya oluşturulmuş"
+    },
+    {
+      "key": "s_8174be5c01e84b",
+      "ru": "Утоптанная земля",
+      "en": "Packed dirt",
+      "tr": "Sıkışmış toprak"
+    },
+    {
+      "key": "s_10e822ed45514a",
+      "ru": "Хлеб из пшена",
+      "en": "Millet bread",
+      "tr": "Darı ekmeği"
+    },
+    {
+      "key": "s_d25a76bc7fb27e",
+      "ru": "Чайка",
+      "en": "Seagull",
+      "tr": "Martı"
+    },
+    {
+      "key": "s_b87528bbfa66a3",
+      "ru": "Череп главаря орков",
+      "en": "Orc chieftain's skull",
+      "tr": "Ork şefinin kafatası"
+    },
+    {
+      "key": "s_3ee66215198419",
+      "ru": "Чувствительность камеры",
+      "en": "Camera sensitivity",
+      "tr": "Kamera hassasiyeti"
+    },
+    {
+      "key": "s_aef214f0dcdf85",
+      "ru": "Шлем",
+      "en": "Helmet",
+      "tr": "Miğfer"
+    },
+    {
+      "key": "s_cc4e2d13387b37",
+      "ru": "Шторы · бирюзовые",
+      "en": "Curtains · teal",
+      "tr": "Perde · turkuaz"
+    },
+    {
+      "key": "s_3b1855659c7f2d",
+      "ru": "Шторы · бордовые",
+      "en": "Curtains · burgundy",
+      "tr": "Perde · bordo"
+    },
+    {
+      "key": "s_e166baf0a4da01",
+      "ru": "Шторы · кремовые",
+      "en": "Curtains · cream",
+      "tr": "Perde · krem"
+    },
+    {
+      "key": "s_aa83a2b74455d6",
+      "ru": "Шторы · лиловые",
+      "en": "Curtains · lilac",
+      "tr": "Perde · leylak"
+    },
+    {
+      "key": "s_aa8ab3c4d02207",
+      "ru": "Шторы · оливковые",
+      "en": "Curtains · olive",
+      "tr": "Perde · zeytin yeşili"
+    },
+    {
+      "key": "s_6fea1d035627b3",
+      "ru": "Шторы · синие",
+      "en": "Curtains · blue",
+      "tr": "Perde · mavi"
+    },
+    {
+      "key": "s_1531992547e507",
+      "ru": "Этот слот освободится для нового мира.",
+      "en": "This slot will become available for a new world.",
+      "tr": "Bu yuva yeni bir dünya için boşalacak."
+    },
+    {
+      "key": "s_8203908e50b317",
+      "ru": "Этот ящик уже открыт другим игроком",
+      "en": "Another player already has this crate open",
+      "tr": "Bu sandık başka bir oyuncu tarafından açılmış"
+    },
+    {
+      "key": "s_61b2c0ca55f6b1",
+      "ru": "Яблоко",
+      "en": "Apple",
+      "tr": "Elma"
+    },
+    {
+      "key": "s_ed3f0e507a5b4e",
+      "ru": "Язык",
+      "en": "Language",
+      "tr": "Dil"
+    },
+    {
+      "key": "s_e1caf996a1d8fb",
+      "ru": "Яйцу нужна ровная опора и свободное место",
+      "en": "The egg needs a level surface and free space",
+      "tr": "Yumurta için düz bir zemin ve boş alan gerekli"
+    },
+    {
+      "key": "s_ad1732f56ef852",
+      "ru": "Ясно",
+      "en": "Clear",
+      "tr": "Açık"
+    },
+    {
+      "key": "s_8dc1072676079e",
+      "ru": "Чешуя дракона",
+      "en": "Dragon scale",
+      "tr": "Ejderha pulu"
+    },
+    {
+      "key": "s_a5fa264d3c87e0",
+      "ru": "Драконья кирка",
+      "en": "Dragon pickaxe",
+      "tr": "Ejderha kazması"
+    },
+    {
+      "key": "s_0b39cbc178dde6",
+      "ru": "Драконий меч",
+      "en": "Dragon sword",
+      "tr": "Ejderha kılıcı"
+    },
+    {
+      "key": "s_aafe6aaa0e3201",
+      "ru": "Драконья лопата",
+      "en": "Dragon shovel",
+      "tr": "Ejderha küreği"
+    },
+    {
+      "key": "s_9c32e2ef4b99d9",
+      "ru": "Драконий топор",
+      "en": "Dragon axe",
+      "tr": "Ejderha baltası"
+    },
+    {
+      "key": "s_20a250fc04500d",
+      "ru": "Драконий шлем",
+      "en": "Dragon helmet",
+      "tr": "Ejderha miğferi"
+    },
+    {
+      "key": "s_f5eba5bb5e9282",
+      "ru": "Драконий нагрудник",
+      "en": "Dragon chestplate",
+      "tr": "Ejderha göğüslüğü"
+    },
+    {
+      "key": "s_2f1529efdc63b3",
+      "ru": "Драконьи поножи",
+      "en": "Dragon leggings",
+      "tr": "Ejderha pantolonu"
+    },
+    {
+      "key": "s_3cbc617698cfe4",
+      "ru": "Драконьи ботинки",
+      "en": "Dragon boots",
+      "tr": "Ejderha çizmeleri"
+    },
+    {
+      "key": "s_fc366b2afc3e53",
+      "ru": "Тёмный базальт",
+      "en": "Dark basalt",
+      "tr": "Koyu bazalt"
+    },
+    {
+      "key": "s_c654e161f007b3",
+      "ru": "Треснувший камень логова",
+      "en": "Cracked lair stone",
+      "tr": "Çatlak in taşı"
+    },
+    {
+      "key": "s_d5d4bffad3c7a6",
+      "ru": "Древняя кладка",
+      "en": "Ancient masonry",
+      "tr": "Antik duvar taşı"
+    },
+    {
+      "key": "s_83b3f244938218",
+      "ru": "Обожжённый камень",
+      "en": "Scorched stone",
+      "tr": "Yanmış taş"
+    },
+    {
+      "key": "s_08d0c9e5520020",
+      "ru": "Трёхглавый дракон",
+      "en": "Three-headed dragon",
+      "tr": "Üç başlı ejderha"
+    },
+    {
+      "key": "s_665c30228c9f60",
+      "ru": "Логово дракона",
+      "en": "Dragon lair",
+      "tr": "Ejderha ini"
+    },
+    {
+      "key": "s_bf164676aedadb",
+      "ru": "Пламя",
+      "en": "Flame breath",
+      "tr": "Alev nefesi"
+    },
+    {
+      "key": "s_06de5bdb1d76ce",
+      "ru": "Камнепад",
+      "en": "Rockfall",
+      "tr": "Kaya düşüşü"
+    },
+    {
+      "key": "s_3256d8cc70af5e",
+      "ru": "Удар хвостом",
+      "en": "Tail sweep",
+      "tr": "Kuyruk darbesi"
+    },
+    {
+      "key": "s_408d5baf329502",
+      "ru": "Укус",
+      "en": "Bite",
+      "tr": "Isırık"
+    },
+    {
+      "key": "s_7797a8ea1c5303",
+      "ru": "Сырое крабовое мясо",
+      "en": "Raw crab meat",
+      "tr": "Çiğ yengeç eti"
+    },
+    {
+      "key": "s_50f70ed46a2457",
+      "ru": "Жареное крабовое мясо",
+      "en": "Cooked crab meat",
+      "tr": "Pişmiş yengeç eti"
+    },
+    {
+      "key": "s_c80f1af890e825",
+      "ru": "Крабовый панцирь",
+      "en": "Crab shell",
+      "tr": "Yengeç kabuğu"
+    },
+    {
+      "key": "s_6fbe48ad5e23d2",
+      "ru": "Крабовый шлем",
+      "en": "Crab helmet",
+      "tr": "Yengeç miğferi"
+    },
+    {
+      "key": "s_8da03255a933e4",
+      "ru": "Крабовый нагрудник",
+      "en": "Crab chestplate",
+      "tr": "Yengeç göğüslüğü"
+    },
+    {
+      "key": "s_732549f1fcdccb",
+      "ru": "Крабовые поножи",
+      "en": "Crab leggings",
+      "tr": "Yengeç pantolonu"
+    },
+    {
+      "key": "s_f5aa1954f3ad5e",
+      "ru": "Крабовые ботинки",
+      "en": "Crab boots",
+      "tr": "Yengeç çizmeleri"
+    },
+    {
+      "key": "s_94e6bdb8e2e2da",
+      "ru": "Краб",
+      "en": "Crab",
+      "tr": "Yengeç"
+    },
+    {
+      "key": "s_ea4ec145abe604",
+      "ru": "Краб-король",
+      "en": "King Crab",
+      "tr": "Kral Yengeç"
+    },
+    {
+      "key": "s_6aff8c5d4b29c2",
+      "ru": "Бивень мамонта",
+      "en": "Mammoth tusk",
+      "tr": "Mamut dişi"
+    },
+    {
+      "key": "s_14352e5ccf3d62",
+      "ru": "Шкура мамонта",
+      "en": "Mammoth hide",
+      "tr": "Mamut derisi"
+    },
+    {
+      "key": "s_218659485dbf98",
+      "ru": "Перо орла",
+      "en": "Eagle feather",
+      "tr": "Kartal tüyü"
+    },
+    {
+      "key": "s_90b506d36d1119",
+      "ru": "Коготь орла",
+      "en": "Eagle talon",
+      "tr": "Kartal pençesi"
+    },
+    {
+      "key": "s_552be986f78d29",
+      "ru": "Клинок из бивней",
+      "en": "Tusk blade",
+      "tr": "Diş kılıcı"
+    },
+    {
+      "key": "s_ebf39c49d770a3",
+      "ru": "Кинжал орла",
+      "en": "Eagle dagger",
+      "tr": "Kartal hançeri"
+    },
+    {
+      "key": "s_217ea5744774a7",
+      "ru": "Шлем из шкуры мамонта",
+      "en": "Mammoth hide helmet",
+      "tr": "Mamut derisi miğfer"
+    },
+    {
+      "key": "s_c839b6a1c06ef0",
+      "ru": "Нагрудник из шкуры мамонта",
+      "en": "Mammoth hide chestplate",
+      "tr": "Mamut derisi göğüslük"
+    },
+    {
+      "key": "s_6f293d06109b13",
+      "ru": "Поножи из шкуры мамонта",
+      "en": "Mammoth hide leggings",
+      "tr": "Mamut derisi pantolon"
+    },
+    {
+      "key": "s_c047cc8afc26d9",
+      "ru": "Ботинки из шкуры мамонта",
+      "en": "Mammoth hide boots",
+      "tr": "Mamut derisi çizme"
+    },
+    {
+      "key": "s_fc3e3815ea05ca",
+      "ru": "Крылатый нагрудник орла",
+      "en": "Eagle wing cloak",
+      "tr": "Kartal kanat pelerini"
+    },
+    {
+      "key": "s_206b39e5e6e07f",
+      "ru": "Удочка",
+      "en": "Fishing rod",
+      "tr": "Olta"
+    },
+    {
+      "key": "s_3042df8e60c22f",
+      "ru": "Рыбацкая сетка",
+      "en": "Fishing net",
+      "tr": "Balık ağı"
+    },
+    {
+      "key": "s_2afb91054fd2a1",
+      "ru": "Окунь",
+      "en": "Perch",
+      "tr": "Levrek"
+    },
+    {
+      "key": "s_e9b49365dd8d12",
+      "ru": "Карп",
+      "en": "Carp",
+      "tr": "Sazan"
+    },
+    {
+      "key": "s_853f7a88b3d493",
+      "ru": "Щука",
+      "en": "Pike",
+      "tr": "Turna"
+    },
+    {
+      "key": "s_17803fde2ac0cd",
+      "ru": "Форель",
+      "en": "Trout",
+      "tr": "Alabalık"
+    },
+    {
+      "key": "s_2f2089b2f70f3b",
+      "ru": "Лосось",
+      "en": "Salmon",
+      "tr": "Somon"
+    },
+    {
+      "key": "s_6da4162549535c",
+      "ru": "Сом",
+      "en": "Catfish",
+      "tr": "Yayın balığı"
+    },
+    {
+      "key": "s_36e67ce156dad5",
+      "ru": "Сардина",
+      "en": "Sardine",
+      "tr": "Sardalya"
+    },
+    {
+      "key": "s_a8943717d975e0",
+      "ru": "Скумбрия",
+      "en": "Mackerel",
+      "tr": "Uskumru"
+    },
+    {
+      "key": "s_2b891f936e5298",
+      "ru": "Тунец",
+      "en": "Tuna",
+      "tr": "Ton balığı"
+    },
+    {
+      "key": "s_07f53947c03e88",
+      "ru": "Золотой карп",
+      "en": "Golden carp",
+      "tr": "Altın sazan"
+    },
+    {
+      "key": "s_ccb8fa12359d6d",
+      "ru": "Лесной остров",
+      "en": "Forest island",
+      "tr": "Orman adası"
+    },
+    {
+      "key": "s_fe27eca938577a",
+      "ru": "Поля",
+      "en": "Fields",
+      "tr": "Tarlalar"
+    },
+    {
+      "key": "s_760a94ddeb0008",
+      "ru": "Каменные глубины",
+      "en": "Stone depths",
+      "tr": "Taş derinlikleri"
+    },
+    {
+      "key": "s_0b5659a3fa89da",
+      "ru": "Холодные земли",
+      "en": "Cold lands",
+      "tr": "Soğuk topraklar"
+    },
+    {
+      "key": "s_e0fb98053b2335",
+      "ru": "Пустынные пески",
+      "en": "Desert sands",
+      "tr": "Çöl kumları"
+    },
+    {
+      "key": "s_8b49c2e23b1390",
+      "ru": "Тропики",
+      "en": "Tropics",
+      "tr": "Tropikler"
+    },
+    {
+      "key": "s_563e99fb10a0d6",
+      "ru": "Редкие богатства",
+      "en": "Rare riches",
+      "tr": "Nadir hazineler"
+    },
+    {
+      "key": "s_0f44ecf87a3fc6",
+      "ru": "Дикий кабан",
+      "en": "Wild boar",
+      "tr": "Yaban domuzu"
+    },
+    {
+      "key": "s_98387ab6fcbd86",
+      "ru": "Мамонт",
+      "en": "Mammoth",
+      "tr": "Mamut"
+    },
+    {
+      "key": "s_1c30ab74a0d26b",
+      "ru": "Лев",
+      "en": "Lion",
+      "tr": "Aslan"
+    },
+    {
+      "key": "s_40bcc1c1940724",
+      "ru": "Орёл",
+      "en": "Eagle",
+      "tr": "Kartal"
+    },
+    {
+      "key": "s_d8184641dcdc61",
+      "ru": "Пещерный гном",
+      "en": "Cave dwarf",
+      "tr": "Mağara cücesi"
+    },
+    {
+      "key": "s_7f0bce2ba7ad0d",
+      "ru": "Скелет-шахтёр",
+      "en": "Skeleton miner",
+      "tr": "İskelet madenci"
+    },
+    {
+      "key": "s_7bc9b3d6277c1e",
+      "ru": "Режим игры",
+      "en": "Game mode",
+      "tr": "Oyun modu"
+    },
+    {
+      "key": "s_c18f4996e23adc",
+      "ru": "Выживание",
+      "en": "Survival",
+      "tr": "Hayatta kalma"
+    },
+    {
+      "key": "s_5b7f2c1b45dbb2",
+      "ru": "Рыбалка",
+      "en": "Fishing",
+      "tr": "Balık tutma"
+    },
+    {
+      "key": "s_02f41d5dc1799a",
+      "ru": "Тянуть",
+      "en": "Reel in",
+      "tr": "Çek"
+    },
+    {
+      "key": "s_cf2752cfd95124",
+      "ru": "Один блок — целый мир",
+      "en": "One block — a whole world",
+      "tr": "Tek blok — koca bir dünya"
+    },
+    {
+      "key": "s_431a4e8d179d07",
+      "ru": "Угрефеникс",
+      "en": "Phoenix eel",
+      "tr": "Anka yılanbalığı"
+    },
+    {
+      "key": "s_8b8af4cf3255e1",
+      "ru": "Обсидиановая пиранья",
+      "en": "Obsidian piranha",
+      "tr": "Obsidyen pirana"
+    },
+    {
+      "key": "s_e4f1ada9c2c3a1",
+      "ru": "Магмовый удильщик",
+      "en": "Magma angler",
+      "tr": "Magma fener balığı"
+    },
+    {
+      "key": "s_5b6d0a337bbb97",
+      "ru": "Пепельный скат",
+      "en": "Ash ray",
+      "tr": "Kül vatozu"
+    },
+    {
+      "key": "s_54f9272ea6c7ed",
+      "ru": "Вес",
+      "en": "Weight",
+      "tr": "Ağırlık"
+    },
+    {
+      "key": "s_c9efae39c400fa",
+      "ru": "{0} г",
+      "en": "{0} g",
+      "tr": "{0} g"
+    },
+    {
+      "key": "s_feb326d9fc7120",
+      "ru": "{0:0.###} кг",
+      "en": "{0:0.###} kg",
+      "tr": "{0:0.###} kg"
+    },
+    {
+      "key": "s_1c792b08ca331e",
+      "ru": "Улов",
+      "en": "Catch",
+      "tr": "Av"
+    },
+    {
+      "key": "s_b5807c1b9cf7aa",
+      "ru": "Крупный улов!",
+      "en": "Big catch!",
+      "tr": "Büyük av!"
+    },
+    {
+      "key": "s_d0474b5349d70c",
+      "ru": "Трофейный улов!",
+      "en": "Trophy catch!",
+      "tr": "Trofe av!"
+    },
+    {
+      "key": "s_d48554658d5bbe",
+      "ru": "Новый рекорд!",
+      "en": "New record!",
+      "tr": "Yeni rekor!"
+    },
+    {
+      "key": "s_317a3fc7edd5d5",
+      "ru": "Рекорд: {0}",
+      "en": "Record: {0}",
+      "tr": "Rekor: {0}"
+    },
+    {
+      "key": "s_35d2ab3981570b",
+      "ru": "Трофей",
+      "en": "Trophy",
+      "tr": "Trofe"
+    },
+    {
+      "key": "s_fec2a0532046f0",
+      "ru": "Крупная рыба",
+      "en": "Large fish",
+      "tr": "Büyük balık"
+    },
+    {
+      "key": "s_fa935b07de2ea6",
+      "ru": "Рыбная ловушка",
+      "en": "Fish trap",
+      "tr": "Balık tuzağı"
+    },
+    {
+      "key": "s_4c0e508bf02ffa",
+      "ru": "{0} (Трофей)",
+      "en": "{0} (Trophy)",
+      "tr": "{0} (Trofe)"
+    },
+    {
+      "key": "s_cf63dd6bd9039e",
+      "ru": "Вееролист",
+      "en": "Fanleaf",
+      "tr": "Yelpaze yaprağı"
+    },
+    {
+      "key": "s_fcc762cb3c9d4e",
+      "ru": "Лазурная розетка",
+      "en": "Azure rosette",
+      "tr": "Gök mavisi rozet"
+    },
+    {
+      "key": "s_86dad328ba73d4",
+      "ru": "Сиреневый роголист",
+      "en": "Lilac antlerweed",
+      "tr": "Leylak boynuzotu"
+    },
+    {
+      "key": "s_98f60ef5e8d6d0",
+      "ru": "Рубиновый инструментальщик",
+      "en": "Ruby toolsmith",
+      "tr": "Yakut ustası"
+    },
+    {
+      "key": "s_e472195704d627",
+      "ru": "Железный воин",
+      "en": "Iron warrior",
+      "tr": "Demir savaşçı"
+    },
+    {
+      "key": "s_a44552419c0331",
+      "ru": "Медвежья мощь",
+      "en": "Bear power",
+      "tr": "Ayı gücü"
+    },
+    {
+      "key": "s_202db0d0522575",
+      "ru": "Орочий вождь",
+      "en": "Orc chieftain",
+      "tr": "Ork şefi"
+    },
+    {
+      "key": "s_72b5f2c63b42fd",
+      "ru": "Железный меч",
+      "en": "Iron sword",
+      "tr": "Demir kılıç"
+    },
+    {
+      "key": "s_9c0e32d057af07",
+      "ru": "Подключение магазина…",
+      "en": "Connecting to the store…",
+      "tr": "Mağazaya bağlanılıyor…"
+    },
+    {
+      "key": "s_916ed3bf015fca",
+      "ru": "Тестовые покупки выключены",
+      "en": "Test purchases are disabled",
+      "tr": "Test satın alımları kapalı"
+    },
+    {
+      "key": "s_129132f209a9ce",
+      "ru": "Магазин ещё не настроен",
+      "en": "Store setup is incomplete",
+      "tr": "Mağaza kurulumu tamamlanmadı"
+    },
+    {
+      "key": "s_db2b2a6d65c6ce",
+      "ru": "Покупки недоступны на этой платформе",
+      "en": "Purchases are unavailable on this platform",
+      "tr": "Bu platformda satın alma kullanılamıyor"
+    },
+    {
+      "key": "s_f4acc136afc0e0",
+      "ru": "Магазин недоступен. Попробуйте позже",
+      "en": "Store unavailable. Try again later",
+      "tr": "Mağaza kullanılamıyor. Daha sonra tekrar deneyin"
+    },
+    {
+      "key": "s_4770f04f405f5e",
+      "ru": "Нет соединения с магазином",
+      "en": "No connection to the store",
+      "tr": "Mağazaya bağlantı yok"
+    },
+    {
+      "key": "s_093207bd0a6f47",
+      "ru": "Тестовый магазин — деньги не списываются",
+      "en": "Test store — no real money is charged",
+      "tr": "Test mağazası — gerçek para alınmaz"
+    },
+    {
+      "key": "s_aa6b43c7eccba8",
+      "ru": "Не удалось загрузить цены",
+      "en": "Could not load prices",
+      "tr": "Fiyatlar yüklenemedi"
+    },
+    {
+      "key": "s_89401b53b6cb51",
+      "ru": "Не удалось проверить ожидающие покупки",
+      "en": "Could not check pending purchases",
+      "tr": "Bekleyen satın alımlar kontrol edilemedi"
+    },
+    {
+      "key": "s_123cfd8a583bfe",
+      "ru": "Ожидаем подтверждение покупки…",
+      "en": "Waiting for purchase confirmation…",
+      "tr": "Satın alma onayı bekleniyor…"
+    },
+    {
+      "key": "s_6e23a701c86c6d",
+      "ru": "Покупка не завершена",
+      "en": "Purchase not completed",
+      "tr": "Satın alma tamamlanmadı"
+    },
+    {
+      "key": "s_ba869080ded689",
+      "ru": "Не удалось проверить покупку. Награда ожидает проверки",
+      "en": "Could not verify purchase. Reward awaits verification",
+      "tr": "Satın alma doğrulanamadı. Ödül doğrulama bekliyor"
+    },
+    {
+      "key": "s_4dd8a8c6b2c4f9",
+      "ru": "Набор добавлен в инвентарь",
+      "en": "Pack added to inventory",
+      "tr": "Paket envantere eklendi"
+    },
+    {
+      "key": "s_26f8ec52e5a53f",
+      "ru": "Не удалось сохранить набор. Повторим выдачу",
+      "en": "Could not save pack. Delivery will retry",
+      "tr": "Paket kaydedilemedi. Teslimat tekrar denenecek"
+    },
+    {
+      "key": "s_e29d72a27d5e1a",
+      "ru": "Набор сохранён. Подтверждение магазина будет повторено",
+      "en": "Pack saved. Store confirmation will retry",
+      "tr": "Paket kaydedildi. Mağaza onayı tekrar denenecek"
+    },
+    {
+      "key": "s_f2d746652b74ff",
+      "ru": "Покупка отменена",
+      "en": "Purchase cancelled",
+      "tr": "Satın alma iptal edildi"
+    },
+    {
+      "key": "s_23638a0dbaad0f",
+      "ru": "Покупка ожидает одобрения",
+      "en": "Purchase awaiting approval",
+      "tr": "Satın alma onay bekliyor"
+    },
+    {
+      "key": "s_57a61854d24c97",
+      "ru": "Откройте мир, в котором была начата покупка",
+      "en": "Open the world where the purchase was started",
+      "tr": "Satın almanın başlatıldığı dünyayı açın"
+    },
+    {
+      "key": "s_2cc47e22512343",
+      "ru": "Освободите место в инвентаре — набор ожидает выдачи",
+      "en": "Free inventory space — your pack is waiting",
+      "tr": "Envanterde yer açın — paketiniz bekliyor"
+    },
+    {
+      "key": "s_7e427795b548ee",
+      "ru": "Подробнее",
+      "en": "View pack",
+      "tr": "Paketi görüntüle"
+    },
+    {
+      "key": "s_10729118a0e19a",
+      "ru": "Скрыть",
+      "en": "Hide",
+      "tr": "Gizle"
+    },
+    {
+      "key": "s_eef72181f136b9",
+      "ru": "Набор",
+      "en": "Pack",
+      "tr": "Paket"
+    },
+    {
+      "key": "s_fedaa2370c5d24",
+      "ru": "Купить",
+      "en": "Buy",
+      "tr": "Satın al"
+    },
+    {
+      "key": "s_f70c95aa84ae96",
+      "ru": "Тестовая покупка",
+      "en": "Test purchase",
+      "tr": "Test satın alımı"
+    },
+    {
+      "key": "s_42ca8778b5bfce",
+      "ru": "Цена появится после подключения магазина",
+      "en": "Price appears once the store is connected",
+      "tr": "Mağaza bağlandığında fiyat gösterilir"
+    }
+  ]
+}

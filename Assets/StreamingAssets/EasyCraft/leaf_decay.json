@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "minDelay": 8,
+  "maxDelay": 16,
+  "removalInterval": 0.15,
+  "samplesPerFrame": 128,
+  "removalsPerFrame": 2
+}

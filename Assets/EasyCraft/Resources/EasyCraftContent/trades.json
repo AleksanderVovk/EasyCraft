@@ -1,0 +1,104 @@
+{
+  "enabled": true,
+  "offers": [
+    {
+      "id": "buy_magnet",
+      "result": "magnet",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "buy_grapple_hook",
+      "result": "grapple_hook",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "buy_cat_claws",
+      "result": "cat_claws",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "buy_regeneration_ring",
+      "result": "regeneration_ring",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "buy_cloud_bottle",
+      "result": "cloud_bottle",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "buy_steel_fists",
+      "result": "steel_fists",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "buy_steel_plate",
+      "result": "steel_plate",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "buy_wings",
+      "result": "wings",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "buy_fire_ring",
+      "result": "fire_ring",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "boar",
+    "url": "https://freesound.org/people/qubodup/sounds/442907/",
+    "preview": "https://cdn.freesound.org/previews/442/442907_71257-hq.mp3",
+    "licenses": [
+      "http://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  {
+    "id": "mammoth",
+    "url": "https://freesound.org/people/Danjocross/sounds/507467/",
+    "preview": "https://cdn.freesound.org/previews/507/507467_2977885-hq.mp3",
+    "licenses": [
+      "http://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  {
+    "id": "eagle",
+    "url": "https://freesound.org/people/M4D3R0/sounds/238335/",
+    "preview": "https://cdn.freesound.org/previews/238/238335_4071142-hq.mp3",
+    "licenses": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  {
+    "id": "lion",
+    "url": "https://freesound.org/people/_justMonke_/sounds/611721/",
+    "preview": "https://cdn.freesound.org/previews/611/611721_13511310-hq.mp3",
+    "licenses": [
+      "http://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  {
+    "id": "bones",
+    "url": "https://freesound.org/people/spookymodem/sounds/202102/",
+    "preview": "https://cdn.freesound.org/previews/202/202102_3756348-hq.mp3",
+    "licenses": [
+      "http://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  {
+    "id": "gnome",
+    "url": "https://opengameart.org/content/little-grunts",
+    "preview": "https://opengameart.org/sites/default/files/littlegrunts.mp3",
+    "licenses": [
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  }
+]

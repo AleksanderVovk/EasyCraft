@@ -1,0 +1,10 @@
+{
+  "grassSeedChance": 0.15,
+  "stageSeconds": 34.285714285714285,
+  "waterSpeedMultiplier": 2,
+  "waterRadius": 4,
+  "minSeeds": 2,
+  "maxSeeds": 4,
+  "wateringMinFraction": 0.10,
+  "wateringMaxFraction": 0.20
+}

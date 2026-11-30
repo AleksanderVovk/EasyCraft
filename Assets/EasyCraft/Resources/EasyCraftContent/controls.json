@@ -1,0 +1,6 @@
+{
+  "device": "auto",
+  "lookSensitivity": 1.25,
+  "holdToMineSeconds": 0.3,
+  "joystickDeadZone": 0.12
+}

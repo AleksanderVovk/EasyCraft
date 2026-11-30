@@ -1,0 +1,134 @@
+{
+  "minWait": 3,
+  "maxWait": 8,
+  "netMinSeconds": 35,
+  "netMaxSeconds": 90,
+  "fish": [
+    {
+      "item": "fish_perch",
+      "weight": 14,
+      "difficulty": 0.2,
+      "minGrams": 80,
+      "commonGrams": 600,
+      "maxGrams": 3500,
+      "lava": false
+    },
+    {
+      "item": "fish_carp",
+      "weight": 12,
+      "difficulty": 0.265,
+      "minGrams": 300,
+      "commonGrams": 4500,
+      "maxGrams": 35000,
+      "lava": false
+    },
+    {
+      "item": "fish_pike",
+      "weight": 9,
+      "difficulty": 0.33,
+      "minGrams": 300,
+      "commonGrams": 5000,
+      "maxGrams": 25000,
+      "lava": false
+    },
+    {
+      "item": "fish_trout",
+      "weight": 8,
+      "difficulty": 0.395,
+      "minGrams": 120,
+      "commonGrams": 1200,
+      "maxGrams": 15000,
+      "lava": false
+    },
+    {
+      "item": "fish_salmon",
+      "weight": 7,
+      "difficulty": 0.46,
+      "minGrams": 600,
+      "commonGrams": 5000,
+      "maxGrams": 35000,
+      "lava": false
+    },
+    {
+      "item": "fish_catfish",
+      "weight": 5,
+      "difficulty": 0.525,
+      "minGrams": 500,
+      "commonGrams": 10000,
+      "maxGrams": 100000,
+      "lava": false
+    },
+    {
+      "item": "fish_sardine",
+      "weight": 14,
+      "difficulty": 0.5900000000000001,
+      "minGrams": 15,
+      "commonGrams": 70,
+      "maxGrams": 180,
+      "lava": false
+    },
+    {
+      "item": "fish_mackerel",
+      "weight": 10,
+      "difficulty": 0.655,
+      "minGrams": 80,
+      "commonGrams": 450,
+      "maxGrams": 2500,
+      "lava": false
+    },
+    {
+      "item": "fish_tuna",
+      "weight": 4,
+      "difficulty": 0.72,
+      "minGrams": 2500,
+      "commonGrams": 45000,
+      "maxGrams": 250000,
+      "lava": false
+    },
+    {
+      "item": "fish_golden_carp",
+      "weight": 2,
+      "difficulty": 0.7849999999999999,
+      "minGrams": 200,
+      "commonGrams": 3000,
+      "maxGrams": 18000,
+      "lava": false
+    },
+    {
+      "item": "fish_ember_eel",
+      "weight": 12,
+      "difficulty": 0.52,
+      "lava": true,
+      "minGrams": 300,
+      "commonGrams": 3000,
+      "maxGrams": 16000
+    },
+    {
+      "item": "fish_obsidian_piranha",
+      "weight": 8,
+      "difficulty": 0.64,
+      "lava": true,
+      "minGrams": 200,
+      "commonGrams": 1800,
+      "maxGrams": 9000
+    },
+    {
+      "item": "fish_magma_angler",
+      "weight": 5,
+      "difficulty": 0.75,
+      "lava": true,
+      "minGrams": 1000,
+      "commonGrams": 12000,
+      "maxGrams": 80000
+    },
+    {
+      "item": "fish_ash_ray",
+      "weight": 3,
+      "difficulty": 0.83,
+      "lava": true,
+      "minGrams": 2500,
+      "commonGrams": 22000,
+      "maxGrams": 180000
+    }
+  ]
+}

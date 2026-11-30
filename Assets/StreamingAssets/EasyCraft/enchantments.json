@@ -1,0 +1,13 @@
+{
+  "enchantments": [
+    {
+      "id": "stun",
+      "displayName": "Оглушение",
+      "color": "#8DE8FF",
+      "effect": "stun",
+      "chance": 0.15,
+      "minSeconds": 1,
+      "maxSeconds": 2.5
+    }
+  ]
+}

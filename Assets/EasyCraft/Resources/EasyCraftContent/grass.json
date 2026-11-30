@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "maxClumpsPerChunk": 160,
+  "distance": 32,
+  "fadeStart": 20,
+  "biomeBlend": 0.035,
+  "width": 1.0,
+  "wind": 0.045,
+  "windSpeed": 1.65,
+  "bendRadius": 1.05,
+  "bendStrength": 0.44,
+  "recoverySeconds": 0.85,
+  "surfaces": [
+    "grass",
+    "snow_grass",
+    "sand",
+    "jungle_grass"
+  ]
+}

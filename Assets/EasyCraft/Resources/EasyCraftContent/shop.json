@@ -1,0 +1,112 @@
+{
+  "enabled": true,
+  "editorTestPurchases": true,
+  "rotationSeconds": 60,
+  "googlePlayPublicKey": "",
+  "packs": [
+    {
+      "productId": "easycraft.pack.ruby_tools",
+      "name": "Рубиновый инструментальщик",
+      "referencePriceRub": 149,
+      "rewards": [
+        {
+          "item": "ruby_pickaxe",
+          "count": 1
+        },
+        {
+          "item": "ruby_axe",
+          "count": 1
+        },
+        {
+          "item": "ruby_shovel",
+          "count": 1
+        },
+        {
+          "item": "ruby_sword",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "productId": "easycraft.pack.iron_warrior",
+      "name": "Железный воин",
+      "referencePriceRub": 99,
+      "rewards": [
+        {
+          "item": "iron_helmet",
+          "count": 1
+        },
+        {
+          "item": "iron_chestplate",
+          "count": 1
+        },
+        {
+          "item": "iron_leggings",
+          "count": 1
+        },
+        {
+          "item": "iron_boots",
+          "count": 1
+        },
+        {
+          "item": "iron_sword",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "productId": "easycraft.pack.bear_power",
+      "name": "Медвежья мощь",
+      "referencePriceRub": 199,
+      "rewards": [
+        {
+          "item": "bear_helmet",
+          "count": 1
+        },
+        {
+          "item": "bear_chestplate",
+          "count": 1
+        },
+        {
+          "item": "bear_leggings",
+          "count": 1
+        },
+        {
+          "item": "bear_boots",
+          "count": 1
+        },
+        {
+          "item": "ruby_sword",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "productId": "easycraft.pack.orc_chief",
+      "name": "Орочий вождь",
+      "referencePriceRub": 299,
+      "rewards": [
+        {
+          "item": "orc_helmet",
+          "count": 1
+        },
+        {
+          "item": "orc_chestplate",
+          "count": 1
+        },
+        {
+          "item": "orc_leggings",
+          "count": 1
+        },
+        {
+          "item": "orc_boots",
+          "count": 1
+        },
+        {
+          "item": "orc_mace",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "masterVolume": 0.65,
+  "cues": [
+    {
+      "id": "click",
+      "clips": [
+        "Kenney/click_001",
+        "Kenney/click_002"
+      ],
+      "volume": 0.35,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "select",
+      "clips": [
+        "Kenney/select_001"
+      ],
+      "volume": 0.25,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "open",
+      "clips": [
+        "Kenney/open_001"
+      ],
+      "volume": 0.3,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "close",
+      "clips": [
+        "Kenney/close_001"
+      ],
+      "volume": 0.3,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "craft",
+      "clips": [
+        "Kenney/confirmation_001"
+      ],
+      "volume": 0.4,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "error",
+      "clips": [
+        "Kenney/error_001"
+      ],
+      "volume": 0.25,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "pickup",
+      "clips": [
+        "Generated/pickup_pop"
+      ],
+      "volume": 0.44,
+      "pitchMin": 0.96,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "swing",
+      "clips": [
+        "Generated/swing"
+      ],
+      "volume": 0.22,
+      "pitchMin": 0.95,
+      "pitchMax": 1.12
+    },
+    {
+      "id": "jump",
+      "clips": [
+        "Generated/jump"
+      ],
+      "volume": 0.18,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "hurt",
+      "clips": [
+        "Generated/hurt"
+      ],
+      "volume": 0.4,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "eat",
+      "clips": [
+        "Food/crunch_1",
+        "Food/crunch_2",
+        "Food/crunch_3"
+      ],
+      "volume": 0.46,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "heal",
+      "clips": [
+        "Generated/heal_chime"
+      ],
+      "volume": 0.38,
+      "pitchMin": 0.99,
+      "pitchMax": 1.01
+    },
+    {
+      "id": "hit_stone",
+      "clips": [
+        "Rubberduck/bfh1_rock_hit_01"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "break_stone",
+      "clips": [
+        "Rubberduck/bfh1_rock_breaking_01",
+        "Rubberduck/bfh1_rock_breaking_02"
+      ],
+      "volume": 0.4,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "place_stone",
+      "clips": [
+        "Rubberduck/bfh1_rock_falling_01"
+      ],
+      "volume": 0.26,
+      "pitchMin": 0.9,
+      "pitchMax": 1.1
+    },
+    {
+      "id": "step_stone",
+      "clips": [
+        "Generated/step_stone_0",
+        "Generated/step_stone_1"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "hit_wood",
+      "clips": [
+        "Rubberduck/bfh1_wood_hit_01",
+        "Rubberduck/bfh1_wood_hit_02"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "break_wood",
+      "clips": [
+        "Rubberduck/bfh1_wood_breaking_01",
+        "Rubberduck/bfh1_wood_breaking_02"
+      ],
+      "volume": 0.4,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "place_wood",
+      "clips": [
+        "Rubberduck/bfh1_wood_falling_01"
+      ],
+      "volume": 0.26,
+      "pitchMin": 0.9,
+      "pitchMax": 1.1
+    },
+    {
+      "id": "step_wood",
+      "clips": [
+        "Generated/step_wood_0",
+        "Generated/step_wood_1"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "hit_soft",
+      "clips": [
+        "Generated/dig_soft_0",
+        "Generated/dig_soft_1"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "break_soft",
+      "clips": [
+        "Generated/break_soft"
+      ],
+      "volume": 0.4,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "place_soft",
+      "clips": [
+        "Generated/step_soft_0"
+      ],
+      "volume": 0.26,
+      "pitchMin": 0.9,
+      "pitchMax": 1.1
+    },
+    {
+      "id": "step_soft",
+      "clips": [
+        "Generated/step_soft_0",
+        "Generated/step_soft_1"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "hit_glass",
+      "clips": [
+        "Rubberduck/bfh1_glass_hit_01"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "break_glass",
+      "clips": [
+        "Rubberduck/bfh1_glass_breaking_01"
+      ],
+      "volume": 0.4,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "place_glass",
+      "clips": [
+        "Rubberduck/bfh1_glass_falling_01"
+      ],
+      "volume": 0.26,
+      "pitchMin": 0.9,
+      "pitchMax": 1.1
+    },
+    {
+      "id": "step_glass",
+      "clips": [
+        "Generated/step_stone_0",
+        "Generated/step_stone_1"
+      ],
+      "volume": 0.23,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "crate_open",
+      "clips": [
+        "Storage/crate_open"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.02
+    },
+    {
+      "id": "crate_close",
+      "clips": [
+        "Storage/crate_close"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.02
+    },
+    {
+      "id": "bones",
+      "clips": [
+        "Wildlife/bones"
+      ],
+      "volume": 0.38,
+      "pitchMin": 0.92,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "cow",
+      "clips": [
+        "Wildlife/cow_moo"
+      ],
+      "volume": 0.55,
+      "pitchMin": 0.92,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "bear",
+      "clips": [
+        "Wildlife/bear"
+      ],
+      "volume": 0.68,
+      "pitchMin": 0.92,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "crow_caw",
+      "clips": [
+        "Wildlife/crow_caw_1",
+        "Wildlife/crow_caw_2"
+      ],
+      "volume": 0.39,
+      "pitchMin": 0.93,
+      "pitchMax": 1.06
+    },
+    {
+      "id": "crow_hurt",
+      "clips": [
+        "Wildlife/crow_hurt"
+      ],
+      "volume": 0.38,
+      "pitchMin": 0.95,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "seagull",
+      "clips": [
+        "Wildlife/seagull_call_1",
+        "Wildlife/seagull_call_2"
+      ],
+      "volume": 0.32,
+      "pitchMin": 0.94,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "seagull_hurt",
+      "clips": [
+        "Wildlife/seagull_hurt"
+      ],
+      "volume": 0.37,
+      "pitchMin": 0.95,
+      "pitchMax": 1.09
+    },
+    {
+      "id": "chicken",
+      "clips": [
+        "Wildlife/chicken"
+      ],
+      "volume": 0.36,
+      "pitchMin": 0.92,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "thunder",
+      "clips": [
+        "Wildlife/thunder"
+      ],
+      "volume": 0.85,
+      "pitchMin": 0.92,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "horse_whistle",
+      "clips": [
+        "Wildlife/horse_whistle"
+      ],
+      "volume": 0.72,
+      "pitchMin": 0.98,
+      "pitchMax": 1.03
+    },
+    {
+      "id": "bow_release",
+      "clips": [
+        "Wildlife/bow"
+      ],
+      "volume": 0.58,
+      "pitchMin": 0.95,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "egg_hatch",
+      "clips": [
+        "Wildlife/egg_hatch"
+      ],
+      "volume": 0.68,
+      "pitchMin": 0.94,
+      "pitchMax": 1.12
+    },
+    {
+      "id": "orc_grunt",
+      "clips": [
+        "Orcs/grunt"
+      ],
+      "volume": 0.48,
+      "pitchMin": 0.83,
+      "pitchMax": 1.05
+    },
+    {
+      "id": "orc_hurt",
+      "clips": [
+        "Orcs/hurt"
+      ],
+      "volume": 0.58,
+      "pitchMin": 0.88,
+      "pitchMax": 1.08
+    },
+    {
+      "id": "orc_chief",
+      "clips": [
+        "Orcs/chief_roar"
+      ],
+      "volume": 0.72,
+      "pitchMin": 0.77,
+      "pitchMax": 0.93
+    },
+    {
+      "id": "orc_slam",
+      "clips": [
+        "Orcs/slam"
+      ],
+      "volume": 0.94,
+      "pitchMin": 0.75,
+      "pitchMax": 0.87
+    },
+    {
+      "id": "campfire_crackle",
+      "clips": [
+        "Orcs/fire"
+      ],
+      "volume": 0.26,
+      "pitchMin": 0.95,
+      "pitchMax": 1.04
+    },
+    {
+      "id": "wolf_howl",
+      "clips": [
+        "Wildlife/wolf_howl",
+        "Wildlife/wolf_howl_forest"
+      ],
+      "volume": 0.5,
+      "pitchMin": 0.95,
+      "pitchMax": 1.04
+    },
+    {
+      "id": "wolf_woof",
+      "clips": [
+        "Wildlife/wolf_woof"
+      ],
+      "volume": 0.6,
+      "pitchMin": 0.88,
+      "pitchMax": 0.99
+    },
+    {
+      "id": "wolf_growl",
+      "clips": [
+        "Wildlife/wolf_growl"
+      ],
+      "volume": 0.44,
+      "pitchMin": 0.9,
+      "pitchMax": 1.03
+    },
+    {
+      "id": "water_pour",
+      "clips": [
+        "Wildlife/water_pour"
+      ],
+      "volume": 0.62,
+      "pitchMin": 0.96,
+      "pitchMax": 1.04
+    },
+    {
+      "id": "cloud_puff",
+      "clips": [
+        "Generated/cloud_puff"
+      ],
+      "volume": 0.46,
+      "pitchMin": 0.95,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "dragon_roar",
+      "clips": [
+        "Dragon/dragon_roar"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05
+    },
+    {
+      "id": "dragon_breath",
+      "clips": [
+        "Dragon/dragon_breath"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05
+    },
+    {
+      "id": "dragon_stomp",
+      "clips": [
+        "Dragon/dragon_stomp"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05
+    },
+    {
+      "id": "dragon_tail",
+      "clips": [
+        "Dragon/dragon_tail"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05
+    },
+    {
+      "id": "dragon_bite",
+      "clips": [
+        "Dragon/dragon_bite"
+      ],
+      "volume": 0.65,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05
+    },
+    {
+      "id": "dragon_rock_impact",
+      "clips": [
+        "Dragon/dragon_stomp"
+      ],
+      "volume": 0.9,
+      "pitchMin": 0.65,
+      "pitchMax": 0.8
+    },
+    {
+      "id": "boar_call",
+      "clips": [
+        "Adventure/boar_call_1",
+        "Adventure/boar_call_2"
+      ],
+      "volume": 0.385,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "boar_hurt",
+      "clips": [
+        "Adventure/boar_hurt_1",
+        "Adventure/boar_hurt_2"
+      ],
+      "volume": 0.55,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "boar_attack",
+      "clips": [
+        "Adventure/boar_call_1",
+        "Adventure/boar_call_2"
+      ],
+      "volume": 0.55,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "mammoth_call",
+      "clips": [
+        "Adventure/mammoth_call_1",
+        "Adventure/mammoth_call_2"
+      ],
+      "volume": 0.45499999999999996,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "mammoth_hurt",
+      "clips": [
+        "Adventure/mammoth_hurt_1",
+        "Adventure/mammoth_hurt_2"
+      ],
+      "volume": 0.65,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "mammoth_attack",
+      "clips": [
+        "Adventure/mammoth_call_1",
+        "Adventure/mammoth_call_2"
+      ],
+      "volume": 0.65,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "lion_call",
+      "clips": [
+        "Adventure/lion_call_1",
+        "Adventure/lion_call_2"
+      ],
+      "volume": 0.42,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "lion_hurt",
+      "clips": [
+        "Adventure/lion_hurt_1",
+        "Adventure/lion_hurt_2"
+      ],
+      "volume": 0.6,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "lion_attack",
+      "clips": [
+        "Adventure/lion_call_1",
+        "Adventure/lion_call_2"
+      ],
+      "volume": 0.6,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "eagle_call",
+      "clips": [
+        "Adventure/eagle_call_1",
+        "Adventure/eagle_call_2"
+      ],
+      "volume": 0.294,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "eagle_hurt",
+      "clips": [
+        "Adventure/eagle_hurt_1",
+        "Adventure/eagle_hurt_2"
+      ],
+      "volume": 0.42,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "eagle_attack",
+      "clips": [
+        "Adventure/eagle_call_1",
+        "Adventure/eagle_call_2"
+      ],
+      "volume": 0.42,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "gnome_call",
+      "clips": [
+        "Adventure/gnome_call_1",
+        "Adventure/gnome_call_2"
+      ],
+      "volume": 0.33599999999999997,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "gnome_hurt",
+      "clips": [
+        "Adventure/gnome_hurt_1",
+        "Adventure/gnome_hurt_2"
+      ],
+      "volume": 0.48,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "gnome_attack",
+      "clips": [
+        "Adventure/gnome_call_1",
+        "Adventure/gnome_call_2"
+      ],
+      "volume": 0.48,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "bones_call",
+      "clips": [
+        "Adventure/bones_call_1",
+        "Adventure/bones_call_2"
+      ],
+      "volume": 0.27999999999999997,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07
+    },
+    {
+      "id": "bones_hurt",
+      "clips": [
+        "Adventure/bones_hurt_1",
+        "Adventure/bones_hurt_2"
+      ],
+      "volume": 0.4,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "bones_attack",
+      "clips": [
+        "Adventure/bones_call_1",
+        "Adventure/bones_call_2"
+      ],
+      "volume": 0.4,
+      "pitchMin": 1.03,
+      "pitchMax": 1.15
+    },
+    {
+      "id": "bones_step",
+      "clips": [
+        "Adventure/bones_hurt_1",
+        "Adventure/bones_hurt_2"
+      ],
+      "volume": 0.19,
+      "pitchMin": 0.9,
+      "pitchMax": 1.12
+    }
+  ]
+}

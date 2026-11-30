@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="gripWindow" class="grip-window">
+        <ui:VisualElement class="grip-sidebar">
+            <ui:Label text="Предметы" class="grip-title" />
+            <ui:TextField name="itemSearch" text="" tooltip="Поиск по названию и ID" />
+            <ui:ListView name="itemList" />
+        </ui:VisualElement>
+        <ui:VisualElement class="grip-main">
+            <ui:VisualElement class="grip-toolbar">
+                <ui:Label name="itemTitle" class="grip-title grip-grow" />
+                <ui:Toggle name="sideView" label="Вид сбоку" class="grip-view-toggle" />
+            </ui:VisualElement>
+            <ui:Image name="preview" class="grip-preview" />
+            <ui:Label text="Хват от первого лица · позиция и поворот относительно запястья" class="grip-caption" />
+            <ui:Vector3Field name="gripPosition" label="Позиция" class="grip-field" />
+            <ui:Vector3Field name="gripRotation" label="Поворот, °" class="grip-field" />
+            <ui:FloatField name="gripScale" label="Масштаб" class="grip-field" />
+            <ui:VisualElement class="grip-toolbar">
+                <ui:Button name="save" text="Сохранить" class="grip-save" />
+                <ui:Button name="copy" text="Скопировать настройки" />
+                <ui:Button name="paste" text="Вставить" />
+                <ui:Button name="reset" text="Отменить правки предмета" />
+            </ui:VisualElement>
+            <ui:Label name="status" class="grip-caption" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

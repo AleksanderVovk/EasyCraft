@@ -1,0 +1,2238 @@
+{
+  "items": [
+    {
+      "id": "dirt",
+      "displayName": "Земля",
+      "tile": 3,
+      "placeBlock": "dirt",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "stone",
+      "displayName": "Камень",
+      "tile": 4,
+      "placeBlock": "stone",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "sand",
+      "displayName": "Песок",
+      "tile": 5,
+      "placeBlock": "sand",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "oak_log",
+      "displayName": "Дубовое бревно",
+      "tile": 7,
+      "placeBlock": "oak_log",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "oak_leaves",
+      "displayName": "Дубовая листва",
+      "tile": 8,
+      "placeBlock": "oak_leaves",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "oak_planks",
+      "displayName": "Дубовые доски",
+      "tile": 9,
+      "placeBlock": "oak_planks",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "coal_ore",
+      "displayName": "Угольная руда",
+      "tile": 11,
+      "placeBlock": "coal_ore",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "iron_ore",
+      "displayName": "Железная руда",
+      "tile": 12,
+      "placeBlock": "iron_ore",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "snow",
+      "displayName": "Снег",
+      "tile": 13,
+      "placeBlock": "snow",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "cobblestone",
+      "displayName": "Булыжник",
+      "tile": 15,
+      "placeBlock": "cobblestone",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "brick",
+      "displayName": "Кирпичи",
+      "tile": 16,
+      "placeBlock": "brick",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "glass",
+      "displayName": "Стекло",
+      "tile": 17,
+      "placeBlock": "glass",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "cactus",
+      "displayName": "Кактус",
+      "tile": 18,
+      "placeBlock": "cactus",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "gravel",
+      "displayName": "Гравий",
+      "tile": 19,
+      "placeBlock": "gravel",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "pine_log",
+      "displayName": "Сосновое бревно",
+      "tile": 7,
+      "placeBlock": "pine_log",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "pine_leaves",
+      "displayName": "Еловая хвоя",
+      "tile": 22,
+      "placeBlock": "pine_leaves",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "workbench",
+      "displayName": "Верстак",
+      "tile": 9,
+      "placeBlock": "workbench",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "coal",
+      "displayName": "Уголь",
+      "tile": 23,
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "iron_ingot",
+      "displayName": "Железный слиток",
+      "tile": 24,
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "stick",
+      "displayName": "Палка",
+      "tile": 25,
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": 0,
+        "z": 45,
+        "x": 0
+      }
+    },
+    {
+      "id": "slime_gel",
+      "displayName": "Слизь",
+      "tile": 35,
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "wood_pickaxe",
+      "displayName": "Деревянная кирка",
+      "tile": 26,
+      "tool": "pickaxe",
+      "miningPower": 2,
+      "damage": 2,
+      "maxStack": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "z": 45,
+        "x": 0
+      }
+    },
+    {
+      "id": "stone_pickaxe",
+      "displayName": "Каменная кирка",
+      "tile": 27,
+      "tool": "pickaxe",
+      "miningPower": 4,
+      "damage": 3,
+      "maxStack": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "z": 45,
+        "x": 0
+      }
+    },
+    {
+      "id": "iron_pickaxe",
+      "displayName": "Железная кирка",
+      "tile": 28,
+      "tool": "pickaxe",
+      "miningPower": 7,
+      "damage": 4,
+      "maxStack": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "z": 45,
+        "x": 0
+      }
+    },
+    {
+      "id": "wood_sword",
+      "displayName": "Деревянный меч",
+      "tile": 29,
+      "tool": "sword",
+      "miningPower": 1,
+      "damage": 4,
+      "maxStack": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "z": 32,
+        "x": 0
+      }
+    },
+    {
+      "id": "stone_sword",
+      "displayName": "Каменный меч",
+      "tile": 30,
+      "tool": "sword",
+      "miningPower": 1,
+      "damage": 7,
+      "maxStack": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "z": 32,
+        "x": 0
+      }
+    },
+    {
+      "id": "apple",
+      "displayName": "Яблоко",
+      "tile": 31,
+      "maxStack": 16,
+      "damage": 1,
+      "miningPower": 1,
+      "heal": 5,
+      "eatSeconds": 1.05,
+      "grip": {
+        "y": 1.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "short_grass",
+      "displayName": "Низкая трава",
+      "tile": 40,
+      "placeBlock": "short_grass",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 0.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "wild_grass",
+      "displayName": "Луговая трава",
+      "tile": 41,
+      "placeBlock": "wild_grass",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 0.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "dry_grass",
+      "displayName": "Сухая трава",
+      "tile": 42,
+      "placeBlock": "dry_grass",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "y": 0.5,
+        "x": 3.5
+      }
+    },
+    {
+      "id": "wooden_crate",
+      "displayName": "Деревянный ящик",
+      "tile": 43,
+      "placeBlock": "wooden_crate",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 1.5
+      }
+    },
+    {
+      "displayName": "Каменная печка",
+      "miningPower": 1,
+      "maxStack": 99,
+      "damage": 1,
+      "placeBlock": "furnace",
+      "tile": 46,
+      "id": "furnace"
+    },
+    {
+      "displayName": "Древесный уголь",
+      "miningPower": 1,
+      "maxStack": 99,
+      "damage": 1,
+      "tile": 50,
+      "id": "charcoal"
+    },
+    {
+      "id": "wood_axe",
+      "displayName": "Деревянный топор",
+      "tile": 51,
+      "tool": "axe",
+      "miningPower": 2,
+      "damage": 3,
+      "maxStack": 1,
+      "grip": {
+        "x": 2.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": "stone_axe",
+      "displayName": "Каменный топор",
+      "tile": 52,
+      "tool": "axe",
+      "miningPower": 4,
+      "damage": 5,
+      "maxStack": 1,
+      "grip": {
+        "x": 2.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": "iron_axe",
+      "displayName": "Железный топор",
+      "tile": 53,
+      "tool": "axe",
+      "miningPower": 7,
+      "damage": 7,
+      "maxStack": 1,
+      "grip": {
+        "x": 2.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": "wood_shovel",
+      "displayName": "Деревянная лопата",
+      "tile": 54,
+      "tool": "shovel",
+      "miningPower": 2,
+      "damage": 1.5,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": 110,
+        "z": 180
+      },
+      "heldScale": 0.8
+    },
+    {
+      "id": "stone_shovel",
+      "displayName": "Каменная лопата",
+      "tile": 55,
+      "tool": "shovel",
+      "miningPower": 4,
+      "damage": 2.5,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": 110,
+        "z": 180
+      },
+      "heldScale": 0.8
+    },
+    {
+      "id": "iron_shovel",
+      "displayName": "Железная лопата",
+      "tile": 56,
+      "tool": "shovel",
+      "miningPower": 7,
+      "damage": 3.5,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": 110,
+        "z": 180
+      },
+      "heldScale": 0.8
+    },
+    {
+      "id": "bed",
+      "displayName": "Кровать путешественника",
+      "tile": 57,
+      "placeBlock": "bed_0_0",
+      "maxStack": 1,
+      "damage": 1,
+      "miningPower": 1
+    },
+    {
+      "id": "door",
+      "displayName": "Дубовая дверь",
+      "tile": 61,
+      "placeBlock": "door_0_0_closed",
+      "maxStack": 99,
+      "damage": 1,
+      "miningPower": 1
+    },
+    {
+      "id": "millet_seed",
+      "displayName": "Семена пшена",
+      "tile": 72,
+      "maxStack": 99,
+      "placeBlock": "millet_crop_0"
+    },
+    {
+      "id": "millet",
+      "displayName": "Пшено",
+      "tile": 73,
+      "maxStack": 99
+    },
+    {
+      "id": "millet_bread",
+      "displayName": "Хлеб из пшена",
+      "tile": 74,
+      "maxStack": 99,
+      "heal": 6,
+      "eatSeconds": 1.2
+    },
+    {
+      "id": "bucket",
+      "displayName": "Железное ведро",
+      "tile": 76,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldScale": 0.65,
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 0
+      }
+    },
+    {
+      "id": "water_bucket",
+      "displayName": "Ведро воды",
+      "tile": 77,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldScale": 0.65,
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 0
+      }
+    },
+    {
+      "id": "raw_pork",
+      "displayName": "Свинина",
+      "tile": 78,
+      "maxStack": 99,
+      "heal": 2,
+      "eatSeconds": 0.9
+    },
+    {
+      "id": "wool",
+      "displayName": "Мягкая шерсть",
+      "tile": 79,
+      "maxStack": 99
+    },
+    {
+      "id": "white_wool",
+      "displayName": "Белый блок шерсти",
+      "tile": 80,
+      "placeBlock": "white_wool",
+      "maxStack": 99
+    },
+    {
+      "id": "pine_planks",
+      "displayName": "Еловые доски",
+      "tile": 81,
+      "placeBlock": "pine_planks",
+      "maxStack": 99
+    },
+    {
+      "id": "stake_fence",
+      "displayName": "Забор из кольев",
+      "tile": 83,
+      "placeBlock": "stake_fence",
+      "heldScale": 0.76,
+      "maxStack": 99
+    },
+    {
+      "id": "ruby",
+      "displayName": "Рубин",
+      "tile": 85,
+      "maxStack": 99
+    },
+    {
+      "id": "ruby_pickaxe",
+      "displayName": "Рубиновая кирка",
+      "tile": 86,
+      "tool": "pickaxe",
+      "miningPower": 10,
+      "damage": 5,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 45
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "ruby_axe",
+      "displayName": "Рубиновый топор",
+      "tile": 87,
+      "tool": "axe",
+      "miningPower": 10,
+      "damage": 8.5,
+      "maxStack": 1,
+      "grip": {
+        "x": 2.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 0
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "ruby_shovel",
+      "displayName": "Рубиновая лопата",
+      "tile": 88,
+      "tool": "shovel",
+      "miningPower": 10,
+      "damage": 4.5,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": 110,
+        "z": 180
+      },
+      "heldScale": 0.8
+    },
+    {
+      "id": "ruby_sword",
+      "displayName": "Рубиновый меч",
+      "tile": 89,
+      "tool": "sword",
+      "miningPower": 1,
+      "damage": 10,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 32
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "wooden_chair",
+      "displayName": "Деревянный стул",
+      "tile": 90,
+      "placeBlock": "wooden_chair",
+      "maxStack": 99
+    },
+    {
+      "id": "sofa_red",
+      "displayName": "Диван · бордовый",
+      "tile": 91,
+      "placeBlock": "sofa_red",
+      "maxStack": 99
+    },
+    {
+      "id": "sofa_teal",
+      "displayName": "Диван · бирюзовый",
+      "tile": 92,
+      "placeBlock": "sofa_teal",
+      "maxStack": 99
+    },
+    {
+      "id": "sofa_green",
+      "displayName": "Диван · оливковый",
+      "tile": 93,
+      "placeBlock": "sofa_green",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_1_diamond",
+      "displayName": "Коврик 1×1 · ромбы",
+      "tile": 94,
+      "placeBlock": "rug_1_diamond",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_1_wave",
+      "displayName": "Коврик 1×1 · волны",
+      "tile": 95,
+      "placeBlock": "rug_1_wave",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_1_sand",
+      "displayName": "Коврик 1×1 · полосы",
+      "tile": 96,
+      "placeBlock": "rug_1_sand",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_2_diamond",
+      "displayName": "Ковёр 2×2 · ромбы",
+      "tile": 97,
+      "placeBlock": "rug_2_diamond",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_2_wave",
+      "displayName": "Ковёр 2×2 · волны",
+      "tile": 98,
+      "placeBlock": "rug_2_wave",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_2_sand",
+      "displayName": "Ковёр 2×2 · полосы",
+      "tile": 99,
+      "placeBlock": "rug_2_sand",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_4_diamond",
+      "displayName": "Ковёр 4×4 · ромбы",
+      "tile": 100,
+      "placeBlock": "rug_4_diamond",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_4_wave",
+      "displayName": "Ковёр 4×4 · волны",
+      "tile": 101,
+      "placeBlock": "rug_4_wave",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_4_sand",
+      "displayName": "Ковёр 4×4 · полосы",
+      "tile": 102,
+      "placeBlock": "rug_4_sand",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_6_diamond",
+      "displayName": "Ковёр 6×6 · ромбы",
+      "tile": 103,
+      "placeBlock": "rug_6_diamond",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_6_wave",
+      "displayName": "Ковёр 6×6 · волны",
+      "tile": 104,
+      "placeBlock": "rug_6_wave",
+      "maxStack": 99
+    },
+    {
+      "id": "rug_6_sand",
+      "displayName": "Ковёр 6×6 · полосы",
+      "tile": 105,
+      "placeBlock": "rug_6_sand",
+      "maxStack": 99
+    },
+    {
+      "id": "gold_ore",
+      "displayName": "Золотая руда",
+      "tile": 106,
+      "placeBlock": "gold_ore",
+      "maxStack": 99
+    },
+    {
+      "id": "gold_ingot",
+      "displayName": "Золотой слиток",
+      "tile": 107,
+      "maxStack": 99
+    },
+    {
+      "id": "gold_pickaxe",
+      "displayName": "Золотая кирка",
+      "tile": 108,
+      "tool": "pickaxe",
+      "miningPower": 6,
+      "damage": 3.5,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 45
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "gold_axe",
+      "displayName": "Золотой топор",
+      "tile": 109,
+      "tool": "axe",
+      "miningPower": 6,
+      "damage": 6,
+      "maxStack": 1,
+      "grip": {
+        "x": 2.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 0
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "gold_shovel",
+      "displayName": "Золотая лопата",
+      "tile": 110,
+      "tool": "shovel",
+      "miningPower": 6,
+      "damage": 3,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": 110,
+        "z": 180
+      },
+      "heldScale": 0.8
+    },
+    {
+      "id": "gold_sword",
+      "displayName": "Золотой меч",
+      "tile": 111,
+      "tool": "sword",
+      "miningPower": 1,
+      "damage": 8,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 32
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "gold_throne",
+      "displayName": "Золотой трон",
+      "tile": 112,
+      "placeBlock": "gold_throne",
+      "maxStack": 99
+    },
+    {
+      "id": "wooden_window",
+      "displayName": "Оконная рама",
+      "tile": 113,
+      "placeBlock": "wooden_window",
+      "maxStack": 99
+    },
+    {
+      "id": "curtain_red",
+      "displayName": "Шторы · бордовые",
+      "tile": 114,
+      "placeBlock": "curtain_red",
+      "maxStack": 99
+    },
+    {
+      "id": "curtain_teal",
+      "displayName": "Шторы · бирюзовые",
+      "tile": 115,
+      "placeBlock": "curtain_teal",
+      "maxStack": 99
+    },
+    {
+      "id": "curtain_green",
+      "displayName": "Шторы · оливковые",
+      "tile": 116,
+      "placeBlock": "curtain_green",
+      "maxStack": 99
+    },
+    {
+      "id": "curtain_purple",
+      "displayName": "Шторы · лиловые",
+      "tile": 117,
+      "placeBlock": "curtain_purple",
+      "maxStack": 99
+    },
+    {
+      "id": "curtain_blue",
+      "displayName": "Шторы · синие",
+      "tile": 118,
+      "placeBlock": "curtain_blue",
+      "maxStack": 99
+    },
+    {
+      "id": "curtain_cream",
+      "displayName": "Шторы · кремовые",
+      "tile": 119,
+      "placeBlock": "curtain_cream",
+      "maxStack": 99
+    },
+    {
+      "id": "birch_log",
+      "displayName": "Берёза",
+      "tile": 128,
+      "placeBlock": "birch_log"
+    },
+    {
+      "id": "birch_leaves",
+      "displayName": "Берёзовая листва",
+      "tile": 130,
+      "placeBlock": "birch_leaves"
+    },
+    {
+      "id": "birch_planks",
+      "displayName": "Берёзовые доски",
+      "tile": 131,
+      "placeBlock": "birch_planks"
+    },
+    {
+      "id": "ladder",
+      "displayName": "Лестница",
+      "tile": 132,
+      "placeBlock": "ladder"
+    },
+    {
+      "id": "flower_red",
+      "displayName": "Алый цветок",
+      "tile": 133,
+      "placeBlock": "flower_red"
+    },
+    {
+      "id": "flower_yellow",
+      "displayName": "Жёлтый цветок",
+      "tile": 134,
+      "placeBlock": "flower_yellow"
+    },
+    {
+      "id": "flower_blue",
+      "displayName": "Синий цветок",
+      "tile": 135,
+      "placeBlock": "flower_blue"
+    },
+    {
+      "id": "flower_white",
+      "displayName": "Белый цветок",
+      "tile": 136,
+      "placeBlock": "flower_white"
+    },
+    {
+      "id": "string",
+      "displayName": "Нить",
+      "tile": 137
+    },
+    {
+      "id": "bow",
+      "displayName": "Лук",
+      "tile": 138,
+      "maxStack": 1,
+      "projectileDamage": 6,
+      "heldScale": 1.12,
+      "grip": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "arrow",
+      "displayName": "Стрела",
+      "tile": 139
+    },
+    {
+      "id": "egg",
+      "displayName": "Куриное яйцо",
+      "tile": 140,
+      "placeBlock": "placed_egg"
+    },
+    {
+      "id": "feather",
+      "displayName": "Перо",
+      "tile": 141
+    },
+    {
+      "id": "bone",
+      "displayName": "Кость",
+      "tile": 142
+    },
+    {
+      "id": "bear_hide",
+      "displayName": "Медвежья шкура",
+      "tile": 143
+    },
+    {
+      "id": "lava_bucket",
+      "displayName": "Ведро лавы",
+      "tile": 169,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldScale": 0.65,
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 0
+      }
+    },
+    {
+      "id": "milk_bucket",
+      "displayName": "Ведро молока",
+      "tile": 144,
+      "maxStack": 1
+    },
+    {
+      "id": "raw_chicken",
+      "displayName": "Куриное мясо",
+      "tile": 145,
+      "heal": 2,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "cooked_chicken",
+      "displayName": "Жареная курица",
+      "tile": 146,
+      "heal": 6,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "raw_beef",
+      "displayName": "Говядина",
+      "tile": 147,
+      "heal": 2,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "cooked_beef",
+      "displayName": "Жареная говядина",
+      "tile": 148,
+      "heal": 6,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "raw_bear",
+      "displayName": "Медвежье мясо",
+      "tile": 149,
+      "heal": 2,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "cooked_bear",
+      "displayName": "Жареное медвежье мясо",
+      "tile": 150,
+      "heal": 6,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "wood_helmet",
+      "displayName": "Деревянный шлем",
+      "tile": 151,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorProtection": 0.02,
+      "armorTile": 155,
+      "armorTrimTile": 156
+    },
+    {
+      "id": "wood_chestplate",
+      "displayName": "Деревянный нагрудник",
+      "tile": 152,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorProtection": 0.04,
+      "armorTile": 155,
+      "armorTrimTile": 156
+    },
+    {
+      "id": "wood_leggings",
+      "displayName": "Деревянные поножи",
+      "tile": 153,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorProtection": 0.03,
+      "armorTile": 155,
+      "armorTrimTile": 156
+    },
+    {
+      "id": "wood_boots",
+      "displayName": "Деревянные ботинки",
+      "tile": 154,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorProtection": 0.01,
+      "armorTile": 155,
+      "armorTrimTile": 156
+    },
+    {
+      "id": "deep_stone",
+      "displayName": "Глубинный камень",
+      "tile": 157,
+      "placeBlock": "deep_stone"
+    },
+    {
+      "id": "bear_helmet",
+      "displayName": "Медвежий шлем",
+      "tile": 159,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorStyle": "bear_hide",
+      "armorProtection": 0.08,
+      "armorTile": 163,
+      "armorTrimTile": 164,
+      "armorDetailTile": 165
+    },
+    {
+      "id": "bear_chestplate",
+      "displayName": "Медвежий нагрудник",
+      "tile": 160,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorStyle": "bear_hide",
+      "armorProtection": 0.16,
+      "armorTile": 163,
+      "armorTrimTile": 164,
+      "armorDetailTile": 165
+    },
+    {
+      "id": "bear_leggings",
+      "displayName": "Медвежьи поножи",
+      "tile": 161,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorStyle": "bear_hide",
+      "armorProtection": 0.1,
+      "armorTile": 163,
+      "armorTrimTile": 164,
+      "armorDetailTile": 165
+    },
+    {
+      "id": "bear_boots",
+      "displayName": "Медвежьи ботинки",
+      "tile": 162,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorStyle": "bear_hide",
+      "armorProtection": 0.06,
+      "armorTile": 163,
+      "armorTrimTile": 164,
+      "armorDetailTile": 165
+    },
+    {
+      "id": "bone_spear",
+      "displayName": "Костяное копьё",
+      "tile": 171,
+      "maxStack": 1,
+      "damage": 6,
+      "tool": "spear",
+      "heldScale": 1.27,
+      "grip": {
+        "x": 1.5,
+        "y": 1.4
+      },
+      "heldRotation": {
+        "x": 21,
+        "y": 0,
+        "z": 12
+      }
+    },
+    {
+      "id": "orc_mace",
+      "displayName": "Булава вождя",
+      "tile": 172,
+      "maxStack": 1,
+      "damage": 9,
+      "tool": "mace",
+      "enchantments": [
+        "stun"
+      ],
+      "heldScale": 1.16,
+      "grip": {
+        "x": 1.5,
+        "y": 1.4
+      },
+      "heldRotation": {
+        "x": 21,
+        "y": 0,
+        "z": 12
+      }
+    },
+    {
+      "id": "campfire",
+      "displayName": "Костёр",
+      "tile": 170,
+      "placeBlock": "campfire",
+      "maxStack": 16
+    },
+    {
+      "id": "orc_hide",
+      "displayName": "Ветхая шкура",
+      "tile": 173,
+      "placeBlock": "orc_hide"
+    },
+    {
+      "id": "orc_patch",
+      "displayName": "Латаная шкура",
+      "tile": 174,
+      "placeBlock": "orc_patch"
+    },
+    {
+      "id": "orc_chief_skull",
+      "displayName": "Череп главаря орков",
+      "tile": 175,
+      "maxStack": 16
+    },
+    {
+      "id": "trade_coin",
+      "displayName": "Монета",
+      "tile": 185,
+      "maxStack": 99
+    },
+    {
+      "id": "orc_leather",
+      "displayName": "Кожа орка",
+      "tile": 186
+    },
+    {
+      "id": "orc_helmet",
+      "displayName": "Орочий рогатый шлем",
+      "tile": 187,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorStyle": "orc_leather",
+      "armorProtection": 0.1,
+      "armorTile": 191,
+      "armorTrimTile": 192,
+      "armorDetailTile": 193
+    },
+    {
+      "id": "orc_chestplate",
+      "displayName": "Орочий нагрудник",
+      "tile": 188,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorStyle": "orc_leather",
+      "armorProtection": 0.2,
+      "armorTile": 191,
+      "armorTrimTile": 192,
+      "armorDetailTile": 193
+    },
+    {
+      "id": "orc_leggings",
+      "displayName": "Орочьи поножи",
+      "tile": 189,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorStyle": "orc_leather",
+      "armorProtection": 0.13,
+      "armorTile": 191,
+      "armorTrimTile": 192,
+      "armorDetailTile": 193
+    },
+    {
+      "id": "orc_boots",
+      "displayName": "Орочьи ботинки",
+      "tile": 190,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorStyle": "orc_leather",
+      "armorProtection": 0.07,
+      "armorTile": 191,
+      "armorTrimTile": 192,
+      "armorDetailTile": 193
+    },
+    {
+      "id": "carrot_seed",
+      "displayName": "Семена моркови",
+      "tile": 202,
+      "placeBlock": "carrot_crop_0"
+    },
+    {
+      "id": "carrot",
+      "displayName": "Морковь",
+      "tile": 203,
+      "maxStack": 16,
+      "heal": 4,
+      "eatSeconds": 0.95,
+      "grip": {
+        "x": 2.5,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "jungle_log",
+      "displayName": "Тропическое бревно",
+      "tile": 207,
+      "placeBlock": "jungle_log"
+    },
+    {
+      "id": "jungle_leaves",
+      "displayName": "Тропическая листва",
+      "tile": 209,
+      "placeBlock": "jungle_leaves"
+    },
+    {
+      "id": "jungle_planks",
+      "displayName": "Тропические доски",
+      "tile": 211,
+      "placeBlock": "jungle_planks"
+    },
+    {
+      "id": "jungle_orchid",
+      "displayName": "Дикая орхидея",
+      "tile": 213,
+      "placeBlock": "jungle_orchid"
+    },
+    {
+      "id": "banana",
+      "displayName": "Банан",
+      "tile": 214,
+      "maxStack": 16,
+      "heal": 4,
+      "eatSeconds": 0.95,
+      "grip": {
+        "x": 3.5,
+        "y": 2
+      }
+    },
+    {
+      "id": "wolf_hide",
+      "displayName": "Волчья шкура",
+      "tile": 216
+    },
+    {
+      "id": "wolf_helmet",
+      "displayName": "Волчий шлем",
+      "tile": 217,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorStyle": "wolf_hide",
+      "armorProtection": 0.06,
+      "armorTile": 221,
+      "armorTrimTile": 222,
+      "armorDetailTile": 223
+    },
+    {
+      "id": "wolf_chestplate",
+      "displayName": "Волчий нагрудник",
+      "tile": 218,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorStyle": "wolf_hide",
+      "armorProtection": 0.12,
+      "armorTile": 221,
+      "armorTrimTile": 222,
+      "armorDetailTile": 223
+    },
+    {
+      "id": "wolf_leggings",
+      "displayName": "Волчьи поножи",
+      "tile": 219,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorStyle": "wolf_hide",
+      "armorProtection": 0.08,
+      "armorTile": 221,
+      "armorTrimTile": 222,
+      "armorDetailTile": 223
+    },
+    {
+      "id": "wolf_boots",
+      "displayName": "Волчьи ботинки",
+      "tile": 220,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorStyle": "wolf_hide",
+      "armorProtection": 0.04,
+      "armorTile": 221,
+      "armorTrimTile": 222,
+      "armorDetailTile": 223
+    },
+    {
+      "id": "watering_can",
+      "displayName": "Лейка",
+      "tile": 224,
+      "maxStack": 1,
+      "grip": {
+        "x": 5,
+        "y": 4.5
+      }
+    },
+    {
+      "id": "watering_can_water",
+      "displayName": "Лейка с водой",
+      "tile": 225,
+      "maxStack": 1,
+      "meterCapacity": 8,
+      "meterLabel": "Вода",
+      "grip": {
+        "x": 5,
+        "y": 4.5
+      }
+    },
+    {
+      "id": "tomato_seed",
+      "displayName": "Семена помидора",
+      "tile": 235,
+      "placeBlock": "tomato_crop_0"
+    },
+    {
+      "id": "tomato",
+      "displayName": "Помидор",
+      "tile": 236,
+      "maxStack": 16,
+      "heal": 2,
+      "eatSeconds": 0.85,
+      "grip": {
+        "x": 3.5,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "iron_helmet",
+      "displayName": "Железный шлем",
+      "tile": 237,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorProtection": 0.05,
+      "armorTile": 241,
+      "armorTrimTile": 242
+    },
+    {
+      "id": "iron_chestplate",
+      "displayName": "Железный нагрудник",
+      "tile": 238,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorProtection": 0.1,
+      "armorTile": 241,
+      "armorTrimTile": 242
+    },
+    {
+      "id": "iron_leggings",
+      "displayName": "Железные поножи",
+      "tile": 239,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorProtection": 0.07,
+      "armorTile": 241,
+      "armorTrimTile": 242
+    },
+    {
+      "id": "iron_boots",
+      "displayName": "Железные ботинки",
+      "tile": 240,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorProtection": 0.03,
+      "armorTile": 241,
+      "armorTrimTile": 242
+    },
+    {
+      "id": "glass_red",
+      "displayName": "Красное стекло",
+      "tile": 243,
+      "placeBlock": "glass_red"
+    },
+    {
+      "id": "red_wool",
+      "displayName": "Красный блок шерсти",
+      "tile": 244,
+      "placeBlock": "red_wool"
+    },
+    {
+      "id": "glass_yellow",
+      "displayName": "Жёлтое стекло",
+      "tile": 245,
+      "placeBlock": "glass_yellow"
+    },
+    {
+      "id": "yellow_wool",
+      "displayName": "Жёлтый блок шерсти",
+      "tile": 246,
+      "placeBlock": "yellow_wool"
+    },
+    {
+      "id": "glass_blue",
+      "displayName": "Синее стекло",
+      "tile": 247,
+      "placeBlock": "glass_blue"
+    },
+    {
+      "id": "blue_wool",
+      "displayName": "Синий блок шерсти",
+      "tile": 248,
+      "placeBlock": "blue_wool"
+    },
+    {
+      "id": "glass_white",
+      "displayName": "Белое стекло",
+      "tile": 249,
+      "placeBlock": "glass_white"
+    },
+    {
+      "id": "glass_pink",
+      "displayName": "Розовое стекло",
+      "tile": 250,
+      "placeBlock": "glass_pink"
+    },
+    {
+      "id": "pink_wool",
+      "displayName": "Розовый блок шерсти",
+      "tile": 251,
+      "placeBlock": "pink_wool"
+    },
+    {
+      "id": "strawberry_seed",
+      "displayName": "Семена клубники",
+      "tile": 260,
+      "placeBlock": "strawberry_crop_0"
+    },
+    {
+      "id": "strawberry",
+      "displayName": "Клубника",
+      "tile": 261,
+      "maxStack": 16,
+      "heal": 2,
+      "eatSeconds": 0.85,
+      "grip": {
+        "x": 3.5,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "millet_flour",
+      "displayName": "Пшённая мука",
+      "tile": 262
+    },
+    {
+      "id": "dough",
+      "displayName": "Тесто",
+      "tile": 263
+    },
+    {
+      "id": "strawberry_pie",
+      "displayName": "Клубничный пирог",
+      "tile": 264,
+      "maxStack": 16,
+      "heal": 20,
+      "healToFull": true,
+      "eatSeconds": 1.6,
+      "grip": {
+        "x": 3.5,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "magnet",
+      "displayName": "Магнит",
+      "tile": 265,
+      "maxStack": 1,
+      "talismanHint": "Притягивает предметы в радиусе 8 блоков",
+      "talismanChestChance": 0.6,
+      "talisman": "magnet"
+    },
+    {
+      "id": "grapple_hook",
+      "displayName": "Крюк",
+      "tile": 266,
+      "maxStack": 1,
+      "talismanHint": "ПКМ: бросить крюк и подтянуться к блоку",
+      "talismanChestChance": 0.45,
+      "grappleHook": true
+    },
+    {
+      "id": "cat_claws",
+      "displayName": "Когти-кошки",
+      "tile": 267,
+      "maxStack": 1,
+      "talismanHint": "Замедляют падение при скольжении вдоль стены",
+      "talismanChestChance": 0.5,
+      "talisman": "cat_claws"
+    },
+    {
+      "id": "regeneration_ring",
+      "displayName": "Кольцо регенерации",
+      "tile": 268,
+      "maxStack": 1,
+      "talismanHint": "Восстанавливает 1 сердце каждые 4 секунды",
+      "talismanChestChance": 0.5,
+      "talisman": "regeneration_ring"
+    },
+    {
+      "id": "cloud_bottle",
+      "displayName": "Бутылка с облаком",
+      "tile": 269,
+      "maxStack": 1,
+      "talismanHint": "Даёт дополнительный прыжок в воздухе",
+      "talismanChestChance": 0.4,
+      "talisman": "cloud_bottle"
+    },
+    {
+      "id": "steel_fists",
+      "displayName": "Стальные кулаки",
+      "tile": 270,
+      "maxStack": 1,
+      "talismanHint": "Удваивают наносимый урон",
+      "talismanChestChance": 0.35,
+      "talisman": "steel_fists"
+    },
+    {
+      "id": "steel_plate",
+      "displayName": "Стальная плита",
+      "tile": 271,
+      "maxStack": 1,
+      "talismanHint": "Снижает получаемый урон вдвое",
+      "talismanChestChance": 0.35,
+      "talisman": "steel_plate"
+    },
+    {
+      "id": "wings",
+      "displayName": "Крылья",
+      "tile": 272,
+      "maxStack": 1,
+      "talismanHint": "Удерживайте пробел в воздухе: до 10 секунд полёта",
+      "talismanChestChance": 0.2,
+      "talisman": "wings"
+    },
+    {
+      "id": "fire_ring",
+      "displayName": "Кольцо огня",
+      "tile": 273,
+      "maxStack": 1,
+      "talismanHint": "30% при попадании: поджигает на 5 секунд",
+      "talismanChestChance": 0.35,
+      "talisman": "fire_ring"
+    },
+    {
+      "id": "dragon_scale",
+      "displayName": "Чешуя дракона",
+      "tile": 275
+    },
+    {
+      "id": "dragon_pickaxe",
+      "displayName": "Драконья кирка",
+      "tile": 276,
+      "tool": "pickaxe",
+      "miningPower": 14,
+      "damage": 7,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 45
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "dragon_sword",
+      "displayName": "Драконий меч",
+      "tile": 277,
+      "tool": "sword",
+      "miningPower": 1,
+      "damage": 14,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 32
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "dragon_shovel",
+      "displayName": "Драконья лопата",
+      "tile": 278,
+      "tool": "shovel",
+      "miningPower": 14,
+      "damage": 6,
+      "maxStack": 1,
+      "grip": {
+        "x": 3.5,
+        "y": 5.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": 110,
+        "z": 180
+      },
+      "heldScale": 0.8
+    },
+    {
+      "id": "dragon_axe",
+      "displayName": "Драконий топор",
+      "tile": 279,
+      "tool": "axe",
+      "miningPower": 14,
+      "damage": 12,
+      "maxStack": 1,
+      "grip": {
+        "x": 2.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 0
+      },
+      "heldScale": 1
+    },
+    {
+      "id": "dragon_helmet",
+      "displayName": "Драконий шлем",
+      "tile": 280,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorStyle": "dragon_scales",
+      "armorProtection": 0.14,
+      "armorTile": 284,
+      "armorTrimTile": 285,
+      "armorDetailTile": 286
+    },
+    {
+      "id": "dragon_chestplate",
+      "displayName": "Драконий нагрудник",
+      "tile": 281,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorStyle": "dragon_scales",
+      "armorProtection": 0.28,
+      "armorTile": 284,
+      "armorTrimTile": 285,
+      "armorDetailTile": 286
+    },
+    {
+      "id": "dragon_leggings",
+      "displayName": "Драконьи поножи",
+      "tile": 282,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorStyle": "dragon_scales",
+      "armorProtection": 0.18,
+      "armorTile": 284,
+      "armorTrimTile": 285,
+      "armorDetailTile": 286
+    },
+    {
+      "id": "dragon_boots",
+      "displayName": "Драконьи ботинки",
+      "tile": 283,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorStyle": "dragon_scales",
+      "armorProtection": 0.1,
+      "armorTile": 284,
+      "armorTrimTile": 285,
+      "armorDetailTile": 286
+    },
+    {
+      "id": "dragon_basalt",
+      "displayName": "Тёмный базальт",
+      "tile": 287,
+      "placeBlock": "dragon_basalt"
+    },
+    {
+      "id": "dragon_cracked_stone",
+      "displayName": "Треснувший камень логова",
+      "tile": 288,
+      "placeBlock": "dragon_cracked_stone"
+    },
+    {
+      "id": "dragon_masonry",
+      "displayName": "Древняя кладка",
+      "tile": 289,
+      "placeBlock": "dragon_masonry"
+    },
+    {
+      "id": "dragon_scorched_stone",
+      "displayName": "Обожжённый камень",
+      "tile": 290,
+      "placeBlock": "dragon_scorched_stone"
+    },
+    {
+      "id": "raw_crab",
+      "displayName": "Сырое крабовое мясо",
+      "tile": 291,
+      "heal": 2,
+      "eatSeconds": 1.05
+    },
+    {
+      "id": "cooked_crab",
+      "displayName": "Жареное крабовое мясо",
+      "tile": 292,
+      "heal": 6,
+      "eatSeconds": 1.15
+    },
+    {
+      "id": "crab_shell",
+      "displayName": "Крабовый панцирь",
+      "tile": 293
+    },
+    {
+      "id": "crab_helmet",
+      "displayName": "Крабовый шлем",
+      "tile": 294,
+      "armorSlot": "head",
+      "armorStyle": "crab_shell",
+      "armorProtection": 0.07,
+      "armorTile": 298,
+      "armorTrimTile": 299,
+      "armorDetailTile": 300,
+      "maxStack": 1
+    },
+    {
+      "id": "crab_chestplate",
+      "displayName": "Крабовый нагрудник",
+      "tile": 295,
+      "armorSlot": "chest",
+      "armorStyle": "crab_shell",
+      "armorProtection": 0.14,
+      "armorTile": 298,
+      "armorTrimTile": 299,
+      "armorDetailTile": 300,
+      "maxStack": 1
+    },
+    {
+      "id": "crab_leggings",
+      "displayName": "Крабовые поножи",
+      "tile": 296,
+      "armorSlot": "legs",
+      "armorStyle": "crab_shell",
+      "armorProtection": 0.09,
+      "armorTile": 298,
+      "armorTrimTile": 299,
+      "armorDetailTile": 300,
+      "maxStack": 1
+    },
+    {
+      "id": "crab_boots",
+      "displayName": "Крабовые ботинки",
+      "tile": 297,
+      "armorSlot": "feet",
+      "armorStyle": "crab_shell",
+      "armorProtection": 0.05,
+      "armorTile": 298,
+      "armorTrimTile": 299,
+      "armorDetailTile": 300,
+      "maxStack": 1
+    },
+    {
+      "id": "mammoth_tusk",
+      "displayName": "Бивень мамонта",
+      "tile": 301
+    },
+    {
+      "id": "mammoth_hide",
+      "displayName": "Шкура мамонта",
+      "tile": 302
+    },
+    {
+      "id": "eagle_feather",
+      "displayName": "Перо орла",
+      "tile": 303
+    },
+    {
+      "id": "eagle_claw",
+      "displayName": "Коготь орла",
+      "tile": 304
+    },
+    {
+      "id": "tusk_blade",
+      "displayName": "Клинок из бивней",
+      "tile": 306,
+      "tool": "sword",
+      "damage": 9,
+      "miningPower": 1,
+      "attackSeconds": 0.24,
+      "launchPower": 0,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 32
+      }
+    },
+    {
+      "id": "eagle_dagger",
+      "displayName": "Кинжал орла",
+      "tile": 308,
+      "tool": "sword",
+      "damage": 6,
+      "miningPower": 1,
+      "attackSeconds": 0.22,
+      "launchPower": 8,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 32
+      }
+    },
+    {
+      "id": "mammoth_helmet",
+      "displayName": "Шлем из шкуры мамонта",
+      "tile": 313,
+      "maxStack": 1,
+      "armorSlot": "head",
+      "armorStyle": "mammoth_hide",
+      "armorProtection": 0.04,
+      "armorTile": 309,
+      "armorTrimTile": 310,
+      "armorDetailTile": 311
+    },
+    {
+      "id": "mammoth_chestplate",
+      "displayName": "Нагрудник из шкуры мамонта",
+      "tile": 315,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorStyle": "mammoth_hide",
+      "armorProtection": 0.08,
+      "armorTile": 309,
+      "armorTrimTile": 310,
+      "armorDetailTile": 311
+    },
+    {
+      "id": "mammoth_leggings",
+      "displayName": "Поножи из шкуры мамонта",
+      "tile": 317,
+      "maxStack": 1,
+      "armorSlot": "legs",
+      "armorStyle": "mammoth_hide",
+      "armorProtection": 0.05,
+      "armorTile": 309,
+      "armorTrimTile": 310,
+      "armorDetailTile": 311
+    },
+    {
+      "id": "mammoth_boots",
+      "displayName": "Ботинки из шкуры мамонта",
+      "tile": 319,
+      "maxStack": 1,
+      "armorSlot": "feet",
+      "armorStyle": "mammoth_hide",
+      "armorProtection": 0.03,
+      "armorTile": 309,
+      "armorTrimTile": 310,
+      "armorDetailTile": 311
+    },
+    {
+      "id": "eagle_cloak",
+      "displayName": "Крылатый нагрудник орла",
+      "tile": 320,
+      "maxStack": 1,
+      "armorSlot": "chest",
+      "armorStyle": "eagle_wings",
+      "armorProtection": 0.04,
+      "armorTile": 309,
+      "armorTrimTile": 311,
+      "armorDetailTile": 310
+    },
+    {
+      "id": "fishing_rod",
+      "displayName": "Удочка",
+      "tile": 321,
+      "maxStack": 1,
+      "grip": {
+        "x": 1.5,
+        "y": 1.5
+      },
+      "heldRotation": {
+        "x": 0,
+        "y": -70,
+        "z": 35
+      }
+    },
+    {
+      "id": "fishing_net",
+      "displayName": "Рыбная ловушка",
+      "tile": 322,
+      "placeBlock": "fishing_net"
+    },
+    {
+      "id": "fish_perch",
+      "displayName": "Окунь",
+      "tile": 323,
+      "heal": 2,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_carp",
+      "displayName": "Карп",
+      "tile": 324,
+      "heal": 3,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_pike",
+      "displayName": "Щука",
+      "tile": 325,
+      "heal": 4,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_trout",
+      "displayName": "Форель",
+      "tile": 326,
+      "heal": 5,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_salmon",
+      "displayName": "Лосось",
+      "tile": 327,
+      "heal": 6,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_catfish",
+      "displayName": "Сом",
+      "tile": 328,
+      "heal": 7,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_sardine",
+      "displayName": "Сардина",
+      "tile": 329,
+      "heal": 2,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_mackerel",
+      "displayName": "Скумбрия",
+      "tile": 330,
+      "heal": 4,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_tuna",
+      "displayName": "Тунец",
+      "tile": 331,
+      "heal": 8,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_golden_carp",
+      "displayName": "Золотой карп",
+      "tile": 332,
+      "heal": 10,
+      "eatSeconds": 1.1,
+      "weightedFish": true
+    },
+    {
+      "id": "fish_ember_eel",
+      "displayName": "Угрефеникс",
+      "tile": 333,
+      "heal": 6,
+      "eatSeconds": 1.15,
+      "weightedFish": true,
+      "fireproof": true
+    },
+    {
+      "id": "fish_obsidian_piranha",
+      "displayName": "Обсидиановая пиранья",
+      "tile": 334,
+      "heal": 8,
+      "eatSeconds": 1.15,
+      "weightedFish": true,
+      "fireproof": true
+    },
+    {
+      "id": "fish_magma_angler",
+      "displayName": "Магмовый удильщик",
+      "tile": 335,
+      "heal": 10,
+      "eatSeconds": 1.15,
+      "weightedFish": true,
+      "fireproof": true
+    },
+    {
+      "id": "fish_ash_ray",
+      "displayName": "Пепельный скат",
+      "tile": 336,
+      "heal": 12,
+      "eatSeconds": 1.15,
+      "weightedFish": true,
+      "fireproof": true
+    },
+    {
+      "id": "iron_sword",
+      "displayName": "Железный меч",
+      "tile": 342,
+      "tool": "sword",
+      "miningPower": 1,
+      "damage": 8,
+      "maxStack": 1,
+      "grip": {
+        "y": 1.5,
+        "x": 1.5
+      },
+      "heldRotation": {
+        "y": -70,
+        "z": 32,
+        "x": 0
+      }
+    }
+  ]
+}

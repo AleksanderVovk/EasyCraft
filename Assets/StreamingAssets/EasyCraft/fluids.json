@@ -1,0 +1,24 @@
+{
+  "tickSeconds": 0.2,
+  "updatesPerTick": 128,
+  "changesPerTick": 24,
+  "renewableSources": true,
+  "lavaTickSeconds": 0.65,
+  "lavaUpdatesPerTick": 96,
+  "lavaChangesPerTick": 12,
+  "appearance": {
+    "shallowColor": "#3C99AD",
+    "deepColor": "#174D70",
+    "skyColor": "#A8CFD2",
+    "shallowOpacity": 0.42,
+    "deepOpacity": 0.66
+  },
+  "aquaticPlants": {
+    "enabled": true,
+    "maxPerChunk": 32,
+    "minDepth": 2,
+    "maxDepth": 16,
+    "density": 0.55,
+    "distance": 48
+  }
+}

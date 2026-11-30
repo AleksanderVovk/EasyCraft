@@ -1,0 +1,154 @@
+{
+  "recipes": [
+    {
+      "input": "iron_ore",
+      "count": 1,
+      "result": "iron_ingot",
+      "seconds": 10
+    },
+    {
+      "input": "gold_ore",
+      "count": 1,
+      "result": "gold_ingot",
+      "seconds": 10
+    },
+    {
+      "input": "sand",
+      "count": 1,
+      "result": "glass",
+      "seconds": 10
+    },
+    {
+      "input": "cobblestone",
+      "count": 1,
+      "result": "stone",
+      "seconds": 10
+    },
+    {
+      "input": "oak_log",
+      "count": 1,
+      "result": "charcoal",
+      "seconds": 10
+    },
+    {
+      "input": "pine_log",
+      "count": 1,
+      "result": "charcoal",
+      "seconds": 10
+    },
+    {
+      "input": "birch_log",
+      "result": "charcoal",
+      "count": 1,
+      "seconds": 10
+    },
+    {
+      "input": "raw_chicken",
+      "result": "cooked_chicken",
+      "count": 1,
+      "seconds": 8
+    },
+    {
+      "input": "raw_beef",
+      "result": "cooked_beef",
+      "count": 1,
+      "seconds": 8
+    },
+    {
+      "input": "raw_bear",
+      "result": "cooked_bear",
+      "count": 1,
+      "seconds": 8
+    },
+    {
+      "input": "jungle_log",
+      "result": "charcoal",
+      "count": 1,
+      "seconds": 10
+    },
+    {
+      "input": "raw_crab",
+      "result": "cooked_crab",
+      "count": 1,
+      "seconds": 8
+    }
+  ],
+  "fuels": [
+    {
+      "seconds": 80,
+      "item": "coal"
+    },
+    {
+      "seconds": 80,
+      "item": "charcoal"
+    },
+    {
+      "seconds": 30,
+      "item": "oak_log"
+    },
+    {
+      "seconds": 30,
+      "item": "pine_log"
+    },
+    {
+      "seconds": 15,
+      "item": "oak_planks"
+    },
+    {
+      "seconds": 15,
+      "item": "pine_planks"
+    },
+    {
+      "seconds": 5,
+      "item": "stick"
+    },
+    {
+      "seconds": 10,
+      "item": "wood_pickaxe"
+    },
+    {
+      "seconds": 10,
+      "item": "wood_sword"
+    },
+    {
+      "seconds": 30,
+      "item": "workbench"
+    },
+    {
+      "seconds": 30,
+      "item": "wooden_crate"
+    },
+    {
+      "item": "wood_axe",
+      "seconds": 10
+    },
+    {
+      "item": "wood_shovel",
+      "seconds": 10
+    },
+    {
+      "item": "bed",
+      "seconds": 30
+    },
+    {
+      "item": "door",
+      "seconds": 15
+    },
+    {
+      "item": "birch_log",
+      "seconds": 15
+    },
+    {
+      "item": "birch_planks",
+      "seconds": 15
+    },
+    {
+      "item": "jungle_log",
+      "seconds": 15
+    },
+    {
+      "item": "jungle_planks",
+      "seconds": 15
+    }
+  ]
+}

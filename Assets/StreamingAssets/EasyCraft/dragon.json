@@ -1,0 +1,22 @@
+{
+  "flameDamage": 4,
+  "rockDamage": 8,
+  "tailDamage": 9,
+  "biteDamage": 7,
+  "flameRange": 22,
+  "fireSeconds": 8,
+  "flameWindup": 1.25,
+  "flameSeconds": 3.4,
+  "rockWarningSeconds": 2.1,
+  "rockFallSeconds": 0.65,
+  "attackCooldown": 2.6,
+  "rockMin": 5,
+  "rockMax": 9,
+  "respawnMinSeconds": 300,
+  "respawnMaxSeconds": 600,
+  "breathTurnSpeed": 28,
+  "breathBodyTurnSpeed": 18,
+  "sideBreathTurnSpeed": 18,
+  "spawnEnabled": false,
+  "generateDungeon": false
+}

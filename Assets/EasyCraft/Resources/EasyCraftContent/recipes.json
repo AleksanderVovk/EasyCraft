@@ -1,0 +1,1756 @@
+{
+  "recipes": [
+    {
+      "id": "planks",
+      "result": "oak_planks",
+      "count": 4,
+      "ingredients": [
+        {
+          "item": "oak_log",
+          "count": 1
+        }
+      ],
+      "displayName": "Дубовые доски",
+      "category": "blocks"
+    },
+    {
+      "id": "pine_planks",
+      "result": "pine_planks",
+      "count": 4,
+      "ingredients": [
+        {
+          "item": "pine_log",
+          "count": 1
+        }
+      ],
+      "displayName": "Еловые доски",
+      "category": "blocks"
+    },
+    {
+      "id": "sticks",
+      "result": "stick",
+      "count": 4,
+      "ingredients": [
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 2
+        }
+      ],
+      "displayName": "Палка",
+      "category": "materials"
+    },
+    {
+      "id": "wood_pickaxe",
+      "result": "wood_pickaxe",
+      "count": 1,
+      "ingredients": [
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ],
+      "displayName": "Деревянная кирка",
+      "category": "tools"
+    },
+    {
+      "id": "stone_pickaxe",
+      "result": "stone_pickaxe",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "cobblestone",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ],
+      "displayName": "Каменная кирка",
+      "category": "tools"
+    },
+    {
+      "id": "iron_pickaxe",
+      "result": "iron_pickaxe",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ],
+      "displayName": "Железная кирка",
+      "category": "tools"
+    },
+    {
+      "id": "stone_sword",
+      "result": "stone_sword",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "cobblestone",
+          "count": 2
+        },
+        {
+          "item": "stick",
+          "count": 1
+        },
+        {
+          "item": "iron_ingot",
+          "count": 3
+        },
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 3
+        }
+      ],
+      "displayName": "Каменный меч",
+      "category": "weapons"
+    },
+    {
+      "id": "wooden_crate",
+      "displayName": "Деревянный ящик",
+      "result": "wooden_crate",
+      "count": 1,
+      "ingredients": [
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 8
+        }
+      ],
+      "category": "home"
+    },
+    {
+      "id": "furnace_cobblestone",
+      "displayName": "Каменная печка",
+      "result": "furnace",
+      "count": 1,
+      "ingredients": [
+        {
+          "count": 8,
+          "item": "cobblestone",
+          "alternatives": [
+            "stone"
+          ]
+        }
+      ],
+      "category": "home"
+    },
+    {
+      "id": "wood_axe",
+      "result": "wood_axe",
+      "count": 1,
+      "displayName": "Деревянный топор",
+      "ingredients": [
+        {
+          "count": 3,
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks"
+        },
+        {
+          "count": 2,
+          "item": "stick"
+        }
+      ],
+      "category": "tools"
+    },
+    {
+      "id": "stone_axe",
+      "result": "stone_axe",
+      "count": 1,
+      "displayName": "Каменный топор",
+      "ingredients": [
+        {
+          "count": 3,
+          "item": "cobblestone"
+        },
+        {
+          "count": 2,
+          "item": "stick"
+        }
+      ],
+      "category": "tools"
+    },
+    {
+      "id": "iron_axe",
+      "result": "iron_axe",
+      "count": 1,
+      "displayName": "Железный топор",
+      "ingredients": [
+        {
+          "count": 3,
+          "item": "iron_ingot"
+        },
+        {
+          "count": 2,
+          "item": "stick"
+        }
+      ],
+      "category": "tools"
+    },
+    {
+      "id": "wood_shovel",
+      "result": "wood_shovel",
+      "count": 1,
+      "displayName": "Деревянная лопата",
+      "ingredients": [
+        {
+          "count": 1,
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks"
+        },
+        {
+          "count": 2,
+          "item": "stick"
+        }
+      ],
+      "category": "tools"
+    },
+    {
+      "id": "stone_shovel",
+      "result": "stone_shovel",
+      "count": 1,
+      "displayName": "Каменная лопата",
+      "ingredients": [
+        {
+          "count": 1,
+          "item": "cobblestone"
+        },
+        {
+          "count": 2,
+          "item": "stick"
+        }
+      ],
+      "category": "tools"
+    },
+    {
+      "id": "iron_shovel",
+      "result": "iron_shovel",
+      "count": 1,
+      "displayName": "Железная лопата",
+      "ingredients": [
+        {
+          "count": 1,
+          "item": "iron_ingot"
+        },
+        {
+          "count": 2,
+          "item": "stick"
+        }
+      ],
+      "category": "tools"
+    },
+    {
+      "id": "bed",
+      "displayName": "Кровать путешественника",
+      "result": "bed",
+      "count": 1,
+      "ingredients": [
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 6
+        },
+        {
+          "item": "wild_grass",
+          "count": 3
+        }
+      ],
+      "category": "home"
+    },
+    {
+      "id": "door",
+      "displayName": "Дубовая дверь",
+      "result": "door",
+      "count": 1,
+      "ingredients": [
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 6
+        }
+      ],
+      "category": "home"
+    },
+    {
+      "id": "millet_bread",
+      "displayName": "Хлеб из пшена",
+      "result": "millet_bread",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "millet",
+          "count": 3
+        }
+      ],
+      "category": "food"
+    },
+    {
+      "id": "bucket",
+      "result": "bucket",
+      "displayName": "Железное ведро",
+      "category": "tools",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "wool_bed",
+      "result": "bed",
+      "displayName": "Кровать с шерстью",
+      "category": "home",
+      "count": 1,
+      "ingredients": [
+        {
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "item": "oak_planks",
+          "count": 6
+        },
+        {
+          "item": "wool",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "white_wool",
+      "result": "white_wool",
+      "displayName": "Белый блок шерсти",
+      "category": "blocks",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "stake_fence",
+      "result": "stake_fence",
+      "displayName": "Забор из кольев",
+      "category": "blocks",
+      "count": 2,
+      "ingredients": [
+        {
+          "item": "oak_log",
+          "alternatives": [
+            "pine_log",
+            "birch_log",
+            "jungle_log"
+          ],
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "ruby_pickaxe",
+      "displayName": "Рубиновая кирка",
+      "result": "ruby_pickaxe",
+      "count": 1,
+      "category": "tools",
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "ruby_axe",
+      "displayName": "Рубиновый топор",
+      "result": "ruby_axe",
+      "count": 1,
+      "category": "tools",
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "ruby_shovel",
+      "displayName": "Рубиновая лопата",
+      "result": "ruby_shovel",
+      "count": 1,
+      "category": "tools",
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 1
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "ruby_sword",
+      "displayName": "Рубиновый меч",
+      "result": "ruby_sword",
+      "count": 1,
+      "category": "weapons",
+      "ingredients": [
+        {
+          "item": "ruby",
+          "count": 2
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "wooden_chair",
+      "displayName": "Деревянный стул",
+      "result": "wooden_chair",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks"
+          ],
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "sofa_red",
+      "displayName": "Диван · бордовый",
+      "result": "sofa_red",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks"
+          ],
+          "count": 6
+        },
+        {
+          "item": "wool",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "sofa_teal",
+      "displayName": "Диван · бирюзовый",
+      "result": "sofa_teal",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks"
+          ],
+          "count": 6
+        },
+        {
+          "item": "wool",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "sofa_green",
+      "displayName": "Диван · оливковый",
+      "result": "sofa_green",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks"
+          ],
+          "count": 6
+        },
+        {
+          "item": "wool",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "rug_1_diamond",
+      "displayName": "Коврик 1×1 · ромбы",
+      "result": "rug_1_diamond",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "rug_1_wave",
+      "displayName": "Коврик 1×1 · волны",
+      "result": "rug_1_wave",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "rug_1_sand",
+      "displayName": "Коврик 1×1 · полосы",
+      "result": "rug_1_sand",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "rug_2_diamond",
+      "displayName": "Ковёр 2×2 · ромбы",
+      "result": "rug_2_diamond",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "rug_2_wave",
+      "displayName": "Ковёр 2×2 · волны",
+      "result": "rug_2_wave",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "rug_2_sand",
+      "displayName": "Ковёр 2×2 · полосы",
+      "result": "rug_2_sand",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "rug_4_diamond",
+      "displayName": "Ковёр 4×4 · ромбы",
+      "result": "rug_4_diamond",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "id": "rug_4_wave",
+      "displayName": "Ковёр 4×4 · волны",
+      "result": "rug_4_wave",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "id": "rug_4_sand",
+      "displayName": "Ковёр 4×4 · полосы",
+      "result": "rug_4_sand",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "id": "rug_6_diamond",
+      "displayName": "Ковёр 6×6 · ромбы",
+      "result": "rug_6_diamond",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "rug_6_wave",
+      "displayName": "Ковёр 6×6 · волны",
+      "result": "rug_6_wave",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "rug_6_sand",
+      "displayName": "Ковёр 6×6 · полосы",
+      "result": "rug_6_sand",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "gold_pickaxe",
+      "displayName": "Золотая кирка",
+      "result": "gold_pickaxe",
+      "category": "tools",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "gold_ingot",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "gold_axe",
+      "displayName": "Золотой топор",
+      "result": "gold_axe",
+      "category": "tools",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "gold_ingot",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "gold_shovel",
+      "displayName": "Золотая лопата",
+      "result": "gold_shovel",
+      "category": "tools",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "gold_ingot",
+          "count": 1
+        },
+        {
+          "item": "stick",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "gold_sword",
+      "displayName": "Золотой меч",
+      "result": "gold_sword",
+      "category": "weapons",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "gold_ingot",
+          "count": 2
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gold_throne",
+      "displayName": "Золотой трон",
+      "result": "gold_throne",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "gold_ingot",
+          "count": 8
+        },
+        {
+          "item": "wool",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "wooden_window",
+      "displayName": "Оконная рама",
+      "result": "wooden_window",
+      "category": "decor",
+      "count": 2,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks"
+          ],
+          "count": 2
+        },
+        {
+          "item": "stick",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "curtain_red",
+      "displayName": "Шторы · бордовые",
+      "result": "curtain_red",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "curtain_teal",
+      "displayName": "Шторы · бирюзовые",
+      "result": "curtain_teal",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "curtain_green",
+      "displayName": "Шторы · оливковые",
+      "result": "curtain_green",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "curtain_purple",
+      "displayName": "Шторы · лиловые",
+      "result": "curtain_purple",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "curtain_blue",
+      "displayName": "Шторы · синие",
+      "result": "curtain_blue",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "curtain_cream",
+      "displayName": "Шторы · кремовые",
+      "result": "curtain_cream",
+      "category": "decor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "birch_planks",
+      "result": "birch_planks",
+      "category": "blocks",
+      "count": 4,
+      "ingredients": [
+        {
+          "item": "birch_log",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "ladder",
+      "result": "ladder",
+      "category": "blocks",
+      "count": 3,
+      "ingredients": [
+        {
+          "item": "stick",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "string",
+      "result": "string",
+      "category": "materials",
+      "count": 3,
+      "ingredients": [
+        {
+          "item": "wool",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "bow",
+      "result": "bow",
+      "category": "weapons",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "string",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "arrow",
+      "result": "arrow",
+      "category": "weapons",
+      "count": 4,
+      "ingredients": [
+        {
+          "item": "stone",
+          "count": 1
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "wood_helmet",
+      "result": "wood_helmet",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "wood_chestplate",
+      "result": "wood_chestplate",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "wood_leggings",
+      "result": "wood_leggings",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "wood_boots",
+      "result": "wood_boots",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "oak_planks",
+          "alternatives": [
+            "pine_planks",
+            "birch_planks",
+            "jungle_planks"
+          ],
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "bear_helmet",
+      "result": "bear_helmet",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "bear_hide",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "bear_chestplate",
+      "result": "bear_chestplate",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "bear_hide",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "bear_leggings",
+      "result": "bear_leggings",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "bear_hide",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "bear_boots",
+      "result": "bear_boots",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "bear_hide",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "bone_spear",
+      "result": "bone_spear",
+      "category": "weapons",
+      "ingredients": [
+        {
+          "item": "bone",
+          "count": 4
+        },
+        {
+          "item": "iron_ingot",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "campfire",
+      "result": "campfire",
+      "category": "decor",
+      "ingredients": [
+        {
+          "item": "coal",
+          "count": 1
+        },
+        {
+          "item": "oak_log",
+          "count": 4,
+          "alternatives": [
+            "birch_log",
+            "pine_log",
+            "jungle_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orc_mace",
+      "result": "orc_mace",
+      "category": "weapons",
+      "ingredients": [
+        {
+          "item": "bone",
+          "count": 4
+        },
+        {
+          "item": "orc_chief_skull",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "orc_helmet",
+      "result": "orc_helmet",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "orc_leather",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "orc_chestplate",
+      "result": "orc_chestplate",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "orc_leather",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "orc_leggings",
+      "result": "orc_leggings",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "orc_leather",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "orc_boots",
+      "result": "orc_boots",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "orc_leather",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "jungle_planks",
+      "result": "jungle_planks",
+      "count": 4,
+      "category": "blocks",
+      "ingredients": [
+        {
+          "item": "jungle_log",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "wolf_helmet",
+      "result": "wolf_helmet",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wolf_hide",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "wolf_chestplate",
+      "result": "wolf_chestplate",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wolf_hide",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "wolf_leggings",
+      "result": "wolf_leggings",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wolf_hide",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "wolf_boots",
+      "result": "wolf_boots",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "wolf_hide",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "watering_can",
+      "result": "watering_can",
+      "count": 1,
+      "category": "tools",
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "iron_helmet",
+      "result": "iron_helmet",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "iron_chestplate",
+      "result": "iron_chestplate",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "iron_leggings",
+      "result": "iron_leggings",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "iron_boots",
+      "result": "iron_boots",
+      "category": "armor",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "glass_red",
+      "result": "glass_red",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "glass",
+          "count": 1
+        },
+        {
+          "item": "flower_red",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dye_red_wool",
+      "result": "red_wool",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "white_wool",
+          "alternatives": [
+            "yellow_wool",
+            "blue_wool",
+            "pink_wool"
+          ],
+          "count": 1
+        },
+        {
+          "item": "flower_red",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "glass_yellow",
+      "result": "glass_yellow",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "glass",
+          "count": 1
+        },
+        {
+          "item": "flower_yellow",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dye_yellow_wool",
+      "result": "yellow_wool",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "white_wool",
+          "alternatives": [
+            "red_wool",
+            "blue_wool",
+            "pink_wool"
+          ],
+          "count": 1
+        },
+        {
+          "item": "flower_yellow",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "glass_blue",
+      "result": "glass_blue",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "glass",
+          "count": 1
+        },
+        {
+          "item": "flower_blue",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dye_blue_wool",
+      "result": "blue_wool",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "white_wool",
+          "alternatives": [
+            "red_wool",
+            "yellow_wool",
+            "pink_wool"
+          ],
+          "count": 1
+        },
+        {
+          "item": "flower_blue",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "glass_white",
+      "result": "glass_white",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "glass",
+          "count": 1
+        },
+        {
+          "item": "flower_white",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dye_white_wool",
+      "result": "white_wool",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "red_wool",
+          "alternatives": [
+            "yellow_wool",
+            "blue_wool",
+            "pink_wool"
+          ],
+          "count": 1
+        },
+        {
+          "item": "flower_white",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "glass_pink",
+      "result": "glass_pink",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "glass",
+          "count": 1
+        },
+        {
+          "item": "jungle_orchid",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dye_pink_wool",
+      "result": "pink_wool",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "white_wool",
+          "alternatives": [
+            "red_wool",
+            "yellow_wool",
+            "blue_wool"
+          ],
+          "count": 1
+        },
+        {
+          "item": "jungle_orchid",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "millet_flour",
+      "result": "millet_flour",
+      "category": "materials",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "millet",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "dough",
+      "result": "dough",
+      "category": "materials",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "millet_flour",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "strawberry_pie",
+      "result": "strawberry_pie",
+      "category": "food",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "strawberry",
+          "count": 6
+        },
+        {
+          "item": "dough",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "dragon_helmet",
+      "result": "dragon_helmet",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "dragon_scale",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "dragon_chestplate",
+      "result": "dragon_chestplate",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "dragon_scale",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "dragon_leggings",
+      "result": "dragon_leggings",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "dragon_scale",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "dragon_boots",
+      "result": "dragon_boots",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "dragon_scale",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "crab_helmet",
+      "result": "crab_helmet",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "crab_shell",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "crab_chestplate",
+      "result": "crab_chestplate",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "crab_shell",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "crab_leggings",
+      "result": "crab_leggings",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "crab_shell",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "crab_boots",
+      "result": "crab_boots",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "crab_shell",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "mammoth_helmet",
+      "result": "mammoth_helmet",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "mammoth_hide",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "mammoth_chestplate",
+      "result": "mammoth_chestplate",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "mammoth_hide",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "mammoth_leggings",
+      "result": "mammoth_leggings",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "mammoth_hide",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "mammoth_boots",
+      "result": "mammoth_boots",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "mammoth_hide",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "tusk_blade",
+      "result": "tusk_blade",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "bone",
+          "count": 4
+        },
+        {
+          "item": "mammoth_tusk",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "eagle_dagger",
+      "result": "eagle_dagger",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "eagle_claw",
+          "count": 3
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "eagle_cloak",
+      "result": "eagle_cloak",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "eagle_feather",
+          "count": 12
+        },
+        {
+          "item": "string",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "result": "fishing_rod",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "stick",
+          "count": 3
+        },
+        {
+          "item": "string",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "fishing_net",
+      "result": "fishing_net",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "stick",
+          "count": 4
+        },
+        {
+          "item": "string",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "iron_sword",
+      "result": "iron_sword",
+      "count": 1,
+      "ingredients": [
+        {
+          "item": "iron_ingot",
+          "count": 2
+        },
+        {
+          "item": "stick",
+          "count": 1
+        }
+      ],
+      "displayName": "Железный меч",
+      "category": "tools"
+    }
+  ]
+}

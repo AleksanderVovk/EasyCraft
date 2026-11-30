@@ -1,0 +1,852 @@
+{
+  "mobs": [
+    {
+      "id": "pig",
+      "displayName": "Свинка",
+      "model": "pig",
+      "bodyColor": "#E3A0A1",
+      "detailColor": "#B76476",
+      "behavior": "passive",
+      "health": 10,
+      "damage": 0,
+      "speed": 1.5,
+      "width": 0.8,
+      "height": 1.12,
+      "tile": 33,
+      "dropItem": "raw_pork",
+      "dropCount": 2
+    },
+    {
+      "id": "sheep",
+      "displayName": "Овечка",
+      "model": "sheep",
+      "bodyColor": "#E5DFCC",
+      "detailColor": "#6B554C",
+      "behavior": "passive",
+      "health": 10,
+      "damage": 0,
+      "speed": 1.35,
+      "width": 0.86,
+      "height": 1.36,
+      "tile": 22,
+      "dropItem": "wool",
+      "dropCount": 1
+    },
+    {
+      "id": "zombie",
+      "displayName": "Зомби",
+      "model": "zombie",
+      "bodyColor": "#839B70",
+      "detailColor": "#526449",
+      "behavior": "hostile",
+      "health": 18,
+      "damage": 3,
+      "speed": 2.35,
+      "detectionRange": 16,
+      "attackRange": 1.45,
+      "attackCooldown": 1.35,
+      "width": 0.63,
+      "height": 1.85,
+      "tile": 34
+    },
+    {
+      "id": "crow",
+      "model": "crow",
+      "displayName": "Ворона",
+      "behavior": "passive",
+      "bodyColor": "#2A2D36",
+      "detailColor": "#495366",
+      "width": 0.39,
+      "height": 0.66,
+      "health": 6,
+      "flightSpeed": 6.8,
+      "tile": 33,
+      "loot": [
+        {
+          "item": "egg",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "raw_chicken",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "feather",
+          "count": 2,
+          "chance": 1
+        }
+      ],
+      "ambientCue": "crow_caw",
+      "hurtCue": "crow_hurt"
+    },
+    {
+      "id": "seagull",
+      "model": "seagull",
+      "displayName": "Чайка",
+      "behavior": "passive",
+      "bodyColor": "#FAF7EB",
+      "detailColor": "#98A5B3",
+      "width": 0.39,
+      "height": 0.62,
+      "health": 6,
+      "flightSpeed": 7.6,
+      "tile": 33,
+      "loot": [
+        {
+          "item": "egg",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "raw_chicken",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "feather",
+          "count": 2,
+          "chance": 1
+        }
+      ],
+      "ambientCue": "seagull",
+      "hurtCue": "seagull_hurt"
+    },
+    {
+      "id": "chicken",
+      "model": "chicken",
+      "displayName": "Курица",
+      "behavior": "passive",
+      "bodyColor": "#EEE4CF",
+      "detailColor": "#C74343",
+      "width": 0.55,
+      "height": 0.84,
+      "health": 6,
+      "speed": 1.65,
+      "tile": 33,
+      "loot": [
+        {
+          "item": "egg",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "raw_chicken",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "feather",
+          "count": 2,
+          "chance": 1
+        }
+      ],
+      "ambientCue": "chicken"
+    },
+    {
+      "id": "skeleton",
+      "model": "skeleton",
+      "displayName": "Скелет",
+      "behavior": "hostile",
+      "bodyColor": "#D6CBB0",
+      "detailColor": "#756657",
+      "width": 0.57,
+      "height": 1.85,
+      "health": 16,
+      "speed": 2.05,
+      "tile": 34,
+      "loot": [
+        {
+          "item": "bone",
+          "count": 2,
+          "chance": 1
+        },
+        {
+          "item": "arrow",
+          "count": 2,
+          "chance": 1
+        },
+        {
+          "item": "bow",
+          "count": 1,
+          "chance": 0.08
+        }
+      ],
+      "ranged": true,
+      "damage": 3,
+      "attackRange": 12,
+      "detectionRange": 18,
+      "attackCooldown": 2.5,
+      "stepCue": "bones",
+      "hurtCue": "bones"
+    },
+    {
+      "id": "cow",
+      "model": "cow",
+      "displayName": "Корова",
+      "behavior": "passive",
+      "bodyColor": "#785247",
+      "detailColor": "#E9DCC4",
+      "width": 0.93,
+      "height": 1.5,
+      "health": 14,
+      "speed": 1.25,
+      "tile": 22,
+      "loot": [
+        {
+          "item": "raw_beef",
+          "count": 2,
+          "chance": 1
+        }
+      ],
+      "milkable": true,
+      "ambientCue": "cow"
+    },
+    {
+      "id": "bear",
+      "model": "bear",
+      "displayName": "Медведь",
+      "behavior": "defensive",
+      "bodyColor": "#77503E",
+      "detailColor": "#AF7C54",
+      "width": 1.12,
+      "height": 1.55,
+      "health": 30,
+      "speed": 2.2,
+      "tile": 33,
+      "loot": [
+        {
+          "item": "bear_hide",
+          "count": 1,
+          "chance": 1
+        },
+        {
+          "item": "raw_bear",
+          "count": 2,
+          "chance": 1
+        }
+      ],
+      "damage": 7,
+      "attackRange": 1.9,
+      "detectionRange": 18,
+      "attackCooldown": 1.45,
+      "hurtCue": "bear",
+      "attackCue": "bear"
+    },
+    {
+      "id": "horse",
+      "model": "horse",
+      "displayName": "Гнедая лошадь",
+      "behavior": "passive",
+      "bodyColor": "#9D5736",
+      "detailColor": "#382728",
+      "width": 1.04,
+      "height": 1.96,
+      "health": 24,
+      "speed": 1.8,
+      "tile": 22,
+      "rideSpeed": 9.3,
+      "rideJumpHeight": 1.35,
+      "stepCue": "step_wood",
+      "variants": [
+        "horse_black",
+        "horse_gray",
+        "horse_pinto"
+      ]
+    },
+    {
+      "id": "horse_black",
+      "model": "horse",
+      "displayName": "Вороная лошадь",
+      "behavior": "passive",
+      "bodyColor": "#3F3947",
+      "detailColor": "#24232D",
+      "width": 1.04,
+      "height": 1.96,
+      "health": 24,
+      "speed": 1.8,
+      "tile": 22,
+      "rideSpeed": 10.9,
+      "rideJumpHeight": 1.45,
+      "stepCue": "step_wood"
+    },
+    {
+      "id": "horse_gray",
+      "model": "horse",
+      "displayName": "Серая лошадь",
+      "behavior": "passive",
+      "bodyColor": "#BCBAB8",
+      "detailColor": "#6B6574",
+      "width": 1.04,
+      "height": 1.96,
+      "health": 24,
+      "speed": 1.8,
+      "tile": 22,
+      "rideSpeed": 8.7,
+      "rideJumpHeight": 1.65,
+      "stepCue": "step_wood"
+    },
+    {
+      "id": "horse_pinto",
+      "model": "horse",
+      "displayName": "Пегая лошадь",
+      "behavior": "passive",
+      "bodyColor": "#B07855",
+      "detailColor": "#553A37",
+      "width": 1.04,
+      "height": 1.96,
+      "health": 24,
+      "speed": 1.8,
+      "tile": 22,
+      "rideSpeed": 10.0,
+      "rideJumpHeight": 1.25,
+      "stepCue": "step_wood"
+    },
+    {
+      "id": "orc_guard",
+      "model": "orc",
+      "displayName": "Орк-копейщик",
+      "behavior": "hostile",
+      "bodyColor": "#52663C",
+      "detailColor": "#3D3031",
+      "width": 0.8,
+      "height": 2.04,
+      "health": 26,
+      "speed": 3.35,
+      "tile": 171,
+      "damage": 4,
+      "attackRange": 2.35,
+      "detectionRange": 19,
+      "attackCooldown": 1.25,
+      "repathSeconds": 0.25,
+      "ambientCue": "orc_grunt",
+      "hurtCue": "orc_hurt",
+      "attackCue": "orc_grunt",
+      "loot": [
+        {
+          "item": "bone",
+          "count": 2
+        },
+        {
+          "item": "bone_spear",
+          "chance": 0.2
+        },
+        {
+          "item": "orc_leather",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "orc_chief",
+      "model": "orc_chief",
+      "displayName": "Орк-вождь",
+      "behavior": "hostile",
+      "bodyColor": "#465435",
+      "detailColor": "#632F35",
+      "width": 0.94,
+      "height": 2.63,
+      "health": 94,
+      "speed": 2.3,
+      "tile": 172,
+      "damage": 8,
+      "attackRange": 2.3,
+      "detectionRange": 20,
+      "attackCooldown": 1.85,
+      "ambientCue": "orc_chief",
+      "hurtCue": "orc_hurt",
+      "attackCue": "orc_grunt",
+      "slamDamage": 12,
+      "slamRadius": 3.6,
+      "slamCooldown": 9,
+      "slamJumpHeight": 1.35,
+      "loot": [
+        {
+          "item": "iron_ingot",
+          "count": 3
+        },
+        {
+          "item": "orc_chief_skull",
+          "count": 1,
+          "chance": 0.1
+        },
+        {
+          "item": "orc_leather",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "orc_archer",
+      "model": "orc_archer",
+      "displayName": "Орк-лучник",
+      "behavior": "hostile",
+      "bodyColor": "#5D7147",
+      "detailColor": "#4D583D",
+      "width": 0.76,
+      "height": 2.04,
+      "health": 22,
+      "speed": 2.75,
+      "tile": 138,
+      "ranged": true,
+      "damage": 4,
+      "attackRange": 14,
+      "detectionRange": 21,
+      "attackCooldown": 2.65,
+      "repathSeconds": 0.35,
+      "ambientCue": "orc_grunt",
+      "hurtCue": "orc_hurt",
+      "loot": [
+        {
+          "item": "arrow",
+          "count": 3
+        },
+        {
+          "item": "bone",
+          "count": 1
+        },
+        {
+          "item": "orc_leather",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "wandering_merchant",
+      "model": "merchant",
+      "displayName": "Странствующий торговец",
+      "behavior": "passive",
+      "bodyColor": "#B77E58",
+      "detailColor": "#407C72",
+      "width": 0.62,
+      "height": 1.96,
+      "health": 28,
+      "speed": 4.15,
+      "tile": 185,
+      "damage": 4,
+      "detectionRange": 11,
+      "attackRange": 2.05,
+      "attackCooldown": 0.9,
+      "attackCue": "swing"
+    },
+    {
+      "id": "crocodile",
+      "displayName": "Крокодил",
+      "model": "crocodile",
+      "behavior": "hostile",
+      "bodyColor": "#5A743E",
+      "detailColor": "#374E31",
+      "width": 0.68,
+      "height": 0.72,
+      "health": 28,
+      "damage": 6,
+      "speed": 5.5,
+      "tile": 204,
+      "detectionRange": 13,
+      "attackRange": 1.18,
+      "attackCooldown": 2.05,
+      "lungeRange": 3.35,
+      "lungeSpeed": 11.3,
+      "waterSpawnChance": 0.34,
+      "attackCue": "swing"
+    },
+    {
+      "id": "wolf",
+      "model": "wolf",
+      "displayName": "Волк",
+      "behavior": "hostile",
+      "bodyColor": "#68717B",
+      "detailColor": "#B2B7B6",
+      "width": 0.6,
+      "height": 1.04,
+      "health": 12,
+      "speed": 3.3,
+      "tile": 215,
+      "damage": 0.5,
+      "attackRange": 1.56,
+      "detectionRange": 13,
+      "attackCooldown": 2.15,
+      "repathSeconds": 0.38,
+      "howlInterval": 24,
+      "hurtCue": "wolf_woof",
+      "attackCue": "wolf_growl",
+      "loot": [
+        {
+          "item": "wolf_hide",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "id": "three_headed_dragon",
+      "model": "dragon",
+      "displayName": "Трёхглавый дракон",
+      "behavior": "hostile",
+      "bodyColor": "#482B50",
+      "detailColor": "#BE9056",
+      "width": 4.2,
+      "height": 4.8,
+      "health": 280,
+      "speed": 1.15,
+      "damage": 7,
+      "detectionRange": 48,
+      "attackRange": 7,
+      "attackCooldown": 2.6,
+      "tile": 275,
+      "hurtCue": "dragon_roar",
+      "loot": [
+        {
+          "item": "dragon_scale",
+          "count": 4,
+          "maxCount": 9,
+          "chance": 1
+        },
+        {
+          "item": "dragon_pickaxe",
+          "count": 1,
+          "chance": 0.4
+        },
+        {
+          "item": "dragon_sword",
+          "count": 1,
+          "chance": 0.4
+        },
+        {
+          "item": "dragon_shovel",
+          "count": 1,
+          "chance": 0.4
+        },
+        {
+          "item": "dragon_axe",
+          "count": 1,
+          "chance": 0.4
+        }
+      ]
+    },
+    {
+      "id": "crab",
+      "model": "crab",
+      "displayName": "Краб",
+      "behavior": "passive",
+      "bodyColor": "#ED101D",
+      "detailColor": "#FF2630",
+      "width": 0.45,
+      "height": 0.62,
+      "health": 6,
+      "speed": 1.15,
+      "damage": 0,
+      "detectionRange": 12,
+      "attackRange": 1,
+      "attackCooldown": 1.25,
+      "tile": 293,
+      "loot": [
+        {
+          "item": "raw_crab",
+          "count": 1,
+          "maxCount": 2,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "crab_king",
+      "model": "crab_king",
+      "displayName": "Краб-король",
+      "behavior": "defensive",
+      "bodyColor": "#CF0718",
+      "detailColor": "#F51A25",
+      "width": 1.25,
+      "height": 1.6,
+      "health": 60,
+      "speed": 1.65,
+      "damage": 4,
+      "detectionRange": 12,
+      "attackRange": 2.3,
+      "attackCooldown": 1.25,
+      "tile": 293,
+      "loot": [
+        {
+          "item": "raw_crab",
+          "count": 2,
+          "maxCount": 4,
+          "chance": 1
+        },
+        {
+          "item": "crab_shell",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "boar",
+      "model": "boar",
+      "displayName": "Дикий кабан",
+      "behavior": "defensive",
+      "health": 18,
+      "speed": 2.6,
+      "width": 0.85,
+      "height": 1.15,
+      "bodyColor": "#695040",
+      "detailColor": "#3E3028",
+      "tile": 142,
+      "damage": 3,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "raw_pork",
+          "count": 3,
+          "maxCount": 5,
+          "chance": 1
+        }
+      ],
+      "ambientCue": "boar_call",
+      "hurtCue": "boar_hurt",
+      "attackCue": "boar_attack"
+    },
+    {
+      "id": "mammoth",
+      "model": "mammoth",
+      "displayName": "Мамонт",
+      "behavior": "defensive",
+      "health": 70,
+      "speed": 1.5,
+      "width": 2.25,
+      "height": 3.5,
+      "bodyColor": "#72513C",
+      "detailColor": "#4F3C30",
+      "tile": 142,
+      "damage": 6,
+      "detectionRange": 14,
+      "attackRange": 3.5,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "mammoth_tusk",
+          "count": 1,
+          "chance": 0.15
+        },
+        {
+          "item": "mammoth_hide",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 1
+        }
+      ],
+      "ambientCue": "mammoth_call",
+      "hurtCue": "mammoth_hurt",
+      "attackCue": "mammoth_attack",
+      "stepCue": "step_stone"
+    },
+    {
+      "id": "lion",
+      "model": "lion",
+      "displayName": "Лев",
+      "behavior": "hostile",
+      "health": 32,
+      "speed": 3.4,
+      "width": 0.9,
+      "height": 1.7,
+      "bodyColor": "#B98B43",
+      "detailColor": "#754A2D",
+      "tile": 142,
+      "damage": 4,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [],
+      "ambientCue": "lion_call",
+      "hurtCue": "lion_hurt",
+      "attackCue": "lion_attack"
+    },
+    {
+      "id": "eagle",
+      "model": "eagle",
+      "displayName": "Орёл",
+      "behavior": "passive",
+      "health": 12,
+      "speed": 2,
+      "width": 0.65,
+      "height": 1,
+      "bodyColor": "#765B3C",
+      "detailColor": "#AB8C59",
+      "tile": 142,
+      "damage": 0,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "eagle_feather",
+          "count": 1,
+          "maxCount": 3,
+          "chance": 1
+        },
+        {
+          "item": "eagle_claw",
+          "count": 1,
+          "maxCount": 2,
+          "chance": 1
+        }
+      ],
+      "flightSpeed": 7.5,
+      "ambientCue": "eagle_call",
+      "hurtCue": "eagle_hurt",
+      "attackCue": "eagle_attack"
+    },
+    {
+      "id": "cave_gnome",
+      "model": "cave_gnome",
+      "displayName": "Пещерный гном",
+      "behavior": "defensive",
+      "health": 24,
+      "speed": 2.1,
+      "width": 0.65,
+      "height": 1.55,
+      "bodyColor": "#896948",
+      "detailColor": "#A58560",
+      "tile": 142,
+      "damage": 3,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "ruby",
+          "count": 1,
+          "chance": 1
+        }
+      ],
+      "weapon": "iron_pickaxe",
+      "ambientCue": "gnome_call",
+      "hurtCue": "gnome_hurt",
+      "attackCue": "gnome_attack"
+    },
+    {
+      "id": "skeleton_miner",
+      "model": "skeleton_miner",
+      "displayName": "Скелет-шахтёр",
+      "behavior": "hostile",
+      "health": 22,
+      "speed": 2.2,
+      "width": 0.65,
+      "height": 1.95,
+      "bodyColor": "#D0C5A8",
+      "detailColor": "#7C7464",
+      "tile": 142,
+      "damage": 3,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "iron_ingot",
+          "count": 2,
+          "maxCount": 3,
+          "chance": 1
+        },
+        {
+          "item": "bone",
+          "count": 2,
+          "maxCount": 4,
+          "chance": 1
+        }
+      ],
+      "weapon": "iron_pickaxe",
+      "ambientCue": "bones_call",
+      "hurtCue": "bones_hurt",
+      "stepCue": "bones_step",
+      "variants": [
+        "skeleton_miner_stone",
+        "skeleton_miner_wood"
+      ],
+      "attackCue": "bones_attack"
+    },
+    {
+      "id": "skeleton_miner_stone",
+      "model": "skeleton_miner",
+      "displayName": "Скелет-шахтёр",
+      "behavior": "hostile",
+      "health": 22,
+      "speed": 2.2,
+      "width": 0.65,
+      "height": 1.95,
+      "bodyColor": "#D0C5A8",
+      "detailColor": "#7C7464",
+      "tile": 142,
+      "damage": 3,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "iron_ingot",
+          "count": 2,
+          "maxCount": 3,
+          "chance": 1
+        },
+        {
+          "item": "bone",
+          "count": 2,
+          "maxCount": 4,
+          "chance": 1
+        }
+      ],
+      "weapon": "stone_pickaxe",
+      "ambientCue": "bones_call",
+      "hurtCue": "bones_hurt",
+      "stepCue": "bones_step",
+      "variants": [],
+      "attackCue": "bones_attack"
+    },
+    {
+      "id": "skeleton_miner_wood",
+      "model": "skeleton_miner",
+      "displayName": "Скелет-шахтёр",
+      "behavior": "hostile",
+      "health": 22,
+      "speed": 2.2,
+      "width": 0.65,
+      "height": 1.95,
+      "bodyColor": "#D0C5A8",
+      "detailColor": "#7C7464",
+      "tile": 142,
+      "damage": 3,
+      "detectionRange": 14,
+      "attackRange": 2,
+      "attackCooldown": 1,
+      "loot": [
+        {
+          "item": "iron_ingot",
+          "count": 2,
+          "maxCount": 3,
+          "chance": 1
+        },
+        {
+          "item": "bone",
+          "count": 2,
+          "maxCount": 4,
+          "chance": 1
+        }
+      ],
+      "weapon": "wood_pickaxe",
+      "ambientCue": "bones_call",
+      "hurtCue": "bones_hurt",
+      "stepCue": "bones_step",
+      "variants": [],
+      "attackCue": "bones_attack"
+    }
+  ]
+}

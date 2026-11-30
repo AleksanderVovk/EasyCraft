@@ -1,0 +1,109 @@
+{
+  "phases": [
+    {
+      "start": 0,
+      "name": "Лесной остров",
+      "blocks": [
+        "grass",
+        "dirt",
+        "oak_log",
+        "oak_log",
+        "oak_leaves"
+      ],
+      "mobs": [
+        "pig",
+        "chicken"
+      ]
+    },
+    {
+      "start": 100,
+      "name": "Поля",
+      "blocks": [
+        "grass",
+        "dirt",
+        "birch_log",
+        "oak_log",
+        "sand",
+        "stone"
+      ],
+      "mobs": [
+        "sheep",
+        "boar"
+      ]
+    },
+    {
+      "start": 250,
+      "name": "Каменные глубины",
+      "blocks": [
+        "stone",
+        "cobblestone",
+        "coal_ore",
+        "iron_ore",
+        "stone"
+      ],
+      "mobs": [
+        "skeleton_miner",
+        "cave_gnome"
+      ]
+    },
+    {
+      "start": 500,
+      "name": "Холодные земли",
+      "blocks": [
+        "stone",
+        "pine_log",
+        "snow",
+        "iron_ore",
+        "coal_ore"
+      ],
+      "mobs": [
+        "wolf"
+      ]
+    },
+    {
+      "start": 750,
+      "name": "Пустынные пески",
+      "blocks": [
+        "sand",
+        "sand",
+        "stone",
+        "gold_ore",
+        "oak_log"
+      ],
+      "mobs": [
+        "skeleton"
+      ]
+    },
+    {
+      "start": 1000,
+      "name": "Тропики",
+      "blocks": [
+        "jungle_log",
+        "dirt",
+        "jungle_leaves",
+        "grass",
+        "stone"
+      ],
+      "mobs": [
+        "lion",
+        "mammoth"
+      ]
+    },
+    {
+      "start": 1300,
+      "name": "Редкие богатства",
+      "blocks": [
+        "stone",
+        "deep_stone",
+        "iron_ore",
+        "gold_ore",
+        "ruby_ore",
+        "coal_ore",
+        "oak_log"
+      ],
+      "mobs": [
+        "orc_guard"
+      ]
+    }
+  ]
+}

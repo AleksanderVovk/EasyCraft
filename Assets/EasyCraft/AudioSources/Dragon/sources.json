@@ -1,0 +1,32 @@
+[
+  {
+    "file": "breath_source.mp3",
+    "source": "https://freesound.org/people/Julien_Matthey/sounds/105016/",
+    "download": "https://cdn.freesound.org/previews/105/105016_1535323-hq.mp3",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "tail_source.mp3",
+    "source": "https://freesound.org/people/florianreichelt/sounds/683101/",
+    "download": "https://cdn.freesound.org/previews/683/683101_6253486-hq.mp3",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "rock_source.mp3",
+    "source": "https://freesound.org/people/spookymodem/sounds/202098/",
+    "download": "https://cdn.freesound.org/previews/202/202098_3756348-hq.mp3",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "bite_source.mp3",
+    "source": "https://freesound.org/people/newagesoup/sounds/348241/",
+    "download": "https://cdn.freesound.org/previews/348/348241_4067257-hq.mp3",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "roar_source.mp3",
+    "source": "https://freesound.org/people/JoelAudio/sounds/85568/",
+    "download": "https://cdn.freesound.org/previews/85/85568_1206321-hq.mp3",
+    "license": "CC0 1.0"
+  }
+]

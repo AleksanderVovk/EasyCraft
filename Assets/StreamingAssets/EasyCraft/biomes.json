@@ -1,0 +1,204 @@
+{
+  "biomes": [
+    {
+      "id": "plains",
+      "secondaryWildCrop": "strawberry_crop_7",
+      "secondaryWildCropPatchChance": 0.22,
+      "wildCrop": "carrot_crop_7",
+      "wildCropPatchChance": 0.24,
+      "nightMobs": [
+        "zombie",
+        "skeleton"
+      ],
+      "displayName": "Равнина",
+      "minClimate": 0,
+      "surface": "grass",
+      "subsurface": "dirt",
+      "baseHeight": 25,
+      "amplitude": 7,
+      "treeChance": 0.002,
+      "trunk": "oak_log",
+      "leaves": "oak_leaves",
+      "mobs": [
+        "pig",
+        "sheep",
+        "chicken",
+        "cow",
+        "horse",
+        "boar"
+      ],
+      "flowers": [
+        "flower_red",
+        "flower_yellow",
+        "flower_blue",
+        "flower_white"
+      ],
+      "flowerChance": 0.035,
+      "grassDensity": 0.62,
+      "grassHeight": 0.85,
+      "grassColor": "#71984B",
+      "grassTipColor": "#BED27E",
+      "grassDryColor": "#ADAA61",
+      "grassBlocks": [
+        "short_grass",
+        "wild_grass"
+      ]
+    },
+    {
+      "id": "forest",
+      "secondaryWildCrop": "strawberry_crop_7",
+      "secondaryWildCropPatchChance": 0.36,
+      "crowSpawns": true,
+      "wildCrop": "wild_tomato",
+      "wildCropPatchChance": 0.2,
+      "wolfPacks": true,
+      "nightMobs": [
+        "zombie",
+        "skeleton"
+      ],
+      "displayName": "Смешанный лес",
+      "minClimate": 0.42,
+      "surface": "grass",
+      "subsurface": "dirt",
+      "baseHeight": 27,
+      "amplitude": 9,
+      "treeChance": 0.018,
+      "birchChance": 0.36,
+      "trunk": "oak_log",
+      "leaves": "oak_leaves",
+      "mobs": [
+        "pig",
+        "sheep",
+        "chicken",
+        "cow",
+        "bear",
+        "horse",
+        "boar"
+      ],
+      "flowers": [
+        "flower_red",
+        "flower_yellow",
+        "flower_blue",
+        "flower_white"
+      ],
+      "flowerChance": 0.026,
+      "grassDensity": 0.43,
+      "grassHeight": 0.9,
+      "grassColor": "#42724C",
+      "grassTipColor": "#92B66D",
+      "grassDryColor": "#6A8851",
+      "grassBlocks": [
+        "short_grass",
+        "wild_grass"
+      ]
+    },
+    {
+      "id": "desert",
+      "nightMobs": [
+        "zombie",
+        "skeleton"
+      ],
+      "displayName": "Пустыня",
+      "minClimate": 0.6,
+      "surface": "sand",
+      "subsurface": "sand",
+      "baseHeight": 24,
+      "amplitude": 6,
+      "treeChance": 0,
+      "dryTreeChance": 0.4,
+      "trunk": "oak_log",
+      "mobs": [],
+      "flowers": [
+        "flower_yellow"
+      ],
+      "flowerChance": 0.003,
+      "grassDensity": 0.055,
+      "grassHeight": 0.65,
+      "grassColor": "#A89050",
+      "grassTipColor": "#E0CE8B",
+      "grassDryColor": "#BA9455",
+      "grassBlocks": [
+        "dry_grass"
+      ]
+    },
+    {
+      "id": "taiga",
+      "wolfPacks": true,
+      "nightMobs": [
+        "zombie",
+        "skeleton"
+      ],
+      "displayName": "Тайга",
+      "minClimate": 0.75,
+      "surface": "snow_grass",
+      "subsurface": "dirt",
+      "baseHeight": 30,
+      "amplitude": 12,
+      "treeChance": 0.012,
+      "trunk": "pine_log",
+      "leaves": "pine_leaves",
+      "mobs": [
+        "pig",
+        "sheep",
+        "chicken",
+        "cow",
+        "bear",
+        "horse"
+      ],
+      "flowers": [
+        "flower_blue",
+        "flower_white"
+      ],
+      "flowerChance": 0.013,
+      "grassDensity": 0.18,
+      "grassHeight": 0.65,
+      "grassColor": "#658A7E",
+      "grassTipColor": "#B6CCB2",
+      "grassDryColor": "#8EAA96",
+      "grassBlocks": [
+        "short_grass"
+      ]
+    },
+    {
+      "id": "jungle",
+      "wildCrop": "wild_tomato",
+      "wildCropPatchChance": 0.34,
+      "displayName": "Джунгли",
+      "minClimate": 0.5,
+      "minTerrainVersion": 2,
+      "surface": "jungle_grass",
+      "subsurface": "dirt",
+      "baseHeight": 29,
+      "amplitude": 6,
+      "treeChance": 0.033,
+      "trunk": "jungle_log",
+      "leaves": "jungle_leaves",
+      "mobs": [
+        "pig",
+        "chicken",
+        "mammoth",
+        "lion"
+      ],
+      "nightMobs": [
+        "zombie",
+        "skeleton"
+      ],
+      "flowers": [
+        "jungle_orchid",
+        "flower_white"
+      ],
+      "flowerChance": 0.06,
+      "grassDensity": 0.84,
+      "grassHeight": 1.0,
+      "grassColor": "#426C37",
+      "grassTipColor": "#B1CF66",
+      "grassDryColor": "#87A64D",
+      "grassBlocks": [
+        "jungle_fern",
+        "jungle_fern",
+        "wild_grass"
+      ],
+      "crocodileSpawnChance": 0.9
+    }
+  ]
+}
